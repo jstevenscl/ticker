@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:38:25Z",
+  "generated_at": "2026-12-09T01:55:07Z",
   "events": [
-    {
-      "slug": "soccer",
-      "title": "Manchester City @ Barcelona",
-      "description": "SOCCER · Manchester City @ Barcelona",
-      "start_utc": "2026-12-08T20:00:00Z",
-      "end_utc": "2026-12-08T22:00:00Z",
-      "channels": [
-        "Barcelona",
-        "Manchester City",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "nba",
       "title": "Boston Celtics @ Atlanta Hawks",
