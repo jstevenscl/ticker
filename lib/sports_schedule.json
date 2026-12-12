@@ -1,96 +1,6 @@
 {
-  "generated_at": "2026-12-12T01:36:57Z",
+  "generated_at": "2026-12-12T19:46:53Z",
   "events": [
-    {
-      "slug": "nhl",
-      "title": "Calgary Flames @ Philadelphia Flyers",
-      "description": "NHL · Calgary Flames @ Philadelphia Flyers",
-      "start_utc": "2026-12-12T00:00:00Z",
-      "end_utc": "2026-12-12T03:00:00Z",
-      "channels": [
-        "Philadelphia Flyers",
-        "Calgary Flames",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "New York Rangers @ Detroit Red Wings",
-      "description": "NHL · New York Rangers @ Detroit Red Wings",
-      "start_utc": "2026-12-12T00:00:00Z",
-      "end_utc": "2026-12-12T03:00:00Z",
-      "channels": [
-        "Detroit Red Wings",
-        "New York Rangers",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "New York Islanders @ Carolina Hurricanes",
-      "description": "NHL · New York Islanders @ Carolina Hurricanes",
-      "start_utc": "2026-12-12T00:00:00Z",
-      "end_utc": "2026-12-12T03:00:00Z",
-      "channels": [
-        "Carolina Hurricanes",
-        "New York Islanders",
-        "NHL/NBA Play-by-Play 224",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "San Antonio Spurs @ Boston Celtics",
-      "description": "NBA · San Antonio Spurs @ Boston Celtics",
-      "start_utc": "2026-12-12T01:00:00Z",
-      "end_utc": "2026-12-12T04:00:00Z",
-      "channels": [
-        "Boston Celtics",
-        "San Antonio Spurs",
-        "SiriusXM NBA Radio",
-        "ESPN Xtra"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Los Angeles Kings @ San Jose Sharks",
-      "description": "NHL · Los Angeles Kings @ San Jose Sharks",
-      "start_utc": "2026-12-12T03:00:00Z",
-      "end_utc": "2026-12-12T06:00:00Z",
-      "channels": [
-        "San Jose Sharks",
-        "Los Angeles Kings",
-        "NHL Network Radio",
-        "KSPN Los Angeles",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Leeds @ Liverpool",
-      "description": "SOCCER · Leeds @ Liverpool",
-      "start_utc": "2026-12-12T15:00:00Z",
-      "end_utc": "2026-12-12T17:00:00Z",
-      "channels": [
-        "Liverpool",
-        "Leeds",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Chelsea @ Manchester City",
-      "description": "SOCCER · Chelsea @ Manchester City",
-      "start_utc": "2026-12-12T17:30:00Z",
-      "end_utc": "2026-12-12T19:30:00Z",
-      "channels": [
-        "Manchester City",
-        "Chelsea",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "nhl",
       "title": "Montreal Canadiens @ Columbus Blue Jackets",
@@ -1416,6 +1326,19 @@
     },
     {
       "slug": "nhl",
+      "title": "Seattle Kraken @ Columbus Blue Jackets",
+      "description": "NHL · Seattle Kraken @ Columbus Blue Jackets",
+      "start_utc": "2026-12-18T00:00:00Z",
+      "end_utc": "2026-12-18T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Seattle Kraken",
+        "Satellite Radio Channel 247",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Detroit Red Wings @ Washington Capitals",
       "description": "NHL · Detroit Red Wings @ Washington Capitals",
       "start_utc": "2026-12-18T00:00:00Z",
@@ -1452,19 +1375,6 @@
         "Los Angeles Kings",
         "NFL Play-by-Play 226",
         "KSPN Los Angeles",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Seattle Kraken @ Columbus Blue Jackets",
-      "description": "NHL · Seattle Kraken @ Columbus Blue Jackets",
-      "start_utc": "2026-12-18T00:00:00Z",
-      "end_utc": "2026-12-18T03:00:00Z",
-      "channels": [
-        "Columbus Blue Jackets",
-        "Seattle Kraken",
-        "Satellite Radio Channel 247",
         "SiriusXM NHL Network Radio"
       ]
     },
