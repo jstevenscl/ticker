@@ -1,240 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:04:42Z",
+  "generated_at": "2026-12-15T19:38:20Z",
   "events": [
-    {
-      "slug": "nhl",
-      "title": "Buffalo Sabres @ Ottawa Senators",
-      "description": "NHL · Buffalo Sabres @ Ottawa Senators",
-      "start_utc": "2026-12-14T19:00:00Z",
-      "end_utc": "2026-12-14T22:00:00Z",
-      "channels": [
-        "Ottawa Senators",
-        "Buffalo Sabres",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Tottenham @ Hull City",
-      "description": "SOCCER · Tottenham @ Hull City",
-      "start_utc": "2026-12-14T20:00:00Z",
-      "end_utc": "2026-12-14T22:00:00Z",
-      "channels": [
-        "Hull City",
-        "Tottenham",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Toronto Raptors @ Charlotte Hornets",
-      "description": "NBA · Toronto Raptors @ Charlotte Hornets",
-      "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-15T03:00:00Z",
-      "channels": [
-        "Charlotte Hornets",
-        "Toronto Raptors",
-        "Canada Talks",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Brooklyn Nets @ Detroit Pistons",
-      "description": "NBA · Brooklyn Nets @ Detroit Pistons",
-      "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-15T03:00:00Z",
-      "channels": [
-        "Detroit Pistons",
-        "Brooklyn Nets",
-        "Satellite Radio Channel 218",
-        "WFAN New York",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Philadelphia 76ers @ Orlando Magic",
-      "description": "NBA · Philadelphia 76ers @ Orlando Magic",
-      "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-15T03:00:00Z",
-      "channels": [
-        "Orlando Magic",
-        "Philadelphia 76ers",
-        "Satellite Radio Channel 217",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Florida Panthers @ Philadelphia Flyers",
-      "description": "NHL · Florida Panthers @ Philadelphia Flyers",
-      "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-15T03:00:00Z",
-      "channels": [
-        "Philadelphia Flyers",
-        "Florida Panthers",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Washington Wizards @ Boston Celtics",
-      "description": "NBA · Washington Wizards @ Boston Celtics",
-      "start_utc": "2026-12-15T00:30:00Z",
-      "end_utc": "2026-12-15T03:30:00Z",
-      "channels": [
-        "Boston Celtics",
-        "Washington Wizards",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Edmonton Oilers @ Montreal Canadiens",
-      "description": "NHL · Edmonton Oilers @ Montreal Canadiens",
-      "start_utc": "2026-12-15T00:30:00Z",
-      "end_utc": "2026-12-15T03:30:00Z",
-      "channels": [
-        "Montreal Canadiens",
-        "Edmonton Oilers",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Milwaukee Bucks @ Dallas Mavericks",
-      "description": "NBA · Milwaukee Bucks @ Dallas Mavericks",
-      "start_utc": "2026-12-15T01:00:00Z",
-      "end_utc": "2026-12-15T04:00:00Z",
-      "channels": [
-        "Dallas Mavericks",
-        "Milwaukee Bucks",
-        "NHL/NBA Play-by-Play 220",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Golden State Warriors @ Memphis Grizzlies",
-      "description": "NBA · Golden State Warriors @ Memphis Grizzlies",
-      "start_utc": "2026-12-15T01:00:00Z",
-      "end_utc": "2026-12-15T04:00:00Z",
-      "channels": [
-        "Memphis Grizzlies",
-        "Golden State Warriors",
-        "NHL/NBA Play-by-Play 221",
-        "KGMZ San Francisco",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Miami Heat @ Chicago Bulls",
-      "description": "NBA · Miami Heat @ Chicago Bulls",
-      "start_utc": "2026-12-15T01:00:00Z",
-      "end_utc": "2026-12-15T04:00:00Z",
-      "channels": [
-        "Chicago Bulls",
-        "Miami Heat",
-        "NHL/NBA Play-by-Play 219",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Pittsburgh Steelers @ Jacksonville Jaguars",
-      "description": "NFL · Pittsburgh Steelers @ Jacksonville Jaguars",
-      "start_utc": "2026-12-15T01:15:00Z",
-      "end_utc": "2026-12-15T05:15:00Z",
-      "channels": [
-        "Jacksonville Jaguars",
-        "Pittsburgh Steelers",
-        "NCAA Play-by-Play 192",
-        "NCAA Play-by-Play 193",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "New York Knicks @ Houston Rockets",
-      "description": "NBA · New York Knicks @ Houston Rockets",
-      "start_utc": "2026-12-15T01:30:00Z",
-      "end_utc": "2026-12-15T04:30:00Z",
-      "channels": [
-        "Houston Rockets",
-        "New York Knicks",
-        "NHL/NBA Play-by-Play 222",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Minnesota Timberwolves @ Utah Jazz",
-      "description": "NBA · Minnesota Timberwolves @ Utah Jazz",
-      "start_utc": "2026-12-15T02:00:00Z",
-      "end_utc": "2026-12-15T05:00:00Z",
-      "channels": [
-        "Utah Jazz",
-        "Minnesota Timberwolves",
-        "Satellite Radio Channel 248",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Atlanta Hawks @ Phoenix Suns",
-      "description": "NBA · Atlanta Hawks @ Phoenix Suns",
-      "start_utc": "2026-12-15T02:00:00Z",
-      "end_utc": "2026-12-15T05:00:00Z",
-      "channels": [
-        "Phoenix Suns",
-        "Atlanta Hawks",
-        "Satellite Radio Channel 247",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Utah Mammoth @ Colorado Avalanche",
-      "description": "NHL · Utah Mammoth @ Colorado Avalanche",
-      "start_utc": "2026-12-15T02:00:00Z",
-      "end_utc": "2026-12-15T05:00:00Z",
-      "channels": [
-        "Colorado Avalanche",
-        "Utah Mammoth",
-        "NHL/NBA Play-by-Play 224",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "New Orleans Pelicans @ Los Angeles Lakers",
-      "description": "NBA · New Orleans Pelicans @ Los Angeles Lakers",
-      "start_utc": "2026-12-15T03:00:00Z",
-      "end_utc": "2026-12-15T06:00:00Z",
-      "channels": [
-        "Los Angeles Lakers",
-        "New Orleans Pelicans",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Vancouver Canucks @ San Jose Sharks",
-      "description": "NHL · Vancouver Canucks @ San Jose Sharks",
-      "start_utc": "2026-12-15T03:00:00Z",
-      "end_utc": "2026-12-15T06:00:00Z",
-      "channels": [
-        "San Jose Sharks",
-        "Vancouver Canucks",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
     {
       "slug": "soccer",
       "title": "Bradford @ Manchester City",
@@ -249,14 +15,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Carolina Hurricanes @ Columbus Blue Jackets",
-      "description": "NHL · Carolina Hurricanes @ Columbus Blue Jackets",
+      "title": "Florida Panthers @ Boston Bruins",
+      "description": "NHL · Florida Panthers @ Boston Bruins",
       "start_utc": "2026-12-16T00:00:00Z",
       "end_utc": "2026-12-16T03:00:00Z",
       "channels": [
-        "Columbus Blue Jackets",
-        "Carolina Hurricanes",
-        "NFL Play-by-Play 227",
+        "Boston Bruins",
+        "Florida Panthers",
+        "NHL Network Radio",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -270,19 +36,6 @@
         "New Jersey Devils",
         "New York Rangers",
         "NFL Play-by-Play 225",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Florida Panthers @ Boston Bruins",
-      "description": "NHL · Florida Panthers @ Boston Bruins",
-      "start_utc": "2026-12-16T00:00:00Z",
-      "end_utc": "2026-12-16T03:00:00Z",
-      "channels": [
-        "Boston Bruins",
-        "Florida Panthers",
-        "NHL Network Radio",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -314,6 +67,19 @@
     },
     {
       "slug": "nhl",
+      "title": "Carolina Hurricanes @ Columbus Blue Jackets",
+      "description": "NHL · Carolina Hurricanes @ Columbus Blue Jackets",
+      "start_utc": "2026-12-16T00:00:00Z",
+      "end_utc": "2026-12-16T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Carolina Hurricanes",
+        "NFL Play-by-Play 227",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Los Angeles Kings @ Detroit Red Wings",
       "description": "NHL · Los Angeles Kings @ Detroit Red Wings",
       "start_utc": "2026-12-16T00:30:00Z",
@@ -340,14 +106,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Seattle Kraken @ Nashville Predators",
-      "description": "NHL · Seattle Kraken @ Nashville Predators",
+      "title": "Winnipeg Jets @ St. Louis Blues",
+      "description": "NHL · Winnipeg Jets @ St. Louis Blues",
       "start_utc": "2026-12-16T01:00:00Z",
       "end_utc": "2026-12-16T04:00:00Z",
       "channels": [
-        "Nashville Predators",
-        "Seattle Kraken",
-        "Satellite Radio Channel 248",
+        "St. Louis Blues",
+        "Winnipeg Jets",
+        "Satellite Radio Channel 247",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -366,14 +132,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Winnipeg Jets @ St. Louis Blues",
-      "description": "NHL · Winnipeg Jets @ St. Louis Blues",
+      "title": "Seattle Kraken @ Nashville Predators",
+      "description": "NHL · Seattle Kraken @ Nashville Predators",
       "start_utc": "2026-12-16T01:00:00Z",
       "end_utc": "2026-12-16T04:00:00Z",
       "channels": [
-        "St. Louis Blues",
-        "Winnipeg Jets",
-        "Satellite Radio Channel 247",
+        "Nashville Predators",
+        "Seattle Kraken",
+        "Satellite Radio Channel 248",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -451,6 +217,19 @@
     },
     {
       "slug": "nba",
+      "title": "Los Angeles Clippers @ Charlotte Hornets",
+      "description": "NBA · Los Angeles Clippers @ Charlotte Hornets",
+      "start_utc": "2026-12-17T00:00:00Z",
+      "end_utc": "2026-12-17T03:00:00Z",
+      "channels": [
+        "Charlotte Hornets",
+        "Los Angeles Clippers",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
       "title": "Phoenix Suns @ Detroit Pistons",
       "description": "NBA · Phoenix Suns @ Detroit Pistons",
       "start_utc": "2026-12-17T00:00:00Z",
@@ -478,19 +257,6 @@
     },
     {
       "slug": "nba",
-      "title": "Los Angeles Clippers @ Charlotte Hornets",
-      "description": "NBA · Los Angeles Clippers @ Charlotte Hornets",
-      "start_utc": "2026-12-17T00:00:00Z",
-      "end_utc": "2026-12-17T03:00:00Z",
-      "channels": [
-        "Charlotte Hornets",
-        "Los Angeles Clippers",
-        "NHL/NBA Play-by-Play 219",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Cleveland Cavaliers @ Orlando Magic",
       "description": "NBA · Cleveland Cavaliers @ Orlando Magic",
       "start_utc": "2026-12-17T00:00:00Z",
@@ -504,19 +270,6 @@
     },
     {
       "slug": "nba",
-      "title": "San Antonio Spurs @ Toronto Raptors",
-      "description": "NBA · San Antonio Spurs @ Toronto Raptors",
-      "start_utc": "2026-12-17T00:30:00Z",
-      "end_utc": "2026-12-17T03:30:00Z",
-      "channels": [
-        "Toronto Raptors",
-        "San Antonio Spurs",
-        "Canada Talks",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Dallas Mavericks @ Brooklyn Nets",
       "description": "NBA · Dallas Mavericks @ Brooklyn Nets",
       "start_utc": "2026-12-17T00:30:00Z",
@@ -525,6 +278,19 @@
         "Brooklyn Nets",
         "Dallas Mavericks",
         "NHL/NBA Play-by-Play 221",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "San Antonio Spurs @ Toronto Raptors",
+      "description": "NBA · San Antonio Spurs @ Toronto Raptors",
+      "start_utc": "2026-12-17T00:30:00Z",
+      "end_utc": "2026-12-17T03:30:00Z",
+      "channels": [
+        "Toronto Raptors",
+        "San Antonio Spurs",
+        "Canada Talks",
         "SiriusXM NBA Radio"
       ]
     },
@@ -569,19 +335,6 @@
     },
     {
       "slug": "nba",
-      "title": "Sacramento Kings @ Oklahoma City Thunder",
-      "description": "NBA · Sacramento Kings @ Oklahoma City Thunder",
-      "start_utc": "2026-12-17T01:00:00Z",
-      "end_utc": "2026-12-17T04:00:00Z",
-      "channels": [
-        "Oklahoma City Thunder",
-        "Sacramento Kings",
-        "Satellite Radio Channel 248",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Miami Heat @ Memphis Grizzlies",
       "description": "NBA · Miami Heat @ Memphis Grizzlies",
       "start_utc": "2026-12-17T01:00:00Z",
@@ -590,6 +343,19 @@
         "Memphis Grizzlies",
         "Miami Heat",
         "Satellite Radio Channel 250",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Sacramento Kings @ Oklahoma City Thunder",
+      "description": "NBA · Sacramento Kings @ Oklahoma City Thunder",
+      "start_utc": "2026-12-17T01:00:00Z",
+      "end_utc": "2026-12-17T04:00:00Z",
+      "channels": [
+        "Oklahoma City Thunder",
+        "Sacramento Kings",
+        "Satellite Radio Channel 248",
         "SiriusXM NBA Radio"
       ]
     },
@@ -1376,62 +1142,6 @@
     },
     {
       "slug": "nfl",
-      "title": "Indianapolis Colts @ Tennessee Titans",
-      "description": "NFL · Indianapolis Colts @ Tennessee Titans",
-      "start_utc": "2026-12-20T18:00:00Z",
-      "end_utc": "2026-12-20T22:00:00Z",
-      "channels": [
-        "Tennessee Titans",
-        "Indianapolis Colts",
-        "NCAA Play-by-Play 198",
-        "Satellite Radio Channel 267",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Baltimore Ravens @ Pittsburgh Steelers",
-      "description": "NFL · Baltimore Ravens @ Pittsburgh Steelers",
-      "start_utc": "2026-12-20T18:00:00Z",
-      "end_utc": "2026-12-20T22:00:00Z",
-      "channels": [
-        "Pittsburgh Steelers",
-        "Baltimore Ravens",
-        "NCAA Play-by-Play 196",
-        "Satellite Radio Channel 265",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Cleveland Browns @ New York Giants",
-      "description": "NFL · Cleveland Browns @ New York Giants",
-      "start_utc": "2026-12-20T18:00:00Z",
-      "end_utc": "2026-12-20T22:00:00Z",
-      "channels": [
-        "New York Giants",
-        "Cleveland Browns",
-        "NCAA Play-by-Play 194",
-        "Satellite Radio Channel 264",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Jacksonville Jaguars @ Houston Texans",
-      "description": "NFL · Jacksonville Jaguars @ Houston Texans",
-      "start_utc": "2026-12-20T18:00:00Z",
-      "end_utc": "2026-12-20T22:00:00Z",
-      "channels": [
-        "Houston Texans",
-        "Jacksonville Jaguars",
-        "NCAA Play-by-Play 193",
-        "Satellite Radio Channel 262",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
       "title": "Atlanta Falcons @ Washington Commanders",
       "description": "NFL · Atlanta Falcons @ Washington Commanders",
       "start_utc": "2026-12-20T18:00:00Z",
@@ -1474,6 +1184,48 @@
     },
     {
       "slug": "nfl",
+      "title": "Cleveland Browns @ New York Giants",
+      "description": "NFL · Cleveland Browns @ New York Giants",
+      "start_utc": "2026-12-20T18:00:00Z",
+      "end_utc": "2026-12-20T22:00:00Z",
+      "channels": [
+        "New York Giants",
+        "Cleveland Browns",
+        "NCAA Play-by-Play 194",
+        "Satellite Radio Channel 264",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Baltimore Ravens @ Pittsburgh Steelers",
+      "description": "NFL · Baltimore Ravens @ Pittsburgh Steelers",
+      "start_utc": "2026-12-20T18:00:00Z",
+      "end_utc": "2026-12-20T22:00:00Z",
+      "channels": [
+        "Pittsburgh Steelers",
+        "Baltimore Ravens",
+        "NCAA Play-by-Play 196",
+        "Satellite Radio Channel 265",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Jacksonville Jaguars @ Houston Texans",
+      "description": "NFL · Jacksonville Jaguars @ Houston Texans",
+      "start_utc": "2026-12-20T18:00:00Z",
+      "end_utc": "2026-12-20T22:00:00Z",
+      "channels": [
+        "Houston Texans",
+        "Jacksonville Jaguars",
+        "NCAA Play-by-Play 193",
+        "Satellite Radio Channel 262",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
       "title": "New Orleans Saints @ Tampa Bay Buccaneers",
       "description": "NFL · New Orleans Saints @ Tampa Bay Buccaneers",
       "start_utc": "2026-12-20T18:00:00Z",
@@ -1483,6 +1235,20 @@
         "New Orleans Saints",
         "NCAA Play-by-Play 197",
         "Satellite Radio Channel 266",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Indianapolis Colts @ Tennessee Titans",
+      "description": "NFL · Indianapolis Colts @ Tennessee Titans",
+      "start_utc": "2026-12-20T18:00:00Z",
+      "end_utc": "2026-12-20T22:00:00Z",
+      "channels": [
+        "Tennessee Titans",
+        "Indianapolis Colts",
+        "NCAA Play-by-Play 198",
+        "Satellite Radio Channel 267",
         "SiriusXM NFL Radio"
       ]
     },
