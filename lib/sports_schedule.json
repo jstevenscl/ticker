@@ -1,19 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:24:38Z",
+  "generated_at": "2026-12-19T14:17:07Z",
   "events": [
-    {
-      "slug": "nhl",
-      "title": "New York Islanders @ Vegas Golden Knights",
-      "description": "NHL · New York Islanders @ Vegas Golden Knights",
-      "start_utc": "2026-12-19T03:00:00Z",
-      "end_utc": "2026-12-19T06:00:00Z",
-      "channels": [
-        "Vegas Golden Knights",
-        "New York Islanders",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
     {
       "slug": "soccer",
       "title": "Newcastle @ Brentford",
@@ -130,6 +117,19 @@
     },
     {
       "slug": "nhl",
+      "title": "St. Louis Blues @ Washington Capitals",
+      "description": "NHL · St. Louis Blues @ Washington Capitals",
+      "start_utc": "2026-12-20T00:00:00Z",
+      "end_utc": "2026-12-20T03:00:00Z",
+      "channels": [
+        "Washington Capitals",
+        "St. Louis Blues",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Tampa Bay Lightning @ Toronto Maple Leafs",
       "description": "NHL · Tampa Bay Lightning @ Toronto Maple Leafs",
       "start_utc": "2026-12-20T00:00:00Z",
@@ -138,19 +138,6 @@
         "Toronto Maple Leafs",
         "Tampa Bay Lightning",
         "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Montreal Canadiens @ Minnesota Wild",
-      "description": "NHL · Montreal Canadiens @ Minnesota Wild",
-      "start_utc": "2026-12-20T00:00:00Z",
-      "end_utc": "2026-12-20T03:00:00Z",
-      "channels": [
-        "Minnesota Wild",
-        "Montreal Canadiens",
-        "NFL Play-by-Play 225",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -169,14 +156,14 @@
     },
     {
       "slug": "nhl",
-      "title": "St. Louis Blues @ Washington Capitals",
-      "description": "NHL · St. Louis Blues @ Washington Capitals",
+      "title": "Montreal Canadiens @ Minnesota Wild",
+      "description": "NHL · Montreal Canadiens @ Minnesota Wild",
       "start_utc": "2026-12-20T00:00:00Z",
       "end_utc": "2026-12-20T03:00:00Z",
       "channels": [
-        "Washington Capitals",
-        "St. Louis Blues",
-        "NHL/NBA Play-by-Play 223",
+        "Minnesota Wild",
+        "Montreal Canadiens",
+        "NFL Play-by-Play 225",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -501,19 +488,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Dallas Stars @ Winnipeg Jets",
-      "description": "NHL · Dallas Stars @ Winnipeg Jets",
-      "start_utc": "2026-12-20T22:00:00Z",
-      "end_utc": "2026-12-21T01:00:00Z",
-      "channels": [
-        "Winnipeg Jets",
-        "Dallas Stars",
-        "NHL/NBA Play-by-Play 224",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "Tampa Bay Lightning @ Detroit Red Wings",
       "description": "NHL · Tampa Bay Lightning @ Detroit Red Wings",
       "start_utc": "2026-12-20T22:00:00Z",
@@ -522,6 +496,19 @@
         "Detroit Red Wings",
         "Tampa Bay Lightning",
         "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Dallas Stars @ Winnipeg Jets",
+      "description": "NHL · Dallas Stars @ Winnipeg Jets",
+      "start_utc": "2026-12-20T22:00:00Z",
+      "end_utc": "2026-12-21T01:00:00Z",
+      "channels": [
+        "Winnipeg Jets",
+        "Dallas Stars",
+        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -591,19 +578,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Anaheim Ducks @ Edmonton Oilers",
-      "description": "NHL · Anaheim Ducks @ Edmonton Oilers",
-      "start_utc": "2026-12-21T00:00:00Z",
-      "end_utc": "2026-12-21T03:00:00Z",
-      "channels": [
-        "Edmonton Oilers",
-        "Anaheim Ducks",
-        "Canada Talks",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "Nashville Predators @ New Jersey Devils",
       "description": "NHL · Nashville Predators @ New Jersey Devils",
       "start_utc": "2026-12-21T00:00:00Z",
@@ -612,6 +586,19 @@
         "New Jersey Devils",
         "Nashville Predators",
         "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Anaheim Ducks @ Edmonton Oilers",
+      "description": "NHL · Anaheim Ducks @ Edmonton Oilers",
+      "start_utc": "2026-12-21T00:00:00Z",
+      "end_utc": "2026-12-21T03:00:00Z",
+      "channels": [
+        "Edmonton Oilers",
+        "Anaheim Ducks",
+        "Canada Talks",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -939,58 +926,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Montreal Canadiens @ Columbus Blue Jackets",
-      "description": "NHL · Montreal Canadiens @ Columbus Blue Jackets",
-      "start_utc": "2026-12-23T00:00:00Z",
-      "end_utc": "2026-12-23T03:00:00Z",
-      "channels": [
-        "Columbus Blue Jackets",
-        "Montreal Canadiens",
-        "NFL Play-by-Play 226",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "St. Louis Blues @ Tampa Bay Lightning",
-      "description": "NHL · St. Louis Blues @ Tampa Bay Lightning",
-      "start_utc": "2026-12-23T00:00:00Z",
-      "end_utc": "2026-12-23T03:00:00Z",
-      "channels": [
-        "Tampa Bay Lightning",
-        "St. Louis Blues",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Buffalo Sabres @ Pittsburgh Penguins",
-      "description": "NHL · Buffalo Sabres @ Pittsburgh Penguins",
-      "start_utc": "2026-12-23T00:00:00Z",
-      "end_utc": "2026-12-23T03:00:00Z",
-      "channels": [
-        "Pittsburgh Penguins",
-        "Buffalo Sabres",
-        "NFL Play-by-Play 225",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "New Jersey Devils @ New York Rangers",
-      "description": "NHL · New Jersey Devils @ New York Rangers",
-      "start_utc": "2026-12-23T00:00:00Z",
-      "end_utc": "2026-12-23T03:00:00Z",
-      "channels": [
-        "New York Rangers",
-        "New Jersey Devils",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "Boston Bruins @ New York Islanders",
       "description": "NHL · Boston Bruins @ New York Islanders",
       "start_utc": "2026-12-23T00:00:00Z",
@@ -1016,6 +951,58 @@
       ]
     },
     {
+      "slug": "nhl",
+      "title": "New Jersey Devils @ New York Rangers",
+      "description": "NHL · New Jersey Devils @ New York Rangers",
+      "start_utc": "2026-12-23T00:00:00Z",
+      "end_utc": "2026-12-23T03:00:00Z",
+      "channels": [
+        "New York Rangers",
+        "New Jersey Devils",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Montreal Canadiens @ Columbus Blue Jackets",
+      "description": "NHL · Montreal Canadiens @ Columbus Blue Jackets",
+      "start_utc": "2026-12-23T00:00:00Z",
+      "end_utc": "2026-12-23T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Montreal Canadiens",
+        "NFL Play-by-Play 226",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Buffalo Sabres @ Pittsburgh Penguins",
+      "description": "NHL · Buffalo Sabres @ Pittsburgh Penguins",
+      "start_utc": "2026-12-23T00:00:00Z",
+      "end_utc": "2026-12-23T03:00:00Z",
+      "channels": [
+        "Pittsburgh Penguins",
+        "Buffalo Sabres",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "St. Louis Blues @ Tampa Bay Lightning",
+      "description": "NHL · St. Louis Blues @ Tampa Bay Lightning",
+      "start_utc": "2026-12-23T00:00:00Z",
+      "end_utc": "2026-12-23T03:00:00Z",
+      "channels": [
+        "Tampa Bay Lightning",
+        "St. Louis Blues",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
       "slug": "nba",
       "title": "Detroit Pistons @ Oklahoma City Thunder",
       "description": "NBA · Detroit Pistons @ Oklahoma City Thunder",
@@ -1026,6 +1013,20 @@
         "Detroit Pistons",
         "SiriusXM NBA Radio",
         "WXYT Detroit"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Los Angeles Kings @ Minnesota Wild",
+      "description": "NHL · Los Angeles Kings @ Minnesota Wild",
+      "start_utc": "2026-12-23T01:00:00Z",
+      "end_utc": "2026-12-23T04:00:00Z",
+      "channels": [
+        "Minnesota Wild",
+        "Los Angeles Kings",
+        "Satellite Radio Channel 249",
+        "KSPN Los Angeles",
+        "SiriusXM NHL Network Radio"
       ]
     },
     {
@@ -1051,20 +1052,6 @@
         "Nashville Predators",
         "Winnipeg Jets",
         "Satellite Radio Channel 247",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Los Angeles Kings @ Minnesota Wild",
-      "description": "NHL · Los Angeles Kings @ Minnesota Wild",
-      "start_utc": "2026-12-23T01:00:00Z",
-      "end_utc": "2026-12-23T04:00:00Z",
-      "channels": [
-        "Minnesota Wild",
-        "Los Angeles Kings",
-        "Satellite Radio Channel 249",
-        "KSPN Los Angeles",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -1548,19 +1535,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Pittsburgh Penguins @ Carolina Hurricanes",
-      "description": "NHL · Pittsburgh Penguins @ Carolina Hurricanes",
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc": "2026-12-27T03:00:00Z",
-      "channels": [
-        "Carolina Hurricanes",
-        "Pittsburgh Penguins",
-        "NFL Play-by-Play 227",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "New Jersey Devils @ Buffalo Sabres",
       "description": "NHL · New Jersey Devils @ Buffalo Sabres",
       "start_utc": "2026-12-27T00:00:00Z",
@@ -1587,14 +1561,28 @@
     },
     {
       "slug": "nhl",
-      "title": "Winnipeg Jets @ Minnesota Wild",
-      "description": "NHL · Winnipeg Jets @ Minnesota Wild",
+      "title": "Detroit Red Wings @ Nashville Predators",
+      "description": "NHL · Detroit Red Wings @ Nashville Predators",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc": "2026-12-27T03:00:00Z",
       "channels": [
-        "Minnesota Wild",
-        "Winnipeg Jets",
-        "Satellite Radio Channel 248",
+        "Nashville Predators",
+        "Detroit Red Wings",
+        "Satellite Radio Channel 249",
+        "WXYT Detroit",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Pittsburgh Penguins @ Carolina Hurricanes",
+      "description": "NHL · Pittsburgh Penguins @ Carolina Hurricanes",
+      "start_utc": "2026-12-27T00:00:00Z",
+      "end_utc": "2026-12-27T03:00:00Z",
+      "channels": [
+        "Carolina Hurricanes",
+        "Pittsburgh Penguins",
+        "NFL Play-by-Play 227",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -1613,15 +1601,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Detroit Red Wings @ Nashville Predators",
-      "description": "NHL · Detroit Red Wings @ Nashville Predators",
+      "title": "Winnipeg Jets @ Minnesota Wild",
+      "description": "NHL · Winnipeg Jets @ Minnesota Wild",
       "start_utc": "2026-12-27T00:00:00Z",
       "end_utc": "2026-12-27T03:00:00Z",
       "channels": [
-        "Nashville Predators",
-        "Detroit Red Wings",
-        "Satellite Radio Channel 249",
-        "WXYT Detroit",
+        "Minnesota Wild",
+        "Winnipeg Jets",
+        "Satellite Radio Channel 248",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2135,6 +2122,19 @@
     },
     {
       "slug": "nhl",
+      "title": "San Jose Sharks @ Winnipeg Jets",
+      "description": "NHL · San Jose Sharks @ Winnipeg Jets",
+      "start_utc": "2026-12-29T00:00:00Z",
+      "end_utc": "2026-12-29T03:00:00Z",
+      "channels": [
+        "Winnipeg Jets",
+        "San Jose Sharks",
+        "NFL Play-by-Play 226",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Tampa Bay Lightning @ Carolina Hurricanes",
       "description": "NHL · Tampa Bay Lightning @ Carolina Hurricanes",
       "start_utc": "2026-12-29T00:00:00Z",
@@ -2143,19 +2143,6 @@
         "Carolina Hurricanes",
         "Tampa Bay Lightning",
         "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Nashville Predators @ Florida Panthers",
-      "description": "NHL · Nashville Predators @ Florida Panthers",
-      "start_utc": "2026-12-29T00:00:00Z",
-      "end_utc": "2026-12-29T03:00:00Z",
-      "channels": [
-        "Florida Panthers",
-        "Nashville Predators",
-        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2188,14 +2175,14 @@
     },
     {
       "slug": "nhl",
-      "title": "San Jose Sharks @ Winnipeg Jets",
-      "description": "NHL · San Jose Sharks @ Winnipeg Jets",
+      "title": "Nashville Predators @ Florida Panthers",
+      "description": "NHL · Nashville Predators @ Florida Panthers",
       "start_utc": "2026-12-29T00:00:00Z",
       "end_utc": "2026-12-29T03:00:00Z",
       "channels": [
-        "Winnipeg Jets",
-        "San Jose Sharks",
-        "NFL Play-by-Play 226",
+        "Florida Panthers",
+        "Nashville Predators",
+        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2320,6 +2307,19 @@
     },
     {
       "slug": "nhl",
+      "title": "Dallas Stars @ Ottawa Senators",
+      "description": "NHL · Dallas Stars @ Ottawa Senators",
+      "start_utc": "2026-12-30T00:00:00Z",
+      "end_utc": "2026-12-30T03:00:00Z",
+      "channels": [
+        "Ottawa Senators",
+        "Dallas Stars",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Columbus Blue Jackets @ Montreal Canadiens",
       "description": "NHL · Columbus Blue Jackets @ Montreal Canadiens",
       "start_utc": "2026-12-30T00:00:00Z",
@@ -2328,6 +2328,19 @@
         "Montreal Canadiens",
         "Columbus Blue Jackets",
         "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Carolina Hurricanes @ Pittsburgh Penguins",
+      "description": "NHL · Carolina Hurricanes @ Pittsburgh Penguins",
+      "start_utc": "2026-12-30T00:00:00Z",
+      "end_utc": "2026-12-30T03:00:00Z",
+      "channels": [
+        "Pittsburgh Penguins",
+        "Carolina Hurricanes",
+        "NFL Play-by-Play 226",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2347,19 +2360,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Carolina Hurricanes @ Pittsburgh Penguins",
-      "description": "NHL · Carolina Hurricanes @ Pittsburgh Penguins",
-      "start_utc": "2026-12-30T00:00:00Z",
-      "end_utc": "2026-12-30T03:00:00Z",
-      "channels": [
-        "Pittsburgh Penguins",
-        "Carolina Hurricanes",
-        "NFL Play-by-Play 226",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "Nashville Predators @ Tampa Bay Lightning",
       "description": "NHL · Nashville Predators @ Tampa Bay Lightning",
       "start_utc": "2026-12-30T00:00:00Z",
@@ -2368,19 +2368,6 @@
         "Tampa Bay Lightning",
         "Nashville Predators",
         "NHL/NBA Play-by-Play 224",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Dallas Stars @ Ottawa Senators",
-      "description": "NHL · Dallas Stars @ Ottawa Senators",
-      "start_utc": "2026-12-30T00:00:00Z",
-      "end_utc": "2026-12-30T03:00:00Z",
-      "channels": [
-        "Ottawa Senators",
-        "Dallas Stars",
-        "NHL/NBA Play-by-Play 223",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2450,19 +2437,6 @@
     },
     {
       "slug": "nhl",
-      "title": "St. Louis Blues @ Colorado Avalanche",
-      "description": "NHL · St. Louis Blues @ Colorado Avalanche",
-      "start_utc": "2026-12-30T02:00:00Z",
-      "end_utc": "2026-12-30T05:00:00Z",
-      "channels": [
-        "Colorado Avalanche",
-        "St. Louis Blues",
-        "Satellite Radio Channel 248",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "New Jersey Devils @ Utah Mammoth",
       "description": "NHL · New Jersey Devils @ Utah Mammoth",
       "start_utc": "2026-12-30T02:00:00Z",
@@ -2471,6 +2445,19 @@
         "Utah Mammoth",
         "New Jersey Devils",
         "Satellite Radio Channel 249",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "St. Louis Blues @ Colorado Avalanche",
+      "description": "NHL · St. Louis Blues @ Colorado Avalanche",
+      "start_utc": "2026-12-30T02:00:00Z",
+      "end_utc": "2026-12-30T05:00:00Z",
+      "channels": [
+        "Colorado Avalanche",
+        "St. Louis Blues",
+        "Satellite Radio Channel 248",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -2694,6 +2681,19 @@
     },
     {
       "slug": "nhl",
+      "title": "Washington Capitals @ Columbus Blue Jackets",
+      "description": "NHL · Washington Capitals @ Columbus Blue Jackets",
+      "start_utc": "2026-12-31T19:00:00Z",
+      "end_utc": "2026-12-31T22:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Washington Capitals",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Carolina Hurricanes @ Detroit Red Wings",
       "description": "NHL · Carolina Hurricanes @ Detroit Red Wings",
       "start_utc": "2026-12-31T19:00:00Z",
@@ -2728,19 +2728,6 @@
         "Tampa Bay Lightning",
         "Montreal Canadiens",
         "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Washington Capitals @ Columbus Blue Jackets",
-      "description": "NHL · Washington Capitals @ Columbus Blue Jackets",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc": "2026-12-31T22:00:00Z",
-      "channels": [
-        "Columbus Blue Jackets",
-        "Washington Capitals",
-        "NFL Play-by-Play 225",
         "SiriusXM NHL Network Radio"
       ]
     },
