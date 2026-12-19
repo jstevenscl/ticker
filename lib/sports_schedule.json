@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:52:19Z",
+  "generated_at": "2026-12-19T23:09:07Z",
   "events": [
-    {
-      "slug": "nhl",
-      "title": "Boston Bruins @ New Jersey Devils",
-      "description": "NHL · Boston Bruins @ New Jersey Devils",
-      "start_utc": "2026-12-19T17:00:00Z",
-      "end_utc": "2026-12-19T20:00:00Z",
-      "channels": [
-        "New Jersey Devils",
-        "Boston Bruins",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Calgary Flames @ Florida Panthers",
-      "description": "NHL · Calgary Flames @ Florida Panthers",
-      "start_utc": "2026-12-19T18:00:00Z",
-      "end_utc": "2026-12-19T21:00:00Z",
-      "channels": [
-        "Florida Panthers",
-        "Calgary Flames",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
     {
       "slug": "nhl",
       "title": "Utah Mammoth @ Edmonton Oilers",
@@ -81,19 +55,6 @@
     },
     {
       "slug": "nhl",
-      "title": "St. Louis Blues @ Washington Capitals",
-      "description": "NHL · St. Louis Blues @ Washington Capitals",
-      "start_utc": "2026-12-20T00:00:00Z",
-      "end_utc": "2026-12-20T03:00:00Z",
-      "channels": [
-        "Washington Capitals",
-        "St. Louis Blues",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "Tampa Bay Lightning @ Toronto Maple Leafs",
       "description": "NHL · Tampa Bay Lightning @ Toronto Maple Leafs",
       "start_utc": "2026-12-20T00:00:00Z",
@@ -107,14 +68,27 @@
     },
     {
       "slug": "nhl",
-      "title": "Dallas Stars @ Winnipeg Jets",
-      "description": "NHL · Dallas Stars @ Winnipeg Jets",
+      "title": "St. Louis Blues @ Washington Capitals",
+      "description": "NHL · St. Louis Blues @ Washington Capitals",
       "start_utc": "2026-12-20T00:00:00Z",
       "end_utc": "2026-12-20T03:00:00Z",
       "channels": [
-        "Winnipeg Jets",
-        "Dallas Stars",
-        "Canada Talks",
+        "Washington Capitals",
+        "St. Louis Blues",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Los Angeles Kings @ Columbus Blue Jackets",
+      "description": "NHL · Los Angeles Kings @ Columbus Blue Jackets",
+      "start_utc": "2026-12-20T00:00:00Z",
+      "end_utc": "2026-12-20T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Los Angeles Kings",
+        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -133,14 +107,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Los Angeles Kings @ Columbus Blue Jackets",
-      "description": "NHL · Los Angeles Kings @ Columbus Blue Jackets",
+      "title": "Dallas Stars @ Winnipeg Jets",
+      "description": "NHL · Dallas Stars @ Winnipeg Jets",
       "start_utc": "2026-12-20T00:00:00Z",
       "end_utc": "2026-12-20T03:00:00Z",
       "channels": [
-        "Columbus Blue Jackets",
-        "Los Angeles Kings",
-        "NHL/NBA Play-by-Play 224",
+        "Winnipeg Jets",
+        "Dallas Stars",
+        "Canada Talks",
         "SiriusXM NHL Network Radio"
       ]
     },
