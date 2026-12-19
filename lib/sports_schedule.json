@@ -1,30 +1,6 @@
 {
-  "generated_at": "2026-12-19T14:17:07Z",
+  "generated_at": "2026-12-19T19:52:19Z",
   "events": [
-    {
-      "slug": "soccer",
-      "title": "Newcastle @ Brentford",
-      "description": "SOCCER · Newcastle @ Brentford",
-      "start_utc": "2026-12-19T12:30:00Z",
-      "end_utc": "2026-12-19T14:30:00Z",
-      "channels": [
-        "Brentford",
-        "Newcastle",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Hull City @ Manchester City",
-      "description": "SOCCER · Hull City @ Manchester City",
-      "start_utc": "2026-12-19T15:00:00Z",
-      "end_utc": "2026-12-19T17:00:00Z",
-      "channels": [
-        "Manchester City",
-        "Hull City",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "nhl",
       "title": "Boston Bruins @ New Jersey Devils",
@@ -36,18 +12,6 @@
         "Boston Bruins",
         "NHL Network Radio",
         "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Tottenham @ Liverpool",
-      "description": "SOCCER · Tottenham @ Liverpool",
-      "start_utc": "2026-12-19T17:30:00Z",
-      "end_utc": "2026-12-19T19:30:00Z",
-      "channels": [
-        "Liverpool",
-        "Tottenham",
-        "SiriusXM FC"
       ]
     },
     {
