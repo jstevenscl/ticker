@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:51:01Z",
+  "generated_at": "2026-12-21T17:58:06Z",
   "events": [
-    {
-      "slug": "nfl",
-      "title": "Detroit Lions @ Minnesota Vikings",
-      "description": "NFL · Detroit Lions @ Minnesota Vikings",
-      "start_utc": "2026-12-21T01:20:00Z",
-      "end_utc": "2026-12-21T05:20:00Z",
-      "channels": [
-        "Minnesota Vikings",
-        "Detroit Lions",
-        "NCAA Play-by-Play 192",
-        "NCAA Play-by-Play 193",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Indiana Pacers @ Los Angeles Clippers",
-      "description": "NBA · Indiana Pacers @ Los Angeles Clippers",
-      "start_utc": "2026-12-21T03:00:00Z",
-      "end_utc": "2026-12-21T06:00:00Z",
-      "channels": [
-        "Los Angeles Clippers",
-        "Indiana Pacers",
-        "SiriusXM NBA Radio"
-      ]
-    },
     {
       "slug": "nhl",
       "title": "Washington Capitals @ Toronto Maple Leafs",
@@ -1064,6 +1038,20 @@
     },
     {
       "slug": "nfl",
+      "title": "Cleveland Browns @ Baltimore Ravens",
+      "description": "NFL · Cleveland Browns @ Baltimore Ravens",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc": "2026-12-27T22:00:00Z",
+      "channels": [
+        "Baltimore Ravens",
+        "Cleveland Browns",
+        "NCAA Play-by-Play 192",
+        "Satellite Radio Channel 261",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
       "title": "Arizona Cardinals @ New Orleans Saints",
       "description": "NFL · Arizona Cardinals @ New Orleans Saints",
       "start_utc": "2026-12-27T18:00:00Z",
@@ -1073,6 +1061,20 @@
         "Arizona Cardinals",
         "NCAA Play-by-Play 196",
         "Satellite Radio Channel 265",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Tampa Bay Buccaneers @ Atlanta Falcons",
+      "description": "NFL · Tampa Bay Buccaneers @ Atlanta Falcons",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc": "2026-12-27T22:00:00Z",
+      "channels": [
+        "Atlanta Falcons",
+        "Tampa Bay Buccaneers",
+        "NCAA Play-by-Play 193",
+        "Satellite Radio Channel 262",
         "SiriusXM NFL Radio"
       ]
     },
@@ -1115,34 +1117,6 @@
         "Los Angeles Chargers",
         "NCAA Play-by-Play 194",
         "Satellite Radio Channel 264",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Tampa Bay Buccaneers @ Atlanta Falcons",
-      "description": "NFL · Tampa Bay Buccaneers @ Atlanta Falcons",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc": "2026-12-27T22:00:00Z",
-      "channels": [
-        "Atlanta Falcons",
-        "Tampa Bay Buccaneers",
-        "NCAA Play-by-Play 193",
-        "Satellite Radio Channel 262",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Cleveland Browns @ Baltimore Ravens",
-      "description": "NFL · Cleveland Browns @ Baltimore Ravens",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc": "2026-12-27T22:00:00Z",
-      "channels": [
-        "Baltimore Ravens",
-        "Cleveland Browns",
-        "NCAA Play-by-Play 192",
-        "Satellite Radio Channel 261",
         "SiriusXM NFL Radio"
       ]
     },
