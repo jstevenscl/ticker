@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:58:06Z",
+  "generated_at": "2026-12-22T02:12:30Z",
   "events": [
-    {
-      "slug": "nhl",
-      "title": "Washington Capitals @ Toronto Maple Leafs",
-      "description": "NHL · Washington Capitals @ Toronto Maple Leafs",
-      "start_utc": "2026-12-21T19:00:00Z",
-      "end_utc": "2026-12-21T22:00:00Z",
-      "channels": [
-        "Toronto Maple Leafs",
-        "Washington Capitals",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Aston Villa @ Chelsea",
-      "description": "SOCCER · Aston Villa @ Chelsea",
-      "start_utc": "2026-12-21T20:00:00Z",
-      "end_utc": "2026-12-21T22:00:00Z",
-      "channels": [
-        "Chelsea",
-        "Aston Villa",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "nba",
       "title": "Sacramento Kings @ Orlando Magic",
@@ -764,6 +739,42 @@
       ]
     },
     {
+      "slug": "soccer",
+      "title": "Leeds @ Aston Villa",
+      "description": "SOCCER · Leeds @ Aston Villa",
+      "start_utc": "2026-12-26T12:30:00Z",
+      "end_utc": "2026-12-26T14:30:00Z",
+      "channels": [
+        "Aston Villa",
+        "Leeds",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Bournemouth @ Tottenham",
+      "description": "SOCCER · Bournemouth @ Tottenham",
+      "start_utc": "2026-12-26T15:00:00Z",
+      "end_utc": "2026-12-26T17:00:00Z",
+      "channels": [
+        "Tottenham",
+        "Bournemouth",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Liverpool @ Hull City",
+      "description": "SOCCER · Liverpool @ Hull City",
+      "start_utc": "2026-12-26T17:30:00Z",
+      "end_utc": "2026-12-26T19:30:00Z",
+      "channels": [
+        "Hull City",
+        "Liverpool",
+        "SiriusXM FC"
+      ]
+    },
+    {
       "slug": "nba",
       "title": "Portland Trail Blazers @ Washington Wizards",
       "description": "NBA · Portland Trail Blazers @ Washington Wizards",
@@ -773,6 +784,18 @@
         "Washington Wizards",
         "Portland Trail Blazers",
         "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Manchester City @ Newcastle",
+      "description": "SOCCER · Manchester City @ Newcastle",
+      "start_utc": "2026-12-26T19:30:00Z",
+      "end_utc": "2026-12-26T21:30:00Z",
+      "channels": [
+        "Newcastle",
+        "Manchester City",
+        "SiriusXM FC"
       ]
     },
     {
@@ -1034,6 +1057,30 @@
         "Los Angeles Clippers",
         "Memphis Grizzlies",
         "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Chelsea @ Coventry City",
+      "description": "SOCCER · Chelsea @ Coventry City",
+      "start_utc": "2026-12-27T14:00:00Z",
+      "end_utc": "2026-12-27T16:00:00Z",
+      "channels": [
+        "Coventry City",
+        "Chelsea",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Nottingham Forest @ Manchester United",
+      "description": "SOCCER · Nottingham Forest @ Manchester United",
+      "start_utc": "2026-12-27T16:30:00Z",
+      "end_utc": "2026-12-27T18:30:00Z",
+      "channels": [
+        "Manchester United",
+        "Nottingham Forest",
+        "SiriusXM FC"
       ]
     },
     {
@@ -1586,6 +1633,31 @@
       ]
     },
     {
+      "slug": "soccer",
+      "title": "Brighton @ Tottenham",
+      "description": "SOCCER · Brighton @ Tottenham",
+      "start_utc": "2026-12-29T19:30:00Z",
+      "end_utc": "2026-12-29T21:30:00Z",
+      "channels": [
+        "Tottenham",
+        "Brighton",
+        "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Manchester City @ Everton",
+      "description": "SOCCER · Manchester City @ Everton",
+      "start_utc": "2026-12-29T20:15:00Z",
+      "end_utc": "2026-12-29T22:15:00Z",
+      "channels": [
+        "Everton",
+        "Manchester City",
+        "SiriusXM FC"
+      ]
+    },
+    {
       "slug": "nba",
       "title": "Orlando Magic @ Charlotte Hornets",
       "description": "NBA · Orlando Magic @ Charlotte Hornets",
@@ -1844,6 +1916,57 @@
         "Los Angeles Lakers",
         "Houston Rockets",
         "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Arsenal @ Fulham",
+      "description": "SOCCER · Arsenal @ Fulham",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc": "2026-12-30T21:30:00Z",
+      "channels": [
+        "Fulham",
+        "Arsenal",
+        "Satellite Radio Channel 249",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Sunderland @ Manchester United",
+      "description": "SOCCER · Sunderland @ Manchester United",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc": "2026-12-30T21:30:00Z",
+      "channels": [
+        "Manchester United",
+        "Sunderland",
+        "Satellite Radio Channel 248",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Chelsea @ Ipswich",
+      "description": "SOCCER · Chelsea @ Ipswich",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "end_utc": "2026-12-30T22:15:00Z",
+      "channels": [
+        "Ipswich",
+        "Chelsea",
+        "Satellite Radio Channel 250",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Liverpool @ Aston Villa",
+      "description": "SOCCER · Liverpool @ Aston Villa",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "end_utc": "2026-12-30T22:15:00Z",
+      "channels": [
+        "Aston Villa",
+        "Liverpool",
+        "SiriusXM FC"
       ]
     },
     {
@@ -2235,6 +2358,18 @@
       ]
     },
     {
+      "slug": "soccer",
+      "title": "Everton @ Leeds",
+      "description": "SOCCER · Everton @ Leeds",
+      "start_utc": "2027-01-01T20:00:00Z",
+      "end_utc": "2027-01-01T22:00:00Z",
+      "channels": [
+        "Leeds",
+        "Everton",
+        "SiriusXM FC"
+      ]
+    },
+    {
       "slug": "nhl",
       "title": "New Jersey Devils @ Anaheim Ducks",
       "description": "NHL · New Jersey Devils @ Anaheim Ducks",
@@ -2348,6 +2483,154 @@
         "Boston Celtics",
         "NHL/NBA Play-by-Play 219",
         "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Manchester United @ Brighton",
+      "description": "SOCCER · Manchester United @ Brighton",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "end_utc": "2027-01-02T14:30:00Z",
+      "channels": [
+        "Brighton",
+        "Manchester United",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Ipswich @ Arsenal",
+      "description": "SOCCER · Ipswich @ Arsenal",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "end_utc": "2027-01-02T17:00:00Z",
+      "channels": [
+        "Arsenal",
+        "Ipswich",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Coventry City @ Liverpool",
+      "description": "SOCCER · Coventry City @ Liverpool",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "end_utc": "2027-01-02T17:00:00Z",
+      "channels": [
+        "Liverpool",
+        "Coventry City",
+        "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Liverpool @ Hull City",
+      "description": "SOCCER · Liverpool @ Hull City",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "end_utc": "2027-01-02T19:30:00Z",
+      "channels": [
+        "Hull City",
+        "Liverpool",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Newcastle @ Chelsea",
+      "description": "SOCCER · Newcastle @ Chelsea",
+      "start_utc": "2027-01-03T14:00:00Z",
+      "end_utc": "2027-01-03T16:00:00Z",
+      "channels": [
+        "Chelsea",
+        "Newcastle",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Tottenham @ Manchester City",
+      "description": "SOCCER · Tottenham @ Manchester City",
+      "start_utc": "2027-01-03T16:30:00Z",
+      "end_utc": "2027-01-03T18:30:00Z",
+      "channels": [
+        "Manchester City",
+        "Tottenham",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Brentford @ Arsenal",
+      "description": "SOCCER · Brentford @ Arsenal",
+      "start_utc": "2027-01-05T19:30:00Z",
+      "end_utc": "2027-01-05T21:30:00Z",
+      "channels": [
+        "Arsenal",
+        "Brentford",
+        "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Liverpool @ Sunderland",
+      "description": "SOCCER · Liverpool @ Sunderland",
+      "start_utc": "2027-01-05T20:15:00Z",
+      "end_utc": "2027-01-05T22:15:00Z",
+      "channels": [
+        "Sunderland",
+        "Liverpool",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Tottenham @ Fulham",
+      "description": "SOCCER · Tottenham @ Fulham",
+      "start_utc": "2027-01-06T19:30:00Z",
+      "end_utc": "2027-01-06T21:30:00Z",
+      "channels": [
+        "Fulham",
+        "Tottenham",
+        "Satellite Radio Channel 248",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Chelsea @ Crystal Palace",
+      "description": "SOCCER · Chelsea @ Crystal Palace",
+      "start_utc": "2027-01-06T19:30:00Z",
+      "end_utc": "2027-01-06T21:30:00Z",
+      "channels": [
+        "Crystal Palace",
+        "Chelsea",
+        "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Manchester City @ Leeds",
+      "description": "SOCCER · Manchester City @ Leeds",
+      "start_utc": "2027-01-06T20:15:00Z",
+      "end_utc": "2027-01-06T22:15:00Z",
+      "channels": [
+        "Leeds",
+        "Manchester City",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Newcastle @ Manchester United",
+      "description": "SOCCER · Newcastle @ Manchester United",
+      "start_utc": "2027-01-07T20:15:00Z",
+      "end_utc": "2027-01-07T22:15:00Z",
+      "channels": [
+        "Manchester United",
+        "Newcastle",
+        "SiriusXM FC"
       ]
     }
   ]
