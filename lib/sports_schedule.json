@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:44:16Z",
+  "generated_at": "2026-12-22T19:26:31Z",
   "events": [
     {
       "slug": "nba",
@@ -585,8 +585,8 @@
       "slug": "soccer",
       "title": "Manchester City @ Newcastle",
       "description": "SOCCER · Manchester City @ Newcastle",
-      "start_utc": "2026-12-26T19:30:00Z",
-      "end_utc": "2026-12-26T21:30:00Z",
+      "start_utc": "2026-12-26T20:00:00Z",
+      "end_utc": "2026-12-26T22:00:00Z",
       "channels": [
         "Newcastle",
         "Manchester City",
