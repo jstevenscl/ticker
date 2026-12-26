@@ -1,42 +1,6 @@
 {
-  "generated_at": "2026-12-26T14:57:32Z",
+  "generated_at": "2026-12-26T20:11:20Z",
   "events": [
-    {
-      "slug": "soccer",
-      "title": "Leeds @ Aston Villa",
-      "description": "SOCCER · Leeds @ Aston Villa",
-      "start_utc": "2026-12-26T12:30:00Z",
-      "end_utc": "2026-12-26T14:30:00Z",
-      "channels": [
-        "Aston Villa",
-        "Leeds",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Bournemouth @ Tottenham",
-      "description": "SOCCER · Bournemouth @ Tottenham",
-      "start_utc": "2026-12-26T15:00:00Z",
-      "end_utc": "2026-12-26T17:00:00Z",
-      "channels": [
-        "Tottenham",
-        "Bournemouth",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Liverpool @ Hull City",
-      "description": "SOCCER · Liverpool @ Hull City",
-      "start_utc": "2026-12-26T17:30:00Z",
-      "end_utc": "2026-12-26T19:30:00Z",
-      "channels": [
-        "Hull City",
-        "Liverpool",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "nba",
       "title": "Portland Trail Blazers @ Washington Wizards",
@@ -1182,19 +1146,6 @@
     },
     {
       "slug": "soccer",
-      "title": "Arsenal @ Fulham",
-      "description": "SOCCER · Arsenal @ Fulham",
-      "start_utc": "2026-12-30T19:30:00Z",
-      "end_utc": "2026-12-30T21:30:00Z",
-      "channels": [
-        "Fulham",
-        "Arsenal",
-        "Satellite Radio Channel 249",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
       "title": "Sunderland @ Manchester United",
       "description": "SOCCER · Sunderland @ Manchester United",
       "start_utc": "2026-12-30T19:30:00Z",
@@ -1208,14 +1159,14 @@
     },
     {
       "slug": "soccer",
-      "title": "Chelsea @ Ipswich",
-      "description": "SOCCER · Chelsea @ Ipswich",
-      "start_utc": "2026-12-30T20:15:00Z",
-      "end_utc": "2026-12-30T22:15:00Z",
+      "title": "Arsenal @ Fulham",
+      "description": "SOCCER · Arsenal @ Fulham",
+      "start_utc": "2026-12-30T19:30:00Z",
+      "end_utc": "2026-12-30T21:30:00Z",
       "channels": [
-        "Ipswich",
-        "Chelsea",
-        "Satellite Radio Channel 250",
+        "Fulham",
+        "Arsenal",
+        "Satellite Radio Channel 249",
         "SiriusXM FC"
       ]
     },
@@ -1228,6 +1179,19 @@
       "channels": [
         "Aston Villa",
         "Liverpool",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Chelsea @ Ipswich",
+      "description": "SOCCER · Chelsea @ Ipswich",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "end_utc": "2026-12-30T22:15:00Z",
+      "channels": [
+        "Ipswich",
+        "Chelsea",
+        "Satellite Radio Channel 250",
         "SiriusXM FC"
       ]
     },
@@ -1775,18 +1739,6 @@
     },
     {
       "slug": "soccer",
-      "title": "Ipswich @ Arsenal",
-      "description": "SOCCER · Ipswich @ Arsenal",
-      "start_utc": "2027-01-02T15:00:00Z",
-      "end_utc": "2027-01-02T17:00:00Z",
-      "channels": [
-        "Arsenal",
-        "Ipswich",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
       "title": "Coventry City @ Liverpool",
       "description": "SOCCER · Coventry City @ Liverpool",
       "start_utc": "2027-01-02T15:00:00Z",
@@ -1795,6 +1747,18 @@
         "Liverpool",
         "Coventry City",
         "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Ipswich @ Arsenal",
+      "description": "SOCCER · Ipswich @ Arsenal",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "end_utc": "2027-01-02T17:00:00Z",
+      "channels": [
+        "Arsenal",
+        "Ipswich",
         "SiriusXM FC"
       ]
     },
@@ -2722,19 +2686,6 @@
     },
     {
       "slug": "soccer",
-      "title": "Tottenham @ Fulham",
-      "description": "SOCCER · Tottenham @ Fulham",
-      "start_utc": "2027-01-06T19:30:00Z",
-      "end_utc": "2027-01-06T21:30:00Z",
-      "channels": [
-        "Fulham",
-        "Tottenham",
-        "Satellite Radio Channel 248",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
       "title": "Chelsea @ Crystal Palace",
       "description": "SOCCER · Chelsea @ Crystal Palace",
       "start_utc": "2027-01-06T19:30:00Z",
@@ -2743,6 +2694,19 @@
         "Crystal Palace",
         "Chelsea",
         "Satellite Radio Channel 247",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
+      "title": "Tottenham @ Fulham",
+      "description": "SOCCER · Tottenham @ Fulham",
+      "start_utc": "2027-01-06T19:30:00Z",
+      "end_utc": "2027-01-06T21:30:00Z",
+      "channels": [
+        "Fulham",
+        "Tottenham",
+        "Satellite Radio Channel 248",
         "SiriusXM FC"
       ]
     },
