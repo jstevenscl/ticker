@@ -1,60 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:11:03Z",
+  "generated_at": "2026-12-26T06:08:06Z",
   "events": [
-    {
-      "slug": "nfl",
-      "title": "Buffalo Bills @ Denver Broncos",
-      "description": "NFL · Buffalo Bills @ Denver Broncos",
-      "start_utc": "2026-12-25T21:30:00Z",
-      "end_utc": "2026-12-26T01:30:00Z",
-      "channels": [
-        "Denver Broncos",
-        "Buffalo Bills",
-        "NCAA Play-by-Play 194",
-        "NCAA Play-by-Play 195",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Philadelphia 76ers @ Los Angeles Lakers",
-      "description": "NBA · Philadelphia 76ers @ Los Angeles Lakers",
-      "start_utc": "2026-12-25T22:00:00Z",
-      "end_utc": "2026-12-26T01:00:00Z",
-      "channels": [
-        "Los Angeles Lakers",
-        "Philadelphia 76ers",
-        "SiriusXM NBA Radio",
-        "Mad Dog Sports Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-      "description": "NBA · Oklahoma City Thunder @ Minnesota Timberwolves",
-      "start_utc": "2026-12-26T01:00:00Z",
-      "end_utc": "2026-12-26T04:00:00Z",
-      "channels": [
-        "Minnesota Timberwolves",
-        "Oklahoma City Thunder",
-        "SiriusXM NBA Radio",
-        "Mad Dog Sports Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Los Angeles Rams @ Seattle Seahawks",
-      "description": "NFL · Los Angeles Rams @ Seattle Seahawks",
-      "start_utc": "2026-12-26T01:15:00Z",
-      "end_utc": "2026-12-26T05:15:00Z",
-      "channels": [
-        "Seattle Seahawks",
-        "Los Angeles Rams",
-        "NCAA Play-by-Play 192",
-        "NCAA Play-by-Play 193",
-        "SiriusXM NFL Radio"
-      ]
-    },
     {
       "slug": "nba",
       "title": "Denver Nuggets @ Golden State Warriors",
@@ -287,18 +233,6 @@
     },
     {
       "slug": "nba",
-      "title": "Phoenix Suns @ Dallas Mavericks",
-      "description": "NBA · Phoenix Suns @ Dallas Mavericks",
-      "start_utc": "2026-12-27T01:00:00Z",
-      "end_utc": "2026-12-27T04:00:00Z",
-      "channels": [
-        "Dallas Mavericks",
-        "Phoenix Suns",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Detroit Pistons @ Chicago Bulls",
       "description": "NBA · Detroit Pistons @ Chicago Bulls",
       "start_utc": "2026-12-27T01:00:00Z",
@@ -307,6 +241,18 @@
         "Chicago Bulls",
         "Detroit Pistons",
         "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Phoenix Suns @ Dallas Mavericks",
+      "description": "NBA · Phoenix Suns @ Dallas Mavericks",
+      "start_utc": "2026-12-27T01:00:00Z",
+      "end_utc": "2026-12-27T04:00:00Z",
+      "channels": [
+        "Dallas Mavericks",
+        "Phoenix Suns",
         "SiriusXM NBA Radio"
       ]
     },
@@ -414,29 +360,15 @@
     },
     {
       "slug": "nfl",
-      "title": "Carolina Panthers @ Pittsburgh Steelers",
-      "description": "NFL · Carolina Panthers @ Pittsburgh Steelers",
+      "title": "Cleveland Browns @ Baltimore Ravens",
+      "description": "NFL · Cleveland Browns @ Baltimore Ravens",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc": "2026-12-27T22:00:00Z",
       "channels": [
-        "Pittsburgh Steelers",
-        "Carolina Panthers",
-        "NCAA Play-by-Play 195",
-        "Satellite Radio Channel 263",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Arizona Cardinals @ New Orleans Saints",
-      "description": "NFL · Arizona Cardinals @ New Orleans Saints",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc": "2026-12-27T22:00:00Z",
-      "channels": [
-        "New Orleans Saints",
-        "Arizona Cardinals",
-        "NCAA Play-by-Play 196",
-        "Satellite Radio Channel 265",
+        "Baltimore Ravens",
+        "Cleveland Browns",
+        "NCAA Play-by-Play 192",
+        "Satellite Radio Channel 261",
         "SiriusXM NFL Radio"
       ]
     },
@@ -456,29 +388,15 @@
     },
     {
       "slug": "nfl",
-      "title": "Cleveland Browns @ Baltimore Ravens",
-      "description": "NFL · Cleveland Browns @ Baltimore Ravens",
+      "title": "Carolina Panthers @ Pittsburgh Steelers",
+      "description": "NFL · Carolina Panthers @ Pittsburgh Steelers",
       "start_utc": "2026-12-27T18:00:00Z",
       "end_utc": "2026-12-27T22:00:00Z",
       "channels": [
-        "Baltimore Ravens",
-        "Cleveland Browns",
-        "NCAA Play-by-Play 192",
-        "Satellite Radio Channel 261",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Los Angeles Chargers @ Miami Dolphins",
-      "description": "NFL · Los Angeles Chargers @ Miami Dolphins",
-      "start_utc": "2026-12-27T18:00:00Z",
-      "end_utc": "2026-12-27T22:00:00Z",
-      "channels": [
-        "Miami Dolphins",
-        "Los Angeles Chargers",
-        "NCAA Play-by-Play 194",
-        "Satellite Radio Channel 264",
+        "Pittsburgh Steelers",
+        "Carolina Panthers",
+        "NCAA Play-by-Play 195",
+        "Satellite Radio Channel 263",
         "SiriusXM NFL Radio"
       ]
     },
@@ -493,6 +411,34 @@
         "Tampa Bay Buccaneers",
         "NCAA Play-by-Play 193",
         "Satellite Radio Channel 262",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Arizona Cardinals @ New Orleans Saints",
+      "description": "NFL · Arizona Cardinals @ New Orleans Saints",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc": "2026-12-27T22:00:00Z",
+      "channels": [
+        "New Orleans Saints",
+        "Arizona Cardinals",
+        "NCAA Play-by-Play 196",
+        "Satellite Radio Channel 265",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Los Angeles Chargers @ Miami Dolphins",
+      "description": "NFL · Los Angeles Chargers @ Miami Dolphins",
+      "start_utc": "2026-12-27T18:00:00Z",
+      "end_utc": "2026-12-27T22:00:00Z",
+      "channels": [
+        "Miami Dolphins",
+        "Los Angeles Chargers",
+        "NCAA Play-by-Play 194",
+        "Satellite Radio Channel 264",
         "SiriusXM NFL Radio"
       ]
     },
@@ -584,14 +530,14 @@
     },
     {
       "slug": "nba",
-      "title": "Charlotte Hornets @ Miami Heat",
-      "description": "NBA · Charlotte Hornets @ Miami Heat",
+      "title": "Washington Wizards @ Cleveland Cavaliers",
+      "description": "NBA · Washington Wizards @ Cleveland Cavaliers",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc": "2026-12-28T02:00:00Z",
       "channels": [
-        "Miami Heat",
-        "Charlotte Hornets",
-        "SLAM Radio",
+        "Cleveland Cavaliers",
+        "Washington Wizards",
+        "Satellite Radio Channel 217",
         "SiriusXM NBA Radio"
       ]
     },
@@ -636,14 +582,14 @@
     },
     {
       "slug": "nba",
-      "title": "Washington Wizards @ Cleveland Cavaliers",
-      "description": "NBA · Washington Wizards @ Cleveland Cavaliers",
+      "title": "Charlotte Hornets @ Miami Heat",
+      "description": "NBA · Charlotte Hornets @ Miami Heat",
       "start_utc": "2026-12-27T23:00:00Z",
       "end_utc": "2026-12-28T02:00:00Z",
       "channels": [
-        "Cleveland Cavaliers",
-        "Washington Wizards",
-        "Satellite Radio Channel 217",
+        "Miami Heat",
+        "Charlotte Hornets",
+        "SLAM Radio",
         "SiriusXM NBA Radio"
       ]
     },
@@ -2242,29 +2188,15 @@
     },
     {
       "slug": "nfl",
-      "title": "Los Angeles Rams @ Tampa Bay Buccaneers",
-      "description": "NFL · Los Angeles Rams @ Tampa Bay Buccaneers",
+      "title": "New Orleans Saints @ Atlanta Falcons",
+      "description": "NFL · New Orleans Saints @ Atlanta Falcons",
       "start_utc": "2027-01-03T18:00:00Z",
       "end_utc": "2027-01-03T22:00:00Z",
       "channels": [
-        "Tampa Bay Buccaneers",
-        "Los Angeles Rams",
-        "NCAA Play-by-Play 192",
-        "Satellite Radio Channel 261",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "Minnesota Vikings @ New York Jets",
-      "description": "NFL · Minnesota Vikings @ New York Jets",
-      "start_utc": "2027-01-03T18:00:00Z",
-      "end_utc": "2027-01-03T22:00:00Z",
-      "channels": [
-        "New York Jets",
-        "Minnesota Vikings",
-        "NCAA Play-by-Play 198",
-        "Satellite Radio Channel 267",
+        "Atlanta Falcons",
+        "New Orleans Saints",
+        "NCAA Play-by-Play 193",
+        "Satellite Radio Channel 262",
         "SiriusXM NFL Radio"
       ]
     },
@@ -2284,29 +2216,15 @@
     },
     {
       "slug": "nfl",
-      "title": "Pittsburgh Steelers @ Tennessee Titans",
-      "description": "NFL · Pittsburgh Steelers @ Tennessee Titans",
+      "title": "New York Giants @ Dallas Cowboys",
+      "description": "NFL · New York Giants @ Dallas Cowboys",
       "start_utc": "2027-01-03T18:00:00Z",
       "end_utc": "2027-01-03T22:00:00Z",
       "channels": [
-        "Tennessee Titans",
-        "Pittsburgh Steelers",
-        "NCAA Play-by-Play 199",
-        "Satellite Radio Channel 268",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
-      "title": "New Orleans Saints @ Atlanta Falcons",
-      "description": "NFL · New Orleans Saints @ Atlanta Falcons",
-      "start_utc": "2027-01-03T18:00:00Z",
-      "end_utc": "2027-01-03T22:00:00Z",
-      "channels": [
-        "Atlanta Falcons",
-        "New Orleans Saints",
-        "NCAA Play-by-Play 193",
-        "Satellite Radio Channel 262",
+        "Dallas Cowboys",
+        "New York Giants",
+        "NCAA Play-by-Play 196",
+        "Satellite Radio Channel 265",
         "SiriusXM NFL Radio"
       ]
     },
@@ -2326,15 +2244,43 @@
     },
     {
       "slug": "nfl",
-      "title": "New York Giants @ Dallas Cowboys",
-      "description": "NFL · New York Giants @ Dallas Cowboys",
+      "title": "Minnesota Vikings @ New York Jets",
+      "description": "NFL · Minnesota Vikings @ New York Jets",
       "start_utc": "2027-01-03T18:00:00Z",
       "end_utc": "2027-01-03T22:00:00Z",
       "channels": [
-        "Dallas Cowboys",
-        "New York Giants",
-        "NCAA Play-by-Play 196",
-        "Satellite Radio Channel 265",
+        "New York Jets",
+        "Minnesota Vikings",
+        "NCAA Play-by-Play 198",
+        "Satellite Radio Channel 267",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Los Angeles Rams @ Tampa Bay Buccaneers",
+      "description": "NFL · Los Angeles Rams @ Tampa Bay Buccaneers",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc": "2027-01-03T22:00:00Z",
+      "channels": [
+        "Tampa Bay Buccaneers",
+        "Los Angeles Rams",
+        "NCAA Play-by-Play 192",
+        "Satellite Radio Channel 261",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Pittsburgh Steelers @ Tennessee Titans",
+      "description": "NFL · Pittsburgh Steelers @ Tennessee Titans",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc": "2027-01-03T22:00:00Z",
+      "channels": [
+        "Tennessee Titans",
+        "Pittsburgh Steelers",
+        "NCAA Play-by-Play 199",
+        "Satellite Radio Channel 268",
         "SiriusXM NFL Radio"
       ]
     },
@@ -2381,20 +2327,6 @@
     },
     {
       "slug": "nfl",
-      "title": "Philadelphia Eagles @ San Francisco 49ers",
-      "description": "NFL · Philadelphia Eagles @ San Francisco 49ers",
-      "start_utc": "2027-01-03T21:25:00Z",
-      "end_utc": "2027-01-04T01:25:00Z",
-      "channels": [
-        "San Francisco 49ers",
-        "Philadelphia Eagles",
-        "NCAA Play-by-Play 193",
-        "Satellite Radio Channel 262",
-        "SiriusXM NFL Radio"
-      ]
-    },
-    {
-      "slug": "nfl",
       "title": "Detroit Lions @ Chicago Bears",
       "description": "NFL · Detroit Lions @ Chicago Bears",
       "start_utc": "2027-01-03T21:25:00Z",
@@ -2404,6 +2336,20 @@
         "Detroit Lions",
         "NCAA Play-by-Play 192",
         "Satellite Radio Channel 261",
+        "SiriusXM NFL Radio"
+      ]
+    },
+    {
+      "slug": "nfl",
+      "title": "Philadelphia Eagles @ San Francisco 49ers",
+      "description": "NFL · Philadelphia Eagles @ San Francisco 49ers",
+      "start_utc": "2027-01-03T21:25:00Z",
+      "end_utc": "2027-01-04T01:25:00Z",
+      "channels": [
+        "San Francisco 49ers",
+        "Philadelphia Eagles",
+        "NCAA Play-by-Play 193",
+        "Satellite Radio Channel 262",
         "SiriusXM NFL Radio"
       ]
     },
