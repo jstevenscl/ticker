@@ -1734,13 +1734,77 @@ def _fetch_live_channel_catalog():
     return channels
 
 
+# Aliases (old/renamed channel names -> current names) are published next to the EPG on GitHub
+# Pages and refreshed by CI after every lineup change, so a lineup change needs no plugin release.
+# The copy in the zip is only the fallback for when Pages can't be reached.
+ALIASES_URL = "https://jstevenscl.github.io/ticker/lib/channel_aliases.json"
+ALIASES_TTL = 3600  # seconds; the rest of the channel cache lives CACHE_TTL (24h)
+
+
+def _valid_aliases(raw):
+    """Flat {alias: name} dict of non-empty strings, else None."""
+    if isinstance(raw, dict) and "aliases" in raw and isinstance(raw["aliases"], dict):
+        raw = raw["aliases"]
+    if not isinstance(raw, dict) or not raw:
+        return None
+    if not all(isinstance(k, str) and isinstance(v, str) and k and v for k, v in raw.items()):
+        return None
+    return raw
+
+
+def _load_bundled_aliases():
+    if os.path.exists(_BUNDLED_ALIASES):
+        try:
+            with open(_BUNDLED_ALIASES, encoding="utf-8") as f:
+                aliases = _valid_aliases(json.load(f))
+            if aliases:
+                logger.info(f"ticker: loaded {len(aliases)} aliases from bundled channel_aliases.json")
+                return aliases
+        except Exception as e:
+            logger.error(f"ticker: failed to load bundled channel_aliases.json: {e}")
+    return {}
+
+
+def _fetch_live_aliases():
+    """Aliases from GitHub Pages, or None. A list that is less than half the size of the bundled
+    one is treated as damaged and ignored."""
+    try:
+        req = urllib.request.Request(ALIASES_URL, headers={"User-Agent": "Ticker/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            aliases = _valid_aliases(json.loads(r.read()))
+        if not aliases:
+            raise ValueError("not a flat alias dict")
+        bundled = _load_bundled_aliases()
+        if bundled and len(aliases) < len(bundled) // 2:
+            raise ValueError(f"only {len(aliases)} entries (bundled has {len(bundled)})")
+        logger.info(f"ticker: loaded {len(aliases)} aliases from {ALIASES_URL}")
+        return aliases
+    except Exception as e:
+        logger.warning(f"ticker: live alias fetch failed ({e}) -- using previous or bundled aliases")
+        return None
+
+
 def _get_channel_data(force=False):
-    if not force and os.path.exists(CHANNEL_CACHE_FILE):
+    prev_aliases, prev_aliases_at = {}, 0
+    if os.path.exists(CHANNEL_CACHE_FILE):
         try:
             with open(CHANNEL_CACHE_FILE, encoding="utf-8") as f:
                 cache = json.load(f)
-            if cache.get("fetched_at", 0) + CACHE_TTL > time.time() and cache.get("channels"):
-                return cache["channels"], cache.get("aliases", {})
+            prev_aliases = cache.get("aliases") or {}
+            prev_aliases_at = cache.get("aliases_fetched_at", 0)
+            if not force and cache.get("fetched_at", 0) + CACHE_TTL > time.time() and cache.get("channels"):
+                if prev_aliases and prev_aliases_at + ALIASES_TTL > time.time():
+                    return cache["channels"], prev_aliases
+                # Channels are fresh but the aliases are over an hour old: refresh only the aliases.
+                live = _fetch_live_aliases()
+                if live:
+                    cache["aliases"], cache["aliases_fetched_at"] = live, time.time()
+                    tmp = CHANNEL_CACHE_FILE + ".tmp"
+                    with open(tmp, "w", encoding="utf-8") as f:
+                        json.dump(cache, f)
+                    os.replace(tmp, CHANNEL_CACHE_FILE)
+                    return cache["channels"], live
+                return cache["channels"], {**prev_aliases, **_load_bundled_aliases()}
         except Exception:
             pass
 
@@ -1764,22 +1828,18 @@ def _get_channel_data(force=False):
     elif not channels:
         logger.warning("ticker: bundled channels.json not found and live fetch failed — channel matching unavailable")
 
-    # Load aliases — bundled file, flat dict format
-    if os.path.exists(_BUNDLED_ALIASES):
-        try:
-            with open(_BUNDLED_ALIASES, encoding="utf-8") as f:
-                raw = json.load(f)
-            # Support both flat dict and wrapped {"aliases": {...}} format
-            aliases = raw.get("aliases", raw) if isinstance(raw, dict) and "aliases" in raw else raw
-            logger.info(f"ticker: loaded {len(aliases)} aliases from bundled channel_aliases.json")
-        except Exception as e:
-            logger.error(f"ticker: failed to load bundled channel_aliases.json: {e}")
+    # Aliases: live from Pages, else the last good copy in the cache, else the bundled file.
+    aliases = _fetch_live_aliases()
+    aliases_at = time.time()
+    if not aliases:
+        aliases, aliases_at = {**prev_aliases, **_load_bundled_aliases()}, 0
 
     if channels:
         os.makedirs(_DATA_DIR, exist_ok=True)
         tmp = CHANNEL_CACHE_FILE + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            json.dump({"fetched_at": time.time(), "channels": channels, "aliases": aliases}, f)
+            json.dump({"fetched_at": time.time(), "channels": channels, "aliases": aliases,
+                       "aliases_fetched_at": aliases_at}, f)
         os.replace(tmp, CHANNEL_CACHE_FILE)
 
     return channels, aliases

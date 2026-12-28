@@ -1,6 +1,6 @@
 # Ticker
 
-![Version](https://img.shields.io/badge/version-0.7.01-blue)
+![Version](https://img.shields.io/badge/version-0.7.02-blue)
 
 A [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) plugin that injects dynamic text overlays into IPTV channels via FFmpeg. Ticker clones the channel's existing stream profile, injects overlay parameters, and restores the original profile on disable — the source profile is never modified.
 
@@ -17,6 +17,10 @@ Ticker uses Dispatcharr's [`{channelId}` stream profile token](https://github.co
 Dispatcharr 0.34 introduced the plugin format Ticker 0.6 is built on, so 0.6 cannot be installed on 0.33 or older. On an older Dispatcharr, open Ticker in **Find Plugins** and choose a 0.5.x version from the version picker.
 
 **Upgrading from 0.5.x on Dispatcharr 0.34+?** Update from the plugin page. Your settings and running tickers are kept, and the group and league settings convert to the new pickers automatically.
+
+## What's new in 0.7.02
+
+- **Lineup renames no longer need a Ticker update.** Ticker now downloads its list of old and renamed channel names automatically (and falls back to the copy built in if it can't), so channels matched by an old name keep working after SiriusXM changes its lineup.
 
 ## What's new in 0.7.01
 

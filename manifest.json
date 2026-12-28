@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:47:14Z",
+  "generated_at": "2026-12-28T16:02:33Z",
   "manifest": {
     "registry_url": "https://github.com/jstevenscl/ticker",
     "registry_name": "jstevenscl/ticker",
@@ -11,12 +11,12 @@
         "description": "Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS Weather Alerts",
         "manifest_url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/manifest.json",
         "author": "jstevenscl",
-        "last_updated": "2026-12-28T15:47:14Z",
-        "latest_version": "0.7.01",
-        "latest_md5": "9744e731228535be5f10c30608c89913",
-        "latest_sha256": "3910cd4b9818992fc7bb45746f3dfe436f21f104c109c58ecb4b78212ca7b99e",
+        "last_updated": "2026-12-28T16:02:33Z",
+        "latest_version": "0.7.02",
+        "latest_md5": "0c592020d04f00a6c86d1705194811f7",
+        "latest_sha256": "7c638ea481f6c844aa0164ca3a2151e6990746c4efa71a3cef6fca373b003b4d",
         "latest_url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-latest.zip",
-        "latest_size": 2205318,
+        "latest_size": 2206024,
         "min_dispatcharr_version": "0.34.0"
       }
     ]
