@@ -835,17 +835,6 @@
     "sxm_entity_id": "9222",
     "lookaround_channel_id": "9c50e3df-a38c-5c62-d45f-7665f89d2f06"
   },
-  "smokey's holidaysoultown": {
-    "name": "Smokey's HolidaySoulTown",
-    "description": "Celebrate the season with Smokey Robinson and soulful holiday favorites from the 60s and 70s! From Motown classics by The Miracles, The Supremes, and The Jackson 5 to holiday soul from Otis Redding and Lou Rawls, it's all in Smokey's Holiday Soul Town!",
-    "genre": "Holiday",
-    "sxm_number": 74,
-    "seasonal": true,
-    "logo_url": "https://stellartunerlog.com/logos/9346.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9346",
-    "lookaround_channel_id": "1809a154-5d8c-344d-14e8-fa6171dc1c46"
-  },
   "buffalo sabres": {
     "name": "Buffalo Sabres",
     "description": "Live hometown play-by-play coverage of the Buffalo Sabres",
@@ -922,6 +911,17 @@
     "sxm_logo_src": "if/e7/e7adf84aa95a381faa929ce2a9dd7c41_1776199672.png",
     "sxm_entity_id": "8186",
     "lookaround_channel_id": "a44e273d-a7e5-c358-a8ae-39dc91ca9c30"
+  },
+  "siriusxm 144": {
+    "name": "SiriusXM 144",
+    "description": "SiriusXM 144",
+    "genre": "Pop",
+    "sxm_number": 144,
+    "seasonal": null,
+    "logo_url": "https://stellartunerlog.com/logos/9351.png",
+    "sxm_logo_src": "",
+    "sxm_entity_id": "9351",
+    "lookaround_channel_id": "fdfed5ae-6fb9-338f-342b-e8a922970123"
   },
   "sports 963": {
     "name": "Sports 963",
@@ -1176,12 +1176,12 @@
     "sxm_entity_id": "classicvinyl",
     "lookaround_channel_id": "5ad8659a-414a-9e26-b973-f5a229d788dd"
   },
-  "fallon holiday seasoning": {
-    "name": "Fallon Holiday Seasoning",
-    "description": "Celebrate the season with a mix of classic holiday songs personally picked by Jimmy Fallon, plus funny stories, famous friends and holiday dedications to fans around the world. You'll hear holiday music from all genres, including artists like Paul McCartney, the Jonas Brothers, Andy Williams, Justin Timberlake, Ariana Grande, Bing Crosby, Mariah Carey, Run DMC, Michael Bublé, Meghan Trainor, Dolly Parton and more!",
-    "genre": "Holiday",
+  "siriusxm 14": {
+    "name": "SiriusXM 14",
+    "description": "SiriusXM 14",
+    "genre": "Pop",
     "sxm_number": 14,
-    "seasonal": true,
+    "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/9674.png",
     "sxm_logo_src": "",
     "sxm_entity_id": "9674",
@@ -1363,9 +1363,9 @@
     "sxm_entity_id": "9637",
     "lookaround_channel_id": "b379ceb3-de65-766c-72ac-1e018edac9c8"
   },
-  "the kelly clarkson connection": {
-    "name": "The Kelly Clarkson Connection",
-    "description": "The Kelly Clarkson universe hits the airwaves with The Kelly Clarkson Connection! Make yourself comfortable in Kelly's world - you'll be surrounded by the music she loves, music she's inspired by and the stories behind the songs in Kelly's two-decade long catalog of award-winning hits. Experience the chemistry of The Kelly Clarkson Connection!",
+  "siriusxm 12": {
+    "name": "SiriusXM 12",
+    "description": "SiriusXM 12",
     "genre": "Pop",
     "sxm_number": 12,
     "seasonal": null,
@@ -1400,7 +1400,7 @@
     "name": "Smokey's Soul Town",
     "description": "Classic Soul, R&B & Motown from the '60s and '70s live in Smokey's Soul Town! Throughout the day, Smokey shares stories from his career and picks some of his favorites from Hitsville and beyond. Plus hosted DJ shows from The Motown Museum in Detroit. Stevie, Aretha, Otis, Marvin, Jackie, Chaka, The Temptations, The Miracles, The Supremes, The Four Tops and all the Soul you can handle... 24/7 on Smokey's Soul Town!!",
     "genre": "Hip-Hop/R&B",
-    "sxm_number": 292,
+    "sxm_number": 74,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/soultown.png",
     "sxm_logo_src": "aem/b5/b56d97054d4c45b9e5aca9167d3b1d53_1699419936.jpeg",
@@ -1598,7 +1598,7 @@
     "name": "40s Junction",
     "description": "This joint is jumpin'! The swing era lives on as you journey on the Savoy Express to the 40s Junction! A station humming with big bands, vocal stars, and classic melodies from the 1940s. You'll be in 'In The Mood,' to jitterbug and lindy hop! Crooners serenade and harmony groups shine in jazzy orchestras that swing and sway. So, hey hep cats! 'Let's Dance!'",
     "genre": "Jazz/Standards/Classical",
-    "sxm_number": 296,
+    "sxm_number": 71,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/8205.png",
     "sxm_logo_src": "if/a1/a17266aae1c93f5985742041bc5f270c_1765945800.png",
@@ -1752,7 +1752,7 @@
     "name": "Holiday Traditions",
     "description": "Sing-along holiday favorites performed by iconic, time-honored artists through the decades.",
     "genre": "Holiday",
-    "sxm_number": 71,
+    "sxm_number": 602,
     "seasonal": true,
     "logo_url": "https://stellartunerlog.com/logos/9342.png",
     "sxm_logo_src": "if/db/db2e16bf967835d2b4a97a1ca9553459_1756126374.png",
@@ -1770,11 +1770,22 @@
     "sxm_entity_id": "9426",
     "lookaround_channel_id": "8a53ab2f-e2bb-5f5f-bb74-b073f7a82647"
   },
+  "siriusxm 300": {
+    "name": "SiriusXM 300",
+    "description": "SiriusXM 300",
+    "genre": "Pop",
+    "sxm_number": 300,
+    "seasonal": null,
+    "logo_url": "https://stellartunerlog.com/logos/9353.png",
+    "sxm_logo_src": "",
+    "sxm_entity_id": "9353",
+    "lookaround_channel_id": "b8c4de96-afd9-85ee-7e5f-95c2e380ab65"
+  },
   "message worship": {
     "name": "Message Worship",
     "description": "Uplifting worship music that sings to God. It's the music you hear and sing in your Sunday service.",
     "genre": "Christian",
-    "sxm_number": 295,
+    "sxm_number": 79,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/9675.png",
     "sxm_logo_src": "",
@@ -1957,17 +1968,6 @@
     "sxm_entity_id": "9238",
     "lookaround_channel_id": "13f5be5d-1ca3-60bd-16d3-e77375a15f29"
   },
-  "noël incontournable": {
-    "name": "Noël Incontournable",
-    "description": "Francophone Christmas classics and contemporary holiday hits from the 60s to today with music from Ginette Reno, Bruno Pelletier and Laurence Nerbonne.",
-    "genre": "Holiday",
-    "sxm_number": 640,
-    "seasonal": null,
-    "logo_url": "https://stellartunerlog.com/logos/9559.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9559",
-    "lookaround_channel_id": "c1763aa8-6534-2e12-acdf-2185f3b59fe8"
-  },
   "wip philadelphia": {
     "name": "WIP Philadelphia",
     "description": "Sports Radio 94 WIP brings you the latest sports talk, breaking news, interviews, game coverage, analysis, and podcasts from the top personalities, hosts, and reporters in Philadelphia. We're also the radio home of the Eagles and Phillies.",
@@ -1983,7 +1983,7 @@
     "name": "Holly",
     "description": "Merry and bright holiday hits featuring songs by Mariah Carey, Michael Bublé, Dean Martin, Kelly Clarkson, Pentatonix, Josh Groban, John Legend, Brenda Lee, Train, Gwen Stefani, and more.",
     "genre": "Holiday",
-    "sxm_number": 144,
+    "sxm_number": 600,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/9343.png",
     "sxm_logo_src": "",
@@ -2044,17 +2044,6 @@
     "sxm_logo_src": "if/05/0570f6c3a3dc3013b1eeb517347b2a60_1752763581.png",
     "sxm_entity_id": "9366",
     "lookaround_channel_id": "d8a071ae-c656-bbdb-a4ec-cbc1d71b2740"
-  },
-  "mannheim steamroller": {
-    "name": "Mannheim Steamroller",
-    "description": "Celebrate the holidays with Chip Davis of Mannheim Steamroller featuring their signature blend of symphonic, new age and rock inspired Christmas music. Explore more than three decades of their majestic sounds plus Chip's groundbreaking Fresh Aire music.",
-    "genre": "Holiday",
-    "sxm_number": 620,
-    "seasonal": null,
-    "logo_url": "https://stellartunerlog.com/logos/9591.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9591",
-    "lookaround_channel_id": "164e2592-cbd8-900c-6201-2fe759db6211"
   },
   "savior sunday daily": {
     "name": "Savior Sunday Daily",
@@ -2269,7 +2258,7 @@
     "name": "Christmas Spirit",
     "description": "Christmas music and family holiday favorites all from contemporary Christian artists heard on The Message. Here, the reason for the season is not just remembered, He's celebrated in song, commercial free!",
     "genre": "Holiday",
-    "sxm_number": 79,
+    "sxm_number": 610,
     "seasonal": true,
     "logo_url": "https://stellartunerlog.com/logos/9489.png",
     "sxm_logo_src": "",
@@ -3211,17 +3200,6 @@
     "sxm_entity_id": "siriuspatriot",
     "lookaround_channel_id": "6739babb-7975-e60e-1835-fbacd4bbd855"
   },
-  "holiday pops": {
-    "name": "Holiday Pops",
-    "description": "Celebrate the season with classical music that captures the warmth, nostalgia, and wonder of Christmas. From radiant choirs to beloved orchestral favorites, enjoy treasured works by Handel, Tchaikovsky and John Rutter, alongside performances by King's College Choir, the Boston Pops, the Tabernacle Choir, and more.",
-    "genre": "Holiday",
-    "sxm_number": 622,
-    "seasonal": true,
-    "logo_url": "https://stellartunerlog.com/logos/9344.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9344",
-    "lookaround_channel_id": "7bd88d44-6398-8733-a7a7-3858468c55a8"
-  },
   "sports 964": {
     "name": "Sports 964",
     "description": "College Sports PXP & More",
@@ -3232,17 +3210,6 @@
     "sxm_logo_src": "",
     "sxm_entity_id": "9224",
     "lookaround_channel_id": "fbf3f7ed-b12d-410e-e527-d3100d90acee"
-  },
-  "trans-siberianorchradio": {
-    "name": "Trans-SiberianOrchRadio",
-    "description": "'Tis the season to rock with Trans-Siberian Orchestra, where the grandeur of classical music meets the power of rock. Experience the drama, wonder, and excitement of Christmas through electric guitars, soaring vocals, and cinematic storytelling, along with the band's iconic holiday albums and exclusive concert recordings.",
-    "genre": "Holiday",
-    "sxm_number": 621,
-    "seasonal": null,
-    "logo_url": "https://stellartunerlog.com/logos/9612.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9612",
-    "lookaround_channel_id": "799b6a46-163c-1f97-4d0c-5454b5c1842b"
   },
   "potus politics": {
     "name": "POTUS Politics",
@@ -3266,17 +3233,6 @@
     "sxm_entity_id": "9279",
     "lookaround_channel_id": "68e21caa-814a-baf0-c0e0-9277c5dbac18"
   },
-  "jolly christmas": {
-    "name": "Jolly Christmas",
-    "description": "Celebrate the season with an upbeat mix of holiday hits and familiar favorites. From timeless classics to modern seasonal songs, enjoy feel-good music made for singing along.",
-    "genre": "Holiday",
-    "sxm_number": 608,
-    "seasonal": true,
-    "logo_url": "https://stellartunerlog.com/logos/9521.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9521",
-    "lookaround_channel_id": "b529697a-7923-3f82-5cf6-af9b95f837b4"
-  },
   "krsk portland": {
     "name": "KRSK Portland",
     "description": "Portland's largest and longest running sports network is 105.1 The Fan, the Rose City's home of the Oregon Ducks and Seattle Seahawks is live and local 7 days a week.",
@@ -3287,17 +3243,6 @@
     "sxm_logo_src": "",
     "sxm_entity_id": "9707",
     "lookaround_channel_id": "ab13e6e2-a08c-4877-4134-322ca5eba7a3"
-  },
-  "hallmark radio": {
-    "name": "Hallmark Radio",
-    "description": "Hallmark Radio is back for the holidays, featuring timeless Christmas music and carols that celebrate the joy of the season. Hear the songs you love including new music from this year's Hallmark holiday movies. Hallmark Radio is the perfect way to embrace the wonder of the season with loved ones near & far. Listen all season long!",
-    "genre": "Holiday",
-    "sxm_number": 300,
-    "seasonal": null,
-    "logo_url": "https://stellartunerlog.com/logos/9483.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9483",
-    "lookaround_channel_id": "acf8556b-03f4-e739-554f-464d50ba738d"
   },
   "the jeff lewis channel": {
     "name": "The Jeff Lewis Channel",
@@ -3684,9 +3629,9 @@
     "sxm_entity_id": "9214",
     "lookaround_channel_id": "0a175ec0-92ce-a329-b9a4-4194d282b012"
   },
-  "billboard 2026 #1s": {
-    "name": "Billboard 2026 #1s",
-    "description": "2026 went by in a flash, let's wrap it up with a look back at Billboard number 1s. The biggest stars & the biggest songs from 2026 and flashbacks to #1 pop, hip-hop, rock, Latin & country hits so far this decade.",
+  "limited edition 2": {
+    "name": "Limited Edition 2",
+    "description": "An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.",
     "genre": "Pop",
     "sxm_number": 502,
     "seasonal": true,
@@ -3805,8 +3750,8 @@
     "sxm_entity_id": "siriuspops",
     "lookaround_channel_id": "a8465da9-2ce2-9b01-6679-e67c5066697b"
   },
-  "kilt houston": {
-    "name": "KILT Houston",
+  "kikk houston": {
+    "name": "KIKK Houston",
     "description": "Sports Radio 610 is Houston's sports leader. Bringing you insider access and exclusive content on the official home of the Houston Texans.",
     "genre": "Sports Talk",
     "sxm_number": 178,
@@ -4146,17 +4091,6 @@
     "sxm_entity_id": "9271",
     "lookaround_channel_id": "f30229a8-c154-306c-11e2-7cb9ecd6d4f7"
   },
-  "radio hanukkah": {
-    "name": "Radio Hanukkah",
-    "description": "Extensive collection of Hanukkah-themed music, including contemporary, traditional and children's selections as well as daily reflections and prayers related to the holiday.",
-    "genre": "Holiday",
-    "sxm_number": 638,
-    "seasonal": null,
-    "logo_url": "https://stellartunerlog.com/logos/9349.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9349",
-    "lookaround_channel_id": "cb17680a-1ce9-87d5-3bb2-267fdbf798c9"
-  },
   "north americana": {
     "name": "North Americana",
     "description": "Today's Americana and alternative country meets yesterday's folk, rock & roots; from Alabama Shakes and Blue Rodeo to Brandi Carlile and Neil Young.",
@@ -4326,7 +4260,7 @@
     "name": "Prime Country",
     "description": "This is where country music from the '80s and '90s lives. Garth Brooks, Reba McEntire, George Strait, Shania Twain, Alan Jackson, and Randy Travis all play here.",
     "genre": "Country",
-    "sxm_number": 294,
+    "sxm_number": 58,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/primecountry.png",
     "sxm_logo_src": "aem/2d/2db8cd9cbbaa9ad75b7981ed6528495c_1707515753.jpeg",
@@ -5169,17 +5103,6 @@
     "sxm_entity_id": "9690",
     "lookaround_channel_id": "abc1fbcc-e8bc-ec50-dd5d-36b084ca54b1"
   },
-  "country christmas": {
-    "name": "Country Christmas",
-    "description": "Classic and contemporary country stars come together with both traditional and original holiday songs to make the season bright. Hear music from artists including George Strait, Carrie Underwood, Willie Nelson, Lainey Wilson and more.",
-    "genre": "Holiday",
-    "sxm_number": 58,
-    "seasonal": true,
-    "logo_url": "https://stellartunerlog.com/logos/9345.png",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "9345",
-    "lookaround_channel_id": "71dbb5a0-8995-958b-e139-b63b2864cabb"
-  },
   "billboard top 500": {
     "name": "Billboard Top 500",
     "description": "It's a countdown of the Top 500 Summer Hits according to Billboard including songs by Mariah Carey, The Police, Lil Nas X, Bee Gees, Katy Perry and The Beatles. Eight decades of Summertime songs that bring back memories of long days and warm nights!!!",
@@ -5190,116 +5113,6 @@
     "sxm_logo_src": "",
     "sxm_entity_id": "9571",
     "lookaround_channel_id": "45a553ba-df24-a84a-d197-64e26adc405f"
-  },
-  "jingle jamz": {
-    "name": "Jingle Jamz",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 614,
-    "seasonal": null,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "d3c4bc59-531d-bb7a-1ffa-826f98fab863",
-    "lookaround_channel_id": "d3c4bc59-531d-bb7a-1ffa-826f98fab863"
-  },
-  "real jazz holiday": {
-    "name": "Real Jazz Holiday",
-    "description": "",
-    "genre": "Jazz",
-    "sxm_number": 616,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "a4207021-2829-c584-0d1f-23d035d53897",
-    "lookaround_channel_id": "a4207021-2829-c584-0d1f-23d035d53897"
-  },
-  "cool jazz christmas": {
-    "name": "Cool Jazz Christmas",
-    "description": "",
-    "genre": "Jazz",
-    "sxm_number": 618,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "73bc4275-2d32-8593-9670-2fc95337a1d4",
-    "lookaround_channel_id": "73bc4275-2d32-8593-9670-2fc95337a1d4"
-  },
-  "holiday instrumentals": {
-    "name": "Holiday Instrumentals",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 624,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "df8ba005-0912-e537-4f86-52d3e57c6678",
-    "lookaround_channel_id": "df8ba005-0912-e537-4f86-52d3e57c6678"
-  },
-  "rockin' xmas": {
-    "name": "Rockin' Xmas",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 628,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "0b6a6389-9d4e-b70c-fca4-1a5fc70b456a",
-    "lookaround_channel_id": "0b6a6389-9d4e-b70c-fca4-1a5fc70b456a"
-  },
-  "acoustic christmas": {
-    "name": "Acoustic Christmas",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 630,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "880f15bd-4d22-2d77-a4f4-8f800c305e1b",
-    "lookaround_channel_id": "880f15bd-4d22-2d77-a4f4-8f800c305e1b"
-  },
-  "holiday chill-out": {
-    "name": "Holiday Chill-Out",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 632,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "298527c5-6c53-c1bb-3c55-a7763db52cf6",
-    "lookaround_channel_id": "298527c5-6c53-c1bb-3c55-a7763db52cf6"
-  },
-  "70s/80s holidays": {
-    "name": "70s/80s Holidays",
-    "description": "",
-    "genre": "Holiday",
-    "sxm_number": 634,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "c4c5ce5c-0fd3-1df6-17c6-99a91831d183",
-    "lookaround_channel_id": "c4c5ce5c-0fd3-1df6-17c6-99a91831d183"
-  },
-  "kids christmas": {
-    "name": "Kids Christmas",
-    "description": "",
-    "genre": "Pop",
-    "sxm_number": 636,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "62a54063-b231-410a-db04-755a654228be",
-    "lookaround_channel_id": "62a54063-b231-410a-db04-755a654228be"
-  },
-  "sleep christmas": {
-    "name": "Sleep Christmas",
-    "description": "",
-    "genre": "New Age & Ambient",
-    "sxm_number": 637,
-    "seasonal": true,
-    "logo_url": "",
-    "sxm_logo_src": "",
-    "sxm_entity_id": "53dd4ddb-2626-5cec-0ec4-36bea42a73a2",
-    "lookaround_channel_id": "53dd4ddb-2626-5cec-0ec4-36bea42a73a2"
   },
   "hits 1 hitbound": {
     "name": "Hits 1 Hitbound",
@@ -8391,5 +8204,16 @@
     "sxm_logo_src": "",
     "sxm_entity_id": "72f00637-0b66-0ec7-632b-8d9ed22517b7",
     "lookaround_channel_id": "72f00637-0b66-0ec7-632b-8d9ed22517b7"
+  },
+  "yacht jazz": {
+    "name": "Yacht Jazz",
+    "description": "",
+    "genre": "",
+    "sxm_number": 1329,
+    "seasonal": null,
+    "logo_url": "",
+    "sxm_logo_src": "",
+    "sxm_entity_id": "021eebd2-64a7-f6f0-c22e-d3d8d6fe21e1",
+    "lookaround_channel_id": "021eebd2-64a7-f6f0-c22e-d3d8d6fe21e1"
   }
 }
