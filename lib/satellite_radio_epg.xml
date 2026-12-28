@@ -1311,6 +1311,10 @@
     <display-name>Limited Edition 8</display-name>
     <icon src="https://stellartunerlog.com/logos/9402.png" />
   </channel>
+  <channel id="Limited Edition 9">
+    <display-name>Limited Edition 9</display-name>
+    <icon src="https://stellartunerlog.com/logos/9403.png" />
+  </channel>
   <channel id="Line Dance">
     <display-name>Line Dance</display-name>
   </channel>
@@ -2635,10 +2639,6 @@
   <channel id="The Village">
     <display-name>The Village</display-name>
     <icon src="https://stellartunerlog.com/logos/8227.png" />
-  </channel>
-  <channel id="The Wu-Tang Clan Channel">
-    <display-name>The Wu-Tang Clan Channel</display-name>
-    <icon src="https://stellartunerlog.com/logos/9403.png" />
   </channel>
   <channel id="Today's Country BBQ">
     <display-name>Today's Country BBQ</display-name>
@@ -40055,6 +40055,62 @@
   </programme>
   <programme start="20270111050000 +0000" stop="20270111070000 +0000" channel="Limited Edition 8">
     <title lang="en">Limited Edition 8</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20261228070000 +0000" stop="20261229070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261230070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20261230070000 +0000" stop="20261231070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20270101070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270102070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270104070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270105070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270105070000 +0000" stop="20270106070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270106070000 +0000" stop="20270107070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270107070000 +0000" stop="20270108070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270109070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270109070000 +0000" stop="20270110070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
+    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
+  </programme>
+  <programme start="20270110070000 +0000" stop="20270111070000 +0000" channel="Limited Edition 9">
+    <title lang="en">Limited Edition 9</title>
     <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
   </programme>
   <programme start="20261228070000 +0000" stop="20261229070000 +0000" channel="Line Dance">
@@ -78275,66 +78331,6 @@
   <programme start="20270111020000 +0000" stop="20270111070000 +0000" channel="The Village">
     <title lang="en">The Village</title>
     <desc lang="en">Traditional, contemporary and indie-folk music from the past to today. Hear songs and ballads from songwriters like Bob Dylan, Ellis Paul, Joan Baez, Iron &amp; Wine, Peter Paul &amp; Mary, Dar Williams, Judy Collins, Carolina Chocolate Drops, Pete Seeger, Jesse Welles and more.</desc>
-  </programme>
-  <programme start="20261228070000 +0000" stop="20261229050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261230050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261231050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20261231050000 +0000" stop="20270101050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270102050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270103050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">SiriusXM Limited Edition 9</title>
-    <desc lang="en">SiriusXM Limited Edition 9 on The Wu-Tang Clan Channel</desc>
-  </programme>
-  <programme start="20270103050000 +0000" stop="20270104050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270104050000 +0000" stop="20270105050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270105050000 +0000" stop="20270106050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270106050000 +0000" stop="20270107050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270107050000 +0000" stop="20270108050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270108050000 +0000" stop="20270109050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270109050000 +0000" stop="20270110050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270110050000 +0000" stop="20270111050000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
-  </programme>
-  <programme start="20270111050000 +0000" stop="20270111070000 +0000" channel="The Wu-Tang Clan Channel">
-    <title lang="en">The Wu-Tang Clan Channel</title>
-    <desc lang="en">An online home for more of SiriusXM's exclusive limited-run channels - from Pop to Rock, Comedy to Talk, and much more.</desc>
   </programme>
   <programme start="20261228070000 +0000" stop="20261229070000 +0000" channel="Today's Country BBQ">
     <title lang="en">Today's Country BBQ</title>
