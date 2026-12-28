@@ -12,6 +12,13 @@ What it does (renames only; removals and number moves carry no unambiguous repla
   2. Repoint existing aliases whose target is a name the station no longer has, except
      number-style keys ("siriusxm 145") unless the number is the station's own (e.g. "kelly clarkson connection" -> "The Kelly Clarkson Connection" becomes -> "SiriusXM 12").
 
+  3. For "removed" events (STL does not say what replaced a removed channel), look the old number up
+     in the CURRENT catalog: if exactly one channel holds it now, and that channel held the same
+     number in the catalog's git history BEFORE the removed channel first arrived there (the
+     seasonal "original comes back" pattern), add  removed name -> that channel.  A different
+     channel that merely reuses the number (Howard 101 -> Radio Andy) does not qualify. Needs the
+     git history (actions/checkout fetch-depth: 0); without it, step 3 is skipped.
+
 Guarantees:
   - never deletes an alias and never changes one whose target is still a current channel name
     (hand-made entries win);
@@ -25,6 +32,7 @@ Usage:  python scripts/update_aliases.py [--dry-run]
 """
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -52,7 +60,37 @@ def fetch_events():
     return events
 
 
-def compute(aliases: dict, channels: dict, events: list):
+def load_history(max_commits=250):
+    """Past catalogs as [{number: {names}}], oldest first, from git history of lib/channels.json.
+    Empty list if git history is unavailable."""
+    try:
+        shas = subprocess.run(["git", "log", f"-n{max_commits}", "--format=%H", "--", "lib/channels.json"],
+                              cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+        snaps = []
+        for sha in reversed(shas):
+            raw = subprocess.run(["git", "show", f"{sha}:lib/channels.json"], cwd=ROOT,
+                                 capture_output=True, check=True).stdout
+            snap = {}
+            for c in json.loads(raw.decode("utf-8")).values():
+                if c.get("sxm_number") is not None:
+                    snap.setdefault(c["sxm_number"], set()).add(c["name"])
+            snaps.append(snap)
+        return snaps
+    except Exception as e:
+        print(f"git history unavailable ({e}) -- skipping removed-channel inference")
+        return []
+
+
+def held_slot_before(history, number, removed_name, successor):
+    """True if `successor` held `number` in a snapshot older than the first one where
+    `removed_name` held it."""
+    first = next((i for i, snap in enumerate(history) if removed_name in snap.get(number, ())), None)
+    if not first:  # never seen, or already there in the oldest snapshot: cannot tell
+        return False
+    return any(successor in snap.get(number, ()) for snap in history[:first])
+
+
+def compute(aliases: dict, channels: dict, events: list, history=()):
     """Return (new_aliases, added, repointed). Pure function, no I/O."""
     by_id, number_of = {}, {}
     for c in channels.values():
@@ -96,6 +134,32 @@ def compute(aliases: dict, channels: dict, events: list):
                 continue
             out[key] = cur
             added.append((key, cur))
+    inferred = {}
+    # 3. removed channel whose slot is now held by a channel that used to hold it
+    holders = {}
+    for c in channels.values():
+        if c.get("sxm_number") is not None:
+            holders.setdefault(c["sxm_number"], []).append(c["name"])
+    for e in events:
+        if e.get("change_type") != "removed" or not e.get("old_name") or e.get("old_channel_number") is None:
+            continue
+        old, num = e["old_name"].strip(), e["old_channel_number"]
+        key = old.lower()
+        if old in current_names or key in out or key in current_lower or norm(old) in current_norm:
+            continue
+        who = holders.get(num, [])
+        if len(who) != 1 or not held_slot_before(history, num, old, who[0]):
+            continue
+        out[key] = who[0]
+        added.append((key, who[0]))
+        inferred[key] = who[0]
+
+    # aliases that pointed at a removed channel now follow its successor
+    for key, target in aliases.items():
+        succ = inferred.get(target.lower())
+        if succ and target not in current_names and out.get(key) == target:
+            out[key] = succ
+            repointed.append((key, target, succ))
     return out, added, repointed
 
 
@@ -113,7 +177,7 @@ def main():
     raw = ALIASES_JSON.read_text(encoding="utf-8")
     aliases = json.loads(raw)
     channels = json.loads(CHANNELS_JSON.read_text(encoding="utf-8"))
-    out, added, repointed = compute(aliases, channels, events)
+    out, added, repointed = compute(aliases, channels, events, load_history())
 
     for key, old, new in repointed:
         print(f"  repoint: {key!r}: {old!r} -> {new!r}")
