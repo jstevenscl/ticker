@@ -1,6 +1,6 @@
 # Ticker
 
-![Version](https://img.shields.io/badge/version-0.7.00-blue)
+![Version](https://img.shields.io/badge/version-0.7.01-blue)
 
 A [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) plugin that injects dynamic text overlays into IPTV channels via FFmpeg. Ticker clones the channel's existing stream profile, injects overlay parameters, and restores the original profile on disable — the source profile is never modified.
 
@@ -17,6 +17,10 @@ Ticker uses Dispatcharr's [`{channelId}` stream profile token](https://github.co
 Dispatcharr 0.34 introduced the plugin format Ticker 0.6 is built on, so 0.6 cannot be installed on 0.33 or older. On an older Dispatcharr, open Ticker in **Find Plugins** and choose a 0.5.x version from the version picker.
 
 **Upgrading from 0.5.x on Dispatcharr 0.34+?** Update from the plugin page. Your settings and running tickers are kept, and the group and league settings convert to the new pickers automatically.
+
+## What's new in 0.7.01
+
+- **Updated for the Dec 28 SiriusXM lineup change.** The holiday channels are gone and several channels moved back to their regular numbers (for example Prime Country is on 58 again). Hallmark Radio, The Kelly Clarkson Connection and Fallon Holiday Seasoning are now SiriusXM 300, 12 and 14, and KILT Houston is KIKK Houston. Run **Check Lineup** to update your channels.
 
 ## What's new in 0.7.00
 
