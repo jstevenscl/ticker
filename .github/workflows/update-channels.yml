@@ -40,15 +40,23 @@ jobs:
           STL_API_KEY: ${{ secrets.STL_API_KEY }}
         run: python scripts/build_channels_sxm.py
 
+      # Adds "old name -> new name" aliases for SiriusXM renames from STL's lineup-change feed.
+      # Ticker downloads channel_aliases.json from GitHub Pages, so no plugin release is needed.
+      # If the feed is down the aliases are left as they are; if it looks damaged (too many new
+      # entries) the script exits 1 and writes nothing. Either way the catalog commit still goes ahead.
+      - name: Update aliases from lineup changes
+        continue-on-error: true
+        run: python scripts/update_aliases.py
+
       - name: Commit and push if changed
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add lib/channels.json
+          git add lib/channels.json lib/channel_aliases.json
           if git diff --staged --quiet; then
             echo "Channel cache unchanged -- nothing to commit"
           else
-            git commit -m "chore: update SiriusXM channel cache from STL"
+            git commit -m "chore: update SiriusXM channel cache and aliases from STL"
             git pull --rebase origin master
             git push
           fi
