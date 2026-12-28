@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:39:34Z",
+  "generated_at": "2026-12-28T15:47:14Z",
   "manifest": {
     "slug": "ticker",
     "name": "Ticker",
@@ -7,19 +7,29 @@
     "author": "jstevenscl",
     "registry_url": "https://github.com/jstevenscl/ticker",
     "registry_name": "jstevenscl/ticker",
-    "last_updated": "2026-12-28T07:39:34Z",
+    "last_updated": "2026-12-28T15:47:14Z",
     "latest": {
-      "version": "0.7.00",
-      "url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-0.7.00.zip",
-      "checksum_md5": "1635e3bc28c6bd7c2f8db8365536f389",
-      "checksum_sha256": "4d11c5c51af65b9dc829718a0f229fca75e2e93c5ede522473aeff4510c79472",
-      "size": 2207664,
-      "last_updated": "2026-12-28T07:39:34Z",
-      "build_timestamp": "2026-12-28T07:39:34Z",
+      "version": "0.7.01",
+      "url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-0.7.01.zip",
+      "checksum_md5": "9744e731228535be5f10c30608c89913",
+      "checksum_sha256": "3910cd4b9818992fc7bb45746f3dfe436f21f104c109c58ecb4b78212ca7b99e",
+      "size": 2205318,
+      "last_updated": "2026-12-28T15:47:14Z",
+      "build_timestamp": "2026-12-28T15:47:14Z",
       "latest_url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-latest.zip",
       "min_dispatcharr_version": "0.34.0"
     },
     "versions": [
+      {
+        "version": "0.7.01",
+        "url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-0.7.01.zip",
+        "checksum_md5": "9744e731228535be5f10c30608c89913",
+        "checksum_sha256": "3910cd4b9818992fc7bb45746f3dfe436f21f104c109c58ecb4b78212ca7b99e",
+        "size": 2205318,
+        "last_updated": "2026-12-28T15:47:14Z",
+        "build_timestamp": "2026-12-28T15:47:14Z",
+        "min_dispatcharr_version": "0.34.0"
+      },
       {
         "version": "0.7.00",
         "url": "https://raw.githubusercontent.com/jstevenscl/ticker/master/zips/ticker/ticker-0.7.00.zip",
