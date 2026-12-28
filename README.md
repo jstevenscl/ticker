@@ -1,6 +1,6 @@
 # Ticker
 
-![Version](https://img.shields.io/badge/version-0.6.01-blue)
+![Version](https://img.shields.io/badge/version-0.7.00-blue)
 
 A [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) plugin that injects dynamic text overlays into IPTV channels via FFmpeg. Ticker clones the channel's existing stream profile, injects overlay parameters, and restores the original profile on disable — the source profile is never modified.
 
@@ -11,14 +11,19 @@ Ticker uses Dispatcharr's [`{channelId}` stream profile token](https://github.co
 
 | Your Dispatcharr | Use Ticker | Documentation |
 |---|---|---|
-| **0.34.0 or newer** | **0.6.x** (current) | This page and the [User Guide](docs/USERGUIDE.md) |
+| **0.34.0 or newer** | **0.7.x** (current) | This page and the [User Guide](docs/USERGUIDE.md) |
 | 0.33.x or older | 0.5.x (legacy — bug fixes only) | [Legacy documentation](https://github.com/jstevenscl/ticker/tree/legacy-0.5) |
 
 Dispatcharr 0.34 introduced the plugin format Ticker 0.6 is built on, so 0.6 cannot be installed on 0.33 or older. On an older Dispatcharr, open Ticker in **Find Plugins** and choose a 0.5.x version from the version picker.
 
 **Upgrading from 0.5.x on Dispatcharr 0.34+?** Update from the plugin page. Your settings and running tickers are kept, and the group and league settings convert to the new pickers automatically.
 
----
+## What's new in 0.7.00
+
+- **Much faster song updates.** A new song usually reaches the overlay within about 20 seconds.
+- **Check Lineup / Apply Lineup Changes.** See which channel names and numbers are out of date, then update them in one step.
+- **Channels To Leave Alone**, so your own naming choices are never touched.
+- Channel setup actions now respect your edits on auto-synced channels, and newly enabled channels are picked up right away.
 
 ---
 
@@ -33,6 +38,9 @@ Dispatcharr 0.34 introduced the plugin format Ticker 0.6 is built on, so 0.6 can
 <td><img src="docs/screenshots/shared-profile-detail.jpg" alt="A shared stream profile using the {channelId} token" width="420"></td>
 <td><img src="docs/screenshots/nowplaying-live-overlay.jpg" alt="Now Playing overlay rendering live on a channel" width="420"></td>
 </tr>
+<tr>
+<td colspan="2"><img src="docs/screenshots/lineup-check.jpg" alt="The Lineup Check report listing channel names and numbers to update" width="640"></td>
+</tr>
 </table>
 
 ---
@@ -41,10 +49,15 @@ Dispatcharr 0.34 introduced the plugin format Ticker 0.6 is built on, so 0.6 can
 
 **Satellite Radio Now Playing**
 - Auto-maps Dispatcharr channels to satellite radio stations
+- Fast updates: the now-playing data refreshes every 5 seconds, with a backup feed if the main one stops
 - Displays artist, song title, and channel name as a live-updating overlay
 - Audio-only channels receive an injected 1280x720 black video background — **the base profile must be genuinely audio-only (no `-c:v`/`-vcodec` flag, not even `-c:v copy`)** or the overlay will never render. See [Your base profile must be genuinely audio-only](docs/USERGUIDE.md#your-base-profile-must-be-genuinely-audio-only) in the User Guide.
 - On-Demand mode (default): overlay activates when a viewer tunes in, restores to passthrough when idle
 - Always On mode: overlay profile assigned permanently at enable time — no restart on connect, recommended for players sensitive to mid-stream restarts (e.g. Plex). On Dispatcharr v0.29.0+, every channel sharing the same base profile uses **one shared stream profile** regardless of lineup size. On older Dispatcharr versions, Ticker falls back to **one cloned stream profile per enabled channel** — see [Shared vs. per-channel stream profiles](docs/USERGUIDE.md#shared-vs-per-channel-stream-profiles) in the User Guide. No performance impact either way — FFmpeg only runs while a channel is actively connected, regardless of how many profiles exist.
+
+**Lineup Check**
+- Reports outdated channel names and numbers, and stations added, removed, renamed or renumbered
+- Changes nothing until you run Apply Lineup Changes, and skips any channel you tell it to leave alone
 
 **Satellite Radio EPG** (Fill EPG action in Satellite Radio Channel Setup)
 - Sports channels: real game-by-game listings (matchups, races, events), refreshed every 4 hours

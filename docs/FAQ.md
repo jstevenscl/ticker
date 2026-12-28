@@ -160,7 +160,7 @@ No. Each channel supports one active ticker at a time. To switch types, disable 
 
 **Q: My SiriusXM channel is showing the channel name but no artist or song. Why?**
 
-The overlay uses fallback content (the channel name) until the first successful poll of xmplaylist.com. This takes up to 15 seconds after enabling. If it never updates, the channel name may not match any station in the xmplaylist database. Run **Actions → Refresh Channel Data** to retry the matching. If still unmatched, the channel name may be too different from the xmplaylist station name to auto-match — this is a known limitation of fuzzy matching.
+The overlay uses fallback content (the channel name) until the first successful poll of the now-playing data. This takes a few seconds once someone is watching. If it never updates, the channel name may not match any station in the lineup. Run **Actions → Refresh Channel Data** to retry the matching. If still unmatched, the channel name may be too different from the station name to auto-match — this is a known limitation of fuzzy matching.
 
 ---
 
@@ -172,11 +172,17 @@ Yes. The Now Playing overlay is designed for audio-only channels (where it injec
 
 **Q: Why is the Now Playing info sometimes a track or two behind?**
 
-xmplaylist.com is a third-party service that scrapes SiriusXM. There is inherent delay between when a track starts playing and when xmplaylist reflects it, typically 30–60 seconds. This is a limitation of the data source, not Ticker.
+Ticker reads now-playing data from stellartunerlog.com and checks it every 5 seconds. A new song usually shows up within about 20 seconds, plus your player's own buffering. If the main feed is unreachable or stops updating, Ticker switches to a slower backup feed, and stations missing from both fall back to xmplaylist.com.
 
 ---
 
 ## Satellite Radio Channel Setup
+
+**Q: Station names or numbers have changed. How do I update my channels?**
+
+Select your group under Satellite Radio Channel Setup, save, and run **Check Lineup**. Read the report under **Lineup Check** in the settings, then run **Apply Lineup Changes**. To keep a channel as it is, add its name to **Channels To Leave Alone** first. Holiday channels move around in November and January, so check again after the season.
+
+---
 
 **Q: Why does Absolute numbering mode require a Numbering Block Size?**
 

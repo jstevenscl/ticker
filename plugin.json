@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "Ticker",
-  "version": "0.6.01",
+  "version": "0.7.00",
   "min_dispatcharr_version": "0.34.0",
   "capabilities": ["outbound_network", "proxy_internals", "filesystem_write"],
   "logo": "logo.png",
@@ -94,6 +94,25 @@
       "button_color": "cyan",
       "confirm": {
         "message": "Runs Full Satellite Radio EPG fill, Sort Channels, and Assign Logos together on the selected channels. Continue?"
+      }
+    },
+    {
+      "id": "check_lineup",
+      "label": "Check Lineup",
+      "description": "Compares the selected channels with the current satellite radio lineup and reports outdated names, outdated numbers, and what has changed since your last check. Changes nothing.",
+      "button_label": "Check",
+      "button_variant": "outline",
+      "button_color": "cyan"
+    },
+    {
+      "id": "apply_lineup",
+      "label": "Apply Lineup Changes",
+      "description": "Renames and renumbers exactly the channels listed by the last Check Lineup.",
+      "button_label": "Apply",
+      "button_variant": "filled",
+      "button_color": "cyan",
+      "confirm": {
+        "message": "This renames and renumbers the channels listed by your last Check Lineup. Continue?"
       }
     },
     {

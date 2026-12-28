@@ -21,7 +21,7 @@ Ticker is a plugin for [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr)
 
 ## Installation
 
-> **Ticker 0.6 requires Dispatcharr 0.34.0 or newer.** On Dispatcharr 0.33 or older, use Ticker 0.5.x and its [legacy guide](https://github.com/jstevenscl/ticker/tree/legacy-0.5/docs/USERGUIDE.md) instead.
+> **Ticker 0.6 and newer require Dispatcharr 0.34.0 or newer.** On Dispatcharr 0.33 or older, use Ticker 0.5.x and its [legacy guide](https://github.com/jstevenscl/ticker/tree/legacy-0.5/docs/USERGUIDE.md) instead.
 
 1. In Dispatcharr, go to **Plugins → Find Plugins**.
 2. Search for **Ticker** and click **Install**.
@@ -216,7 +216,7 @@ The action result will confirm how many channels were enabled and how many were 
 ### Step 4 — Verify
 
 - Run **Actions → View Active Tickers** to see a list of all enabled channels grouped by type.
-- Tune into one of the enabled channels. The overlay appears within 15 seconds of the first viewer connecting (one poll interval).
+- Tune into one of the enabled channels. The overlay appears within a few seconds of the first viewer connecting. Song changes usually show within about 20 seconds, plus your player's buffering.
 - After you stop watching and the channel goes idle for 30 seconds, the overlay is silently removed and the channel returns to passthrough. It reactivates the next time someone tunes in.
 
 ![Now Playing overlay rendering live on a channel](screenshots/nowplaying-live-overlay.jpg)
@@ -598,6 +598,16 @@ The settings page is grouped into collapsible sections in this order: **Now Play
 | Prefix Channel Name With Station Number | When on, Sort Channels renames each channel with its SXM station number as a prefix, in the format chosen below. Safe to re-run — an existing prefix is replaced, not stacked. |
 | Station Number Prefix Format | Zero-Padded ("036 Alt Nation", minimum 3 digits, never truncated for 4+ digit stations like "1285 Southern Rock") or No Leading Zeros ("36 Alt Nation"). Only used when the prefix setting above is on. |
 
+### Lineup Check Settings
+
+| Field | Description |
+|---|---|
+| Channels To Leave Alone | Comma-separated channel names that Check Lineup and Apply Lineup Changes never rename or renumber. A number prefix such as `036 ` is optional. Save before checking. |
+
+The report from your last Check or Apply appears directly below this field.
+
+![The Lineup Check report](screenshots/lineup-check.jpg)
+
 ### EAS Settings (General)
 
 | Field | Description |
@@ -710,11 +720,21 @@ Each section has its own button color so you can identify which overlay type an 
 
 ### Satellite Radio Channel Setup
 
+**Keeping up with lineup changes.** Station names and numbers change over time. Select a group or channel in Satellite Radio Channel Setup, save, then run **Check Lineup**. It changes nothing. The pop-up gives a count; the full report appears under **Lineup Check** in the settings and lists:
+
+- channels whose names are out of date
+- channels whose numbers are out of date (only for number prefixes such as `036 Alt Nation`, or Absolute numbering mode)
+- channels added, removed, renamed or renumbered since your last check
+
+Run **Apply Lineup Changes** within 24 hours to make exactly the changes listed (up to 50 at a time). Possible matches that Ticker is not sure about are listed for you to fix yourself. To keep a channel as it is, add its name to **Channels To Leave Alone** under Lineup Check (comma-separated) and save; Check and Apply will not touch it. On auto-synced channels the new name and number are saved as overrides, so an M3U refresh does not undo them. Run **Fill EPG** afterwards so renamed channels pick up their new guide entries.
+
 | Action | Description |
 |---|---|
 | Fill EPG — Full Satellite Radio Guide | Downloads Ticker's satellite radio EPG and assigns it to the selected channels. |
 | Fill EPG — TVG ID Only | Sets tvg-id only — use when you already have an EPG source loaded. |
 | Sort Channels | Renumbers selected channels by satellite radio lineup order. |
+| Check Lineup | Reports outdated channel names and numbers, and lineup changes since your last check. Changes nothing. |
+| Apply Lineup Changes | Makes the renames and renumbers listed by the last Check Lineup. |
 | Assign Logos | Sets logos from Ticker's built-in satellite radio library. |
 | Fill EPG + Sort | Runs Full EPG fill and Sort together. |
 | Fill EPG + Sort + Logos | Runs Full EPG fill, Sort, and Logos together. Recommended for first-time setup. |
@@ -778,7 +798,7 @@ Each section has its own button color so you can identify which overlay type an 
 
 1. Confirm the plugin is enabled, and use **Reload Plugin** on the Ticker page if it was just updated.
 2. Confirm the channel has a stream profile assigned in Dispatcharr (see [Before You Start](#before-you-start--universal-requirements)).
-3. If using **On-Demand** mode: confirm someone is actively watching the channel. The overlay only activates when a viewer is connected. Give it up to 15 seconds on first connect.
+3. If using **On-Demand** mode: confirm someone is actively watching the channel. The overlay only activates when a viewer is connected. Give it a few seconds on first connect.
 4. If using **Active Games Only** or **Favorite Teams Only** for Sports: confirm there is a live qualifying game in progress. During off-hours, this is correct behavior — the channel will be on passthrough.
 5. Run **Actions → View Active Tickers** to confirm the channel is registered.
 6. Try **Actions → Reload Poller**, then switch away from and back to the channel in your player.

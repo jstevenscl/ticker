@@ -1,3 +1,4 @@
+import gzip
 import hashlib
 import inspect
 import json
@@ -9,6 +10,7 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
 
 logger = logging.getLogger(__name__)
 
@@ -966,8 +968,7 @@ def _assign_logo(channel, logo_url, channel_display_name):
             url=logo_url,
             defaults={"name": channel_display_name},
         )
-        channel.logo = logo
-        channel.save(update_fields=["logo"])
+        _set_channel_fields(channel, {"logo": logo})
         return True, created
     except Exception as e:
         logger.warning(f"ticker: logo assign failed for {channel_display_name}: {e}")
@@ -1787,6 +1788,10 @@ def _get_channel_data(force=False):
 def _match_channel(dispatcharr_name, channels, aliases):
     normalized = _normalize(dispatcharr_name)
     lookup_lower = dispatcharr_name.strip().lower()
+    # A current station name always wins over an alias: station names get reused
+    # ("Limited Edition 9"), and an alias left from the last use would hide the new one.
+    if isinstance(channels, dict) and lookup_lower in channels:
+        return channels[lookup_lower]
     for alias, canonical in (aliases.items() if isinstance(aliases, dict) else []):
         if _normalize(alias) == normalized:
             normalized = _normalize(canonical)
@@ -1806,6 +1811,11 @@ def _match_channel(dispatcharr_name, channels, aliases):
             return channels[normalized]
         for name_key, entry in channels.items():
             if _normalize(name_key) == normalized:
+                return entry
+        # The live lineup adds and drops a leading "The" from one day to the next.
+        wanted = {_lineup_key(dispatcharr_name), _lineup_key(lookup_lower)}
+        for name_key, entry in channels.items():
+            if _lineup_key(name_key) in wanted:
                 return entry
         return None
     for ch in channels:
@@ -2229,16 +2239,22 @@ def _has_live_games(sports_list, favorites=""):
 # ticker.com data client (replaces xmplaylist.com)
 # ---------------------------------------------------------------------------
 
-TICKER_NOWPLAYING_URL = "https://stellartunerlog.com/nowplaying.json"
+TICKER_NOWPLAYING_URL = "https://stellartunerlog.com/nowplaying-fresh.json"
+TICKER_NOWPLAYING_BACKUP_URL = "https://stellartunerlog.com/nowplaying.json"
+TICKER_LINEUP_CHANGES_URL = "https://api.stellartunerlog.com/v1/lineup/changes"
 TICKER_CHANNEL_URL    = "https://stellartunerlog.com/channels.json"
 TICKER_SXM_EPG_URL    = "https://jstevenscl.github.io/ticker/lib/satellite_radio_epg.xml"
 TICKER_SXM_SOURCE     = "Ticker: Satellite Radio"
 STATION_CACHE_TTL      = 24 * 3600
 STATION_CACHE_FILE     = os.path.join(_DATA_DIR, "station_cache.json")
-NOWPLAYING_CACHE_TTL   = 15   # seconds — 15s cuts worst-case song display lag vs 30s source update cycle
+NOWPLAYING_CACHE_TTL   = 4    # seconds — just under the 5s sweep; the primary feed updates every 5s
+NOWPLAYING_MAX_AGE     = 90   # seconds — a feed whose updated_utc is older than this has stopped updating
+NOWPLAYING_RETRY_AFTER = 60   # seconds — how long to leave a failed/stale primary feed alone
+SWEEP_INTERVAL         = 5    # seconds between now-playing sweeps
 
 XMPLAYLIST_STATION_URL  = "https://xmplaylist.com/api/station/{deeplink}"
 XMPLAYLIST_MIN_INTERVAL = 1.5  # seconds between per-channel requests
+XMPLAYLIST_REFETCH      = 15   # seconds before asking xmplaylist about the same station again
 
 # cut_type values that indicate non-song content (talk, ads, promos, etc.)
 _NON_SONG_CUT_TYPES = frozenset({"talk", "exp", "perm", "pgm_segment", "link", "spot", "promo"})
@@ -2251,6 +2267,8 @@ _nowplaying_cache = {"fetched_at": 0.0, "stations": {}}
 _nowplaying_lock  = threading.Lock()
 _xmplaylist_lock  = threading.Lock()
 _xmplaylist_last  = {"time": 0.0}
+_xmplaylist_seen  = {}  # deeplink -> time of last request
+_primary_feed_retry_at = 0.0
 
 
 def _get_stations(force=False):
@@ -2287,24 +2305,56 @@ def _get_stations(force=False):
         return _station_cache.get("stations") or []
 
 
+def _fetch_nowplaying_feed(url):
+    """Returns (stations, age_in_seconds). Raises on network or format errors."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Ticker/0.1", "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        body = r.read()
+        if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+            body = gzip.decompress(body)
+    data = json.loads(body)
+    stations = data.get("stations") or {}
+    if not stations:
+        raise ValueError("feed has no stations")
+    try:
+        updated = datetime.fromisoformat(data["updated_utc"].replace("Z", "+00:00"))
+        age = time.time() - updated.timestamp()
+    except (KeyError, ValueError, AttributeError):
+        age = 0  # no usable timestamp — don't reject otherwise good data
+    return stations, age
+
+
 def _get_nowplaying_bulk():
-    """Fetch all channels' now-playing from ticker.com in one request (30s TTL)."""
-    global _nowplaying_cache
+    """All stations' now-playing in one request. Uses the fast feed, and the backup
+    feed when the fast one is unreachable or has stopped updating."""
+    global _nowplaying_cache, _primary_feed_retry_at
     now = time.time()
     with _nowplaying_lock:
         if now - _nowplaying_cache["fetched_at"] < NOWPLAYING_CACHE_TTL and _nowplaying_cache["stations"]:
             return _nowplaying_cache["stations"]
-    try:
-        req = urllib.request.Request(TICKER_NOWPLAYING_URL, headers={"User-Agent": "Ticker/0.1"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            data = json.loads(r.read())
-        stations = data.get("stations") or {}
-        with _nowplaying_lock:
-            _nowplaying_cache = {"fetched_at": time.time(), "stations": stations}
-        return stations
-    except Exception as e:
-        logger.warning(f"ticker: nowplaying bulk fetch failed: {e}")
+
+    best = None  # (age, stations)
+    urls = [TICKER_NOWPLAYING_BACKUP_URL]
+    if now >= _primary_feed_retry_at:
+        urls.insert(0, TICKER_NOWPLAYING_URL)
+    for url in urls:
+        try:
+            stations, age = _fetch_nowplaying_feed(url)
+            if best is None or age < best[0]:
+                best = (age, stations)
+            if age <= NOWPLAYING_MAX_AGE:
+                break
+            logger.warning(f"ticker: {url} has not updated in {int(age)}s")
+        except Exception as e:
+            logger.warning(f"ticker: nowplaying fetch failed ({url}): {e}")
+        if url == TICKER_NOWPLAYING_URL:
+            _primary_feed_retry_at = now + NOWPLAYING_RETRY_AFTER
+
+    if best is None:
         return _nowplaying_cache.get("stations") or {}
+    with _nowplaying_lock:
+        _nowplaying_cache = {"fetched_at": time.time(), "stations": best[1]}
+    return best[1]
 
 
 def _xmplaylist_fetch(deeplink):
@@ -2413,6 +2463,174 @@ def _match_station_by_name(channel_name, stations):
 
 
 # ---------------------------------------------------------------------------
+# Lineup check
+# ---------------------------------------------------------------------------
+
+LINEUP_PLAN_MAX_AGE = 24 * 3600  # Apply refuses a Check older than this
+LINEUP_PLAN_LIMIT   = 50         # changes queued per Check, so every one can be listed
+
+
+def _lineup_key(name):
+    """Comparison key. Ignores case, punctuation and a leading "The", which the live
+    lineup adds and drops from day to day."""
+    return _normalize(re.sub(r"^\s*the\s+", "", name or "", flags=re.IGNORECASE))
+
+
+def _load_lineup_state():
+    try:
+        with open(os.path.join(_DATA_DIR, "lineup_state.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_lineup_state(state):
+    os.makedirs(_DATA_DIR, exist_ok=True)
+    path = os.path.join(_DATA_DIR, "lineup_state.json")
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(state, f)
+    os.replace(path + ".tmp", path)
+
+
+def _bundled_lineup():
+    """{station_id: [name, number]} as of when this Ticker version was built."""
+    try:
+        with open(_BUNDLED_CHANNELS, encoding="utf-8") as f:
+            data = json.load(f)
+        return {str(c["sxm_entity_id"]): [c["name"], c.get("sxm_number")]
+                for c in data.values() if c.get("sxm_entity_id")}
+    except (OSError, ValueError, KeyError, AttributeError):
+        return {}
+
+
+def _recent_renames():
+    """[(old_name, station_id)] from STL's change log (covers a short recent window)."""
+    try:
+        req = urllib.request.Request(TICKER_LINEUP_CHANGES_URL, headers={"User-Agent": "Ticker/0.1"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            events = json.loads(r.read()).get("events") or []
+        return [(e["old_name"], str(e["channel_id"])) for e in events
+                if e.get("old_name") and e.get("channel_id")]
+    except Exception as e:
+        logger.warning(f"ticker: lineup change log unavailable: {e}")
+        return []
+
+
+def _diff_lineup(before, after):
+    out = []
+    for sid in sorted(after.keys() - before.keys(), key=lambda i: after[i][1] or 0):
+        out.append(f"Added: {after[sid][0]} (ch {after[sid][1]})")
+    for sid in sorted(before.keys() - after.keys(), key=lambda i: before[i][1] or 0):
+        out.append(f"Removed: {before[sid][0]} (was ch {before[sid][1]})")
+    for sid in sorted(before.keys() & after.keys(), key=lambda i: after[i][1] or 0):
+        (old_name, old_num), (name, num) = before[sid], after[sid]
+        if _lineup_key(old_name) != _lineup_key(name):
+            out.append(f"Renamed: {old_name} -> {name} (ch {num})")
+        if old_num != num:
+            out.append(f"Renumbered: {name}: ch {old_num} -> {num}")
+    return out
+
+
+def _find_station(channel_name, mapped_id, current, by_key, former, aliases):
+    """Identify which station a Dispatcharr channel name refers to.
+    Returns (station_id, confident). Only confident results are ever applied."""
+    key = _lineup_key(channel_name)
+    if mapped_id in current and mapped_id in former.get(key, ()):
+        return mapped_id, True      # an earlier name of the station this channel is set up as
+    if key in by_key:
+        return by_key[key], True    # current name
+    ids = former.get(key, set())
+    if len(ids) == 1:
+        return next(iter(ids)), True
+    for alias, canonical in (aliases.items() if isinstance(aliases, dict) else []):
+        if _lineup_key(alias) == key:
+            ckey = _lineup_key(canonical)
+            cids = former.get(ckey, set())
+            sid = by_key.get(ckey) or (next(iter(cids)) if len(cids) == 1 else None)
+            if sid:
+                return sid, True
+    if mapped_id in current:
+        return mapped_id, False     # only Ticker's own (fuzzy) matching says so
+    return None, False
+
+
+def _lineup_skip_keys(params):
+    """Channels the user asked Check/Apply Lineup to leave alone."""
+    names = re.split(r"[,;\n]", params.get("lineup_skip") or "")
+    return {_lineup_key(n) for n in names if _lineup_key(n)}
+
+
+def _is_skipped(name, keys):
+    """A listed name matches with or without the channel's number prefix."""
+    return bool(keys) and (_lineup_key(name) in keys
+                           or _lineup_key(re.sub(r"^\d+\s+", "", name.strip())) in keys)
+
+
+def _effective(channel, field):
+    """What users see for a channel field. Auto-synced channels keep user edits in a
+    separate override record, because every M3U sync rewrites the channel itself."""
+    if getattr(channel, "auto_created", False):
+        value = getattr(getattr(channel, "override", None), field, None)
+        if value not in (None, ""):
+            return value
+    return getattr(channel, field)
+
+
+def _set_channel_fields(channel, changes):
+    """Write user-visible channel fields where they will stick: an override record on
+    auto-synced channels, the channel itself otherwise."""
+    if not changes:
+        return
+    if getattr(channel, "auto_created", False):
+        from apps.channels.models import ChannelOverride
+        override, _ = ChannelOverride.objects.update_or_create(channel=channel, defaults=changes)
+        channel.override = override
+    else:
+        for field, value in changes.items():
+            setattr(channel, field, value)
+        channel.save(update_fields=list(changes))
+
+
+def _set_display_names(names):
+    """On-screen names for mapped auto-synced channels ({channel_id: name}). Their own
+    name is unchanged, so the mapping keeps it for _mapping_identity_ok()."""
+    mappings = _get_mappings()
+    changed = False
+    for channel_id, name in names.items():
+        mapping = mappings.get(str(channel_id))
+        if mapping and mapping.get("display_name") != name:
+            mapping["display_name"] = name
+            changed = True
+    if changed:
+        _save_mappings(mappings)
+
+
+def _lineup_report_fields():
+    """The last Check/Apply report, one settings line per report line. Dispatcharr's
+    action pop-up drops line breaks and closes itself, so lists are unreadable there."""
+    lines = [line for line in (_load_lineup_state().get("report") or "").split("\n") if line.strip()]
+    if not lines:
+        lines = ["No report yet. Run the Check Lineup action."]
+    return [{"id": f"_lineup_line_{i}", "type": "info", "label": line} for i, line in enumerate(lines)]
+
+
+def _sync_mapping_names(renames):
+    """Keep saved mappings in step with renamed channels ({channel_id: new_name}).
+    _mapping_identity_ok() would otherwise treat a renamed channel as a stale id."""
+    mappings = _get_mappings()
+    changed = False
+    for channel_id, (old_name, new_name) in renames.items():
+        mapping = mappings.get(str(channel_id))
+        if mapping and mapping.get("channel_name") == old_name:
+            mapping["channel_name"] = new_name
+            changed = True
+            if os.path.exists(os.path.join(TICKER_DIR, f"channel_{channel_id}_channel.txt")):
+                _atomic_write(f"channel_{channel_id}_channel.txt", new_name)
+    if changed:
+        _save_mappings(mappings)
+
+
+# ---------------------------------------------------------------------------
 # Scheduler / poll loop
 # ---------------------------------------------------------------------------
 
@@ -2432,7 +2650,7 @@ UUID_MAP_TTL = 300
 SWEEP_LOCK_KEY   = "ticker:sweep_lock"
 FAST_LOCK_KEY    = "ticker:fast_lock"
 SPORTS_LOCK_KEY  = "ticker:sports_lock"
-_SWEEP_LOCK_TTL  = 45   # SWEEP_SLEEP(15) + up to 10s poll + 20s buffer; refreshed post-sweep
+_SWEEP_LOCK_TTL  = 45   # SWEEP_INTERVAL(5) + up to 20s of feed timeouts + buffer; refreshed post-sweep
 _FAST_LOCK_TTL   = 10   # renewed every 2s tick; 10s crash-recovery window
 _IDLE_RESTORE_DELAY = 30  # seconds with no active viewers before restoring passthrough profile
 _SPORTS_LOCK_TTL = 60   # SPORTS_SWEEP_SLEEP(30) + poll time + buffer; refreshed post-sweep
@@ -2489,22 +2707,25 @@ def _get_uuid_to_id_map(mappings):
     Cached for UUID_MAP_TTL seconds to avoid hitting the DB on every 2s tick."""
     global _uuid_map_cache
     now = time.time()
-    if now - _uuid_map_cache["fetched_at"] < UUID_MAP_TTL and _uuid_map_cache["map"]:
+    mapped_ids = set()
+    for cid in mappings.keys():
+        try:
+            mapped_ids.add(int(cid))
+        except (ValueError, TypeError):
+            pass
+    # Actions run in other workers, so a changed set of mapped channels has to
+    # invalidate the cache here or new channels go unnoticed until it expires.
+    if (now - _uuid_map_cache["fetched_at"] < UUID_MAP_TTL and _uuid_map_cache["map"]
+            and _uuid_map_cache.get("ids") == mapped_ids):
         return _uuid_map_cache["map"]
     try:
         from apps.channels.models import Channel
-        mapped_ids = set()
-        for cid in mappings.keys():
-            try:
-                mapped_ids.add(int(cid))
-            except (ValueError, TypeError):
-                pass
         result = {}
         for ch in Channel.objects.filter(id__in=mapped_ids):
             uuid_val = getattr(ch, "uuid", None)
             if uuid_val:
                 result[str(uuid_val).lower()] = ch.id
-        _uuid_map_cache = {"map": result, "fetched_at": now}
+        _uuid_map_cache = {"map": result, "fetched_at": now, "ids": mapped_ids}
         logger.debug(f"ticker: uuid map refreshed — {len(result)} entries")
         return result
     except Exception as e:
@@ -2564,7 +2785,7 @@ def _build_channel_list(channel_mappings):
             channel_id = int(cid_str)
         except (ValueError, TypeError):
             continue
-        ch.append((channel_id, deeplink, mapping.get("channel_name", ""),
+        ch.append((channel_id, deeplink, mapping.get("display_name") or mapping.get("channel_name", ""),
                    mapping.get("channel_description", "")))
     return ch
 
@@ -2591,8 +2812,8 @@ def _fetch_and_write(args):
     try:
         rc = _get_redis_client()
         if rc is not None:
-            if not rc.set(f"ticker:last_fetch:{channel_id}", "1", nx=True, ex=8):
-                return  # another worker fetched this channel in the last 8s — skip
+            if not rc.set(f"ticker:last_fetch:{channel_id}", "1", nx=True, ex=3):
+                return  # another worker fetched this channel in the last 3s — skip
         stations = _get_nowplaying_bulk()
         station  = stations.get(deeplink) if deeplink else None
         if station:
@@ -2615,6 +2836,9 @@ def _fetch_and_write(args):
                 _write_nowplaying(channel_id, artist, song, channel_name)
         elif stations and deeplink:
             # Bulk is up but this deeplink is absent — try xmplaylist per-channel
+            if time.time() - _xmplaylist_seen.get(deeplink, 0) < XMPLAYLIST_REFETCH:
+                return
+            _xmplaylist_seen[deeplink] = time.time()
             artist, song = _xmplaylist_fetch(deeplink)
             if artist is not None or song is not None:
                 _write_nowplaying(channel_id, artist or "", song or "", channel_name)
@@ -2686,7 +2910,8 @@ def _fast_loop(stop_event):
                         if channel and orig:
                             cloned, _ = _clone_and_inject(cid, orig, channel.name)
                             _assign_profile(channel, cloned)
-                            _write_fallback(cid, channel.name, mapping.get("channel_description", ""))
+                            _write_fallback(cid, mapping.get("display_name") or channel.name,
+                                            mapping.get("channel_description", ""))
                             mapping["ticker_profile_id"] = cloned.id
                             mapping.pop("no_viewer_since", None)
                             mappings[str(cid)] = mapping
@@ -2766,9 +2991,11 @@ def _sweep_loop(stop_event):
     Also auto-recovers channels whose text files haven't been updated recently.
     For on-demand nowplaying channels, restores passthrough profile after _IDLE_RESTORE_DELAY
     seconds with no active viewers."""
-    SWEEP_SLEEP = 15
+    SWEEP_SLEEP = SWEEP_INTERVAL
+    sweep_count = 0
     while not stop_event.is_set():
         rc = None
+        sweep_count += 1
         try:
             rc = _get_redis_client()
             if rc is not None and not _redis_lock_acquire_or_refresh(rc, SWEEP_LOCK_KEY, _SWEEP_LOCK_TTL):
@@ -2784,9 +3011,11 @@ def _sweep_loop(stop_event):
                     now = time.time()
                     if active_ids is not None:
                         active_ch = [c for c in all_ch if c[0] in active_ids]
+                        # Idle channels are only recovered every 3rd sweep, so the faster
+                        # sweep doesn't mean constant fetching with nobody watching.
                         stale_ch  = [c for c in all_ch
                                      if c[0] not in active_ids
-                                     and _channel_is_stale(c[0], now)][:STALE_BATCH_SIZE]
+                                     and _channel_is_stale(c[0], now)][:STALE_BATCH_SIZE] if sweep_count % 3 == 1 else []
                         ch_to_poll = active_ch + stale_ch
                         if ch_to_poll:
                             logger.debug(f"ticker: sweep {len(active_ch)} active, "
@@ -3226,6 +3455,7 @@ _SECTION_PLAN = [
     # (start field id,         section id,          label,                                  collapsed, replace)
     ("_np_section",           "sec_np",            "Now Playing",                          False, True),
     ("_ch_section",           "sec_ch",            "Satellite Radio Channel Setup",        False, True),
+    ("_lineup_section",       "sec_lineup",        "Lineup Check",                         False, True),
     ("_eas_section",          "sec_eas",           "EAS/JAS Weather Alerts",               False, True),
     ("_eas_usa_section",      "sec_eas_usa",       "EAS — USA (NWS Alerts)",               False, True),
     ("_eas_ca_section",       "sec_eas_ca",        "EAS — Canada (Environment Canada)",    False, True),
@@ -3408,6 +3638,12 @@ class Plugin:
                  {"value": "zero_padded", "label": "Zero-Padded (036 Alt Nation) — minimum 3 digits, never truncated for 4+ digit stations (e.g. 1285 Southern Rock)"},
                  {"value": "no_padding",  "label": "No Leading Zeros (36 Alt Nation)"},
              ], "help_text": "Only used when Prefix Channel Name With Station Number is on."},
+            # ── Lineup Check ──────────────────────────────────────────────
+            {"id": "_lineup_section", "type": "info", "label": "==========  LINEUP CHECK  =========="},
+            {"id": "lineup_skip", "type": "text", "label": "Channels To Leave Alone",
+             "placeholder": "e.g. Raw Comedy, Country Christmas",
+             "help_text": "Comma-separated channel names that Check Lineup and Apply Lineup Changes never rename or renumber. A number prefix is optional."},
+            *_lineup_report_fields(),
             # ── EAS ───────────────────────────────────────────────────────
             {"id": "_eas_section",  "type": "info", "label": "==========  EAS/JAS WEATHER ALERTS  =========="},
             {"id": "_eas_tribute",  "type": "info",
@@ -3676,6 +3912,8 @@ class Plugin:
             "save_settings":        self._save_settings,
             "view_active":          self._view_active,
             "refresh_channels":     self._refresh_channels,
+            "check_lineup":         self._check_lineup,
+            "apply_lineup":         self._apply_lineup,
             "fill_sxm_epg":         self._fill_sxm_epg,
             "fill_epg":             self._fill_epg,
             "sort_channels":        self._sort_channels,
@@ -3697,7 +3935,8 @@ class Plugin:
             return {"success": False, "message": f"Unknown action: {action}"}
         try:
             result = handler(params)
-            if action == "refresh_channels" and isinstance(result, dict) and result.get("success"):
+            if (action in ("refresh_channels", "check_lineup", "apply_lineup")
+                    and isinstance(result, dict) and result.get("success")):
                 # Settings pickers (channels/groups) are a discovery-time snapshot on 0.34+;
                 # have Dispatcharr reload the plugin so they reflect the current channel list.
                 result["_dispatcharr"] = {"refresh": "plugin"}
@@ -3758,7 +3997,8 @@ class Plugin:
 
                 # Strip any station-number prefix Sort may have already added — otherwise
                 # a channel named "036 Alt Nation" fails to match "Alt Nation" here.
-                match_name = re.sub(r'^\d+\s+', '', channel.name)
+                shown = _effective(channel, "name")
+                match_name = re.sub(r'^\d+\s+', '', shown)
                 xm_entry = _match_channel(match_name, xm_channels, aliases)
                 deeplink = None
                 channel_description = ""
@@ -3768,7 +4008,7 @@ class Plugin:
                     station = (_match_station_by_uuid(uuid, stations) if uuid else None) or \
                               _match_station_by_name(match_name, stations)
                 else:
-                    station = _match_station_by_name(channel.name, stations)
+                    station = _match_station_by_name(shown, stations)
                 if station:
                     deeplink = station.get("id")
 
@@ -3779,7 +4019,7 @@ class Plugin:
                     cloned, removed_flags = _clone_and_inject(channel.id, original_profile, channel.name)
                     _assign_profile(channel, cloned)
                     ticker_profile_id = cloned.id
-                    _write_fallback(channel.id, channel.name, channel_description)
+                    _write_fallback(channel.id, shown, channel_description)
 
                 mappings[cid] = {
                     "original_profile_id": original_profile.id,
@@ -3790,6 +4030,8 @@ class Plugin:
                     "type":                "nowplaying",
                     "np_trigger_mode":     trigger_mode,
                 }
+                if shown != channel.name:
+                    mappings[cid]["display_name"] = shown
 
                 note = (f" [auto-removed from cloned profile: {', '.join(removed_flags)}]"
                         if removed_flags else "")
@@ -5081,8 +5323,8 @@ class Plugin:
             descs_fixed = 0
             unmatched = []
             for cid, mapping in mappings.items():
-                channel_name = mapping.get("channel_name", "")
-                xm_entry = _match_channel(channel_name, channels, aliases)
+                channel_name = mapping.get("display_name") or mapping.get("channel_name", "")
+                xm_entry = _match_channel(re.sub(r'^\d+\s+', '', channel_name), channels, aliases)
 
                 # Always update description if we have one and it's currently empty
                 if xm_entry and not mapping.get("channel_description"):
@@ -5158,8 +5400,7 @@ class Plugin:
     def _do_fill(self, channel, xm_entry):
         """Set tvg_id to the official SiriusXM channel name for EPG source matching."""
         try:
-            channel.tvg_id = xm_entry.get("name", channel.name)
-            channel.save(update_fields=["tvg_id"])
+            _set_channel_fields(channel, {"tvg_id": xm_entry.get("name") or _effective(channel, "name")})
             return True
         except Exception as e:
             logger.warning(f"ticker: fill failed for {channel.name}: {e}")
@@ -5181,15 +5422,15 @@ class Plugin:
         for ch in dispatch_channels:
             # Strip any station-number prefix Sort may have already added — otherwise
             # a channel named "036 Alt Nation" fails to match "Alt Nation" here.
-            match_name = re.sub(r'^\d+\s+', '', ch.name)
+            match_name = re.sub(r'^\d+\s+', '', _effective(ch, "name"))
             xm = _match_channel(match_name, channels_data, aliases)
             if not xm:
-                skipped.append(f"{ch.name} (no SiriusXM match)")
+                skipped.append(f"{_effective(ch, "name")} (no SiriusXM match)")
                 continue
             if self._do_fill(ch, xm):
-                filled.append(ch.name)
+                filled.append(_effective(ch, "name"))
             else:
-                failed.append(ch.name)
+                failed.append(_effective(ch, "name"))
         parts = []
         if filled:  parts.append(f"Filled EPG TVG IDs: {len(filled)} channel(s)")
         if skipped: parts.append("Skipped:\n" + "\n".join(f"  - {s}" for s in skipped))
@@ -5217,7 +5458,7 @@ class Plugin:
                 return {"success": False, "message": f"Invalid Sort Start Number: {start_raw!r} - enter a whole number or leave blank to auto-detect."}
         else:
             auto_detected = True
-            nums = [ch.channel_number for ch in dispatch_channels if ch.channel_number is not None]
+            nums = [n for n in (_effective(ch, "channel_number") for ch in dispatch_channels) if n is not None]
             start_number = int(min(nums)) if nums else 1
 
         numbering_mode = (params.get("sort_numbering_mode") or "sequential").strip()
@@ -5246,7 +5487,7 @@ class Plugin:
         # "Alt Nation" in the dataset on the next run and drifts to the unmatched tail.
         matched, unmatched = [], []
         for ch in dispatch_channels:
-            match_name = re.sub(r'^\d+\s+', '', ch.name)
+            match_name = re.sub(r'^\d+\s+', '', _effective(ch, "name"))
             xm = _match_channel(match_name, channels_data, aliases)
             if xm and xm.get("sxm_number"):
                 matched.append((xm["sxm_number"], ch))
@@ -5257,9 +5498,14 @@ class Plugin:
 
         # Null out all channel numbers first to avoid unique-within-group constraint conflicts
         if group:
-            Channel.objects.filter(channel_group=group).update(channel_number=None)
+            Channel.objects.filter(channel_group=group, auto_created=False).update(channel_number=None)
+            for ch in ordered:
+                if not ch.auto_created:
+                    ch.channel_number = None
         else:
             for ch in ordered:
+                if ch.auto_created:
+                    continue  # numbered by override, the synced number is left alone
                 ch.channel_number = None
                 ch.save(update_fields=["channel_number"])
 
@@ -5272,15 +5518,15 @@ class Plugin:
             extra_unmatched = []  # duplicate matches lose the number race, join the fill pool
             for sxm_number, ch in matched:
                 if sxm_number in seen_numbers:
-                    duplicate_matches.append((ch.name, sxm_number, seen_numbers[sxm_number]))
+                    duplicate_matches.append((_effective(ch, "name"), sxm_number, seen_numbers[sxm_number]))
                     extra_unmatched.append(ch)
                     continue
-                seen_numbers[sxm_number] = ch.name
+                seen_numbers[sxm_number] = _effective(ch, "name")
                 new_num = start_number + sxm_number
                 assignments.append((ch, new_num, sxm_number))
                 used.add(new_num)
                 if sxm_number >= block_size:
-                    out_of_block.append((ch.name, sxm_number))
+                    out_of_block.append((_effective(ch, "name"), sxm_number))
 
             # Unmatched channels (plus any duplicate-match losers above) fill free slots
             # starting right after the highest real match, not from the bottom of the
@@ -5308,28 +5554,35 @@ class Plugin:
                 sxm_number = matched[i][0] if i < len(matched) else None
                 assignments.append((ch, start_number + i, sxm_number))
 
-        updated, failed = 0, []
+        updated, failed, renamed, shown_renamed = 0, [], {}, {}
         for ch, new_num, sxm_number in assignments:
             try:
-                update_fields = ["channel_number"]
-                ch.channel_number = new_num
+                changes = {"channel_number": new_num}
+                shown = _effective(ch, "name")
                 if station_prefix and sxm_number:
-                    base_name = re.sub(r'^\d+\s+', '', ch.name)
+                    base_name = re.sub(r'^\d+\s+', '', shown)
                     number_str = f"{sxm_number:03d}" if station_prefix_format == "zero_padded" else str(sxm_number)
                     new_name = f"{number_str} {base_name}"
-                    if new_name != ch.name:
-                        ch.name = new_name
-                        update_fields.append("name")
-                ch.save(update_fields=update_fields)
+                    if new_name != shown:
+                        changes["name"] = new_name
+                _set_channel_fields(ch, changes)
+                if "name" in changes:
+                    if ch.auto_created:
+                        shown_renamed[ch.id] = changes["name"]
+                    else:
+                        renamed[ch.id] = (shown, changes["name"])
                 updated += 1
             except Exception as e:
                 logger.warning(f"ticker: sort failed for {ch.name}: {e}")
                 failed.append(ch.name)
 
+        _sync_mapping_names(renamed)
+        _set_display_names(shown_renamed)
+
         start_note = " (auto-detected)" if auto_detected else ""
         mode_note = f" [absolute, block size {block_size}]" if numbering_mode == "absolute" else ""
         parts = [f"Sort complete — {updated} channel(s) renumbered from {start_number}{start_note}{mode_note}"]
-        if unmatched: parts.append(f"No SXM match (placed at end): {', '.join(c.name for c in unmatched[:10])}")
+        if unmatched: parts.append(f"No SXM match (placed at end): {', '.join(_effective(c, "name") for c in unmatched[:10])}")
         if duplicate_matches:
             parts.append(
                 "Duplicate channels matched the same station — only the first kept the real "
@@ -5345,10 +5598,235 @@ class Plugin:
             parts.append(
                 f"{len(overflowed)} unmatched channel(s) didn't fit inside the block and were placed past it — "
                 f"increase Numbering Block Size to bring them back in range:\n"
-                + "\n".join(f"  - {c.name}" for c in overflowed[:10])
+                + "\n".join(f"  - {_effective(c, 'name')}" for c in overflowed[:10])
             )
         if failed:    parts.append("Failed:\n" + "\n".join(f"  - {f}" for f in failed))
         return {"success": not failed, "message": "\n\n".join(parts)}
+
+    def _check_lineup(self, params):
+        """Report only: compare the selected channels with the live lineup and queue
+        the changes Apply Lineup Changes would make."""
+        try:
+            _, aliases, dispatch_channels, _ = self._ch_resolve(params)
+        except ValueError as e:
+            return {"success": False, "message": str(e)}
+        try:
+            live = _fetch_live_channel_catalog()
+        except Exception as e:
+            return {"success": False, "message": f"Could not fetch the current lineup, nothing was checked: {e}"}
+        current = {str(c["sxm_entity_id"]): [c["name"], c["sxm_number"]]
+                   for c in live.values() if c.get("sxm_entity_id")}
+        if not current:
+            return {"success": False, "message": "The lineup came back empty, nothing was checked."}
+
+        state = _load_lineup_state()
+        bundled = _bundled_lineup()
+        previous = state.get("snapshot") or bundled
+        former = {k: set(v) for k, v in (state.get("former") or {}).items()}
+        for lineup in (bundled, previous):
+            for sid, (name, _num) in lineup.items():
+                former.setdefault(_lineup_key(name), set()).add(sid)
+        for old_name, sid in _recent_renames():
+            former.setdefault(_lineup_key(old_name), set()).add(sid)
+        by_key = {_lineup_key(name): sid for sid, (name, _num) in current.items()}
+
+        start = None
+        if (params.get("sort_numbering_mode") or "").strip() == "absolute":
+            try:
+                start = int((params.get("sort_start_number") or "").strip())
+            except ValueError:
+                pass
+        zero_pad = (params.get("sort_station_prefix_format") or "zero_padded") == "zero_padded"
+
+        mappings = _get_mappings()
+        plan, possible, gone, unknown, left_alone = [], [], [], [], []
+        skip_keys = _lineup_skip_keys(params)
+        ok = 0
+        for ch in dispatch_channels:
+            mapping = mappings.get(str(ch.id))
+            mapped_id = None
+            if mapping and self._mapping_identity_ok(ch, mapping):
+                mapped_id = str(mapping.get("xm_deeplink") or "")
+            shown, shown_number = _effective(ch, "name"), _effective(ch, "channel_number")
+            full = shown.strip()
+            if _is_skipped(full, skip_keys):
+                left_alone.append(shown)
+                continue
+            prefix, base = None, full
+            split = re.match(r"^(\d+)(\s+)(.+)$", full)
+            if split and _lineup_key(full) not in by_key and _lineup_key(full) not in former:
+                prefix, base = split.group(1), split.group(3)
+
+            sid, confident = _find_station(base, mapped_id, current, by_key, former, aliases)
+            if sid not in current:
+                if former.get(_lineup_key(base), set()) - current.keys():
+                    gone.append(shown)
+                else:
+                    unknown.append(shown)
+                continue
+            name, number = current[sid]
+            if not confident:
+                possible.append(f"{shown} -> {name} (ch {number})")
+                continue
+
+            new_base = base if _lineup_key(base) == _lineup_key(name) else name
+            new_prefix = prefix
+            if prefix and number and int(prefix) != number:
+                new_prefix = f"{number:03d}" if zero_pad else str(number)
+            new_name = shown
+            if new_base != base or new_prefix != prefix:
+                new_name = f"{new_prefix} {new_base}" if prefix else new_base
+            new_number = shown_number
+            if start is not None and number and shown_number != start + number:
+                new_number = start + number
+
+            if new_name == shown and new_number == shown_number:
+                ok += 1
+                continue
+            plan.append({"id": ch.id, "old_name": shown, "new_name": new_name,
+                         "old_number": shown_number, "new_number": new_number,
+                         "old_base": base, "new_base": new_base})
+
+        total = len(plan)
+        plan = plan[:LINEUP_PLAN_LIMIT]
+        changes = _diff_lineup(previous, current) if previous else []
+        since = state.get("checked_at")
+        since_label = (f"since your last check ({time.strftime('%Y-%m-%d', time.localtime(since))})"
+                       if since else "since this Ticker version was built")
+        def _section(title, lines, limit=25):
+            more = [f"  ...and {len(lines) - limit} more"] if len(lines) > limit else []
+            return "\n".join([title] + [f"  - {line}" for line in lines[:limit]] + more)
+
+        def _num(n):
+            return "none" if n is None else f"{n:g}"
+
+        def _describe(item):
+            bits = []
+            if item["new_name"] != item["old_name"]:
+                bits.append(f"{item['old_name']} -> {item['new_name']}")
+            else:
+                bits.append(item["old_name"])
+            if item["new_number"] != item["old_number"]:
+                bits.append(f"number {_num(item['old_number'])} -> {_num(item['new_number'])}")
+            return ", ".join(bits)
+
+        parts = [f"Checked {len(dispatch_channels)} channel(s): {ok} up to date, {total} to change."]
+        if plan:
+            title = "Apply Lineup Changes will make these changes:"
+            if total > len(plan):
+                title = (f"Apply Lineup Changes will make these {len(plan)} changes "
+                         f"(run Check again afterwards for the other {total - len(plan)}):")
+            parts.append(_section(title, [_describe(i) for i in plan], LINEUP_PLAN_LIMIT))
+        if left_alone:
+            parts.append(_section("Left alone because of your setting:", left_alone))
+        elif plan:
+            parts.append("To keep a channel as it is, add its name to Channels To Leave Alone "
+                         "in Settings, save, and Check again.")
+        if possible:
+            parts.append(_section("Possible matches to check yourself (Apply leaves these alone):", possible))
+        if gone:
+            parts.append(_section("No longer in the lineup:", gone))
+        if unknown:
+            parts.append(_section("Not recognized as satellite radio stations:", unknown))
+        if changes:
+            parts.append(_section(f"Lineup changes {since_label}:", changes))
+        else:
+            parts.append(f"No lineup changes {since_label}.")
+        _save_lineup_state({
+            "snapshot": current, "checked_at": time.time(),
+            "former": {k: sorted(v) for k, v in former.items()},
+            "plan": plan,
+            "report": "\n".join([f"Checked {time.strftime('%Y-%m-%d %H:%M')}."] + parts),
+        })
+        return {"success": True,
+                "message": f"{parts[0]} The full list is under Lineup Check in the settings on this page."}
+
+    def _apply_lineup(self, params):
+        """Make the renames/renumbers queued by the last Check Lineup."""
+        from apps.channels.models import Channel
+        from django.db import transaction
+        state = _load_lineup_state()
+        plan = state.get("plan")
+        if not plan or time.time() - state.get("checked_at", 0) > LINEUP_PLAN_MAX_AGE:
+            return {"success": False, "message": "Run Check Lineup first, then Apply within 24 hours."}
+
+        todo, skipped = [], []
+        skip_keys = _lineup_skip_keys(params)
+        for item in plan:
+            if _is_skipped(item["old_name"], skip_keys):
+                skipped.append(f"{item['old_name']} (in Channels To Leave Alone)")
+                continue
+            ch = Channel.objects.filter(id=item["id"]).first()
+            if (not ch or _effective(ch, "name") != item["old_name"]
+                    or _effective(ch, "channel_number") != item["old_number"]):
+                skipped.append(f"{item['old_name']} (changed since the check)")
+                continue
+            todo.append((ch, item))
+
+        # A new number must not land on a channel that is staying where it is.
+        def _moves(item):
+            return item["new_number"] != item["old_number"]
+
+        while True:
+            moving = {ch.id for ch, item in todo if _moves(item)}
+            clash = None
+            for ch, item in todo:
+                if not _moves(item):
+                    continue
+                group = _effective(ch, "channel_group")
+                # Group overrides can move auto-synced channels in or out of a group.
+                neighbors = list(Channel.objects.filter(channel_group=group))
+                neighbors += list(Channel.objects.filter(auto_created=True, override__channel_group=group))
+                taken = {_effective(o, "channel_number") for o in neighbors
+                         if o.id not in moving and _effective(o, "channel_group") == group}
+                taken |= {i["new_number"] for o, i in todo
+                          if o.id != ch.id and _moves(i) and _effective(o, "channel_group") == group}
+                if item["new_number"] in taken:
+                    clash = (ch, item)
+                    break
+            if not clash:
+                break
+            todo.remove(clash)
+            skipped.append(f"{clash[1]['old_name']} (number {clash[1]['new_number']:g} is already taken)")
+
+        renamed, shown_renamed = {}, {}
+        with transaction.atomic():
+            # Clear first so channels can trade numbers.
+            for ch, item in todo:
+                if _moves(item) and not getattr(ch, "auto_created", False):
+                    ch.channel_number = None
+                    ch.save(update_fields=["channel_number"])
+            for ch, item in todo:
+                changes = {}
+                if _moves(item):
+                    changes["channel_number"] = item["new_number"]
+                if item["new_name"] != item["old_name"]:
+                    changes["name"] = item["new_name"]
+                    # tvg_id holds the station name when Ticker's EPG fill set it
+                    tvg_id = _effective(ch, "tvg_id")
+                    if tvg_id and _lineup_key(tvg_id) == _lineup_key(item["old_base"]):
+                        changes["tvg_id"] = item["new_base"]
+                if "name" in changes:
+                    if getattr(ch, "auto_created", False):
+                        shown_renamed[ch.id] = changes["name"]
+                    else:
+                        renamed[ch.id] = (ch.name, changes["name"])
+                _set_channel_fields(ch, changes)
+        _sync_mapping_names(renamed)
+        _set_display_names(shown_renamed)
+
+        renames = len(renamed) + len(shown_renamed)
+        parts = [f"Updated {len(todo)} channel(s), {renames} of them renamed."]
+        if renames:
+            parts.append("Run Fill EPG to move renamed channels to their new guide entries.")
+        summary = " ".join(parts)
+        if skipped:
+            parts.append("Skipped:\n" + "\n".join(f"  - {s}" for s in skipped))
+            summary += f" Skipped {len(skipped)}, listed under Lineup Check in the settings."
+        state["plan"] = []
+        state["report"] = "\n".join([f"Applied {time.strftime('%Y-%m-%d %H:%M')}."] + parts)
+        _save_lineup_state(state)
+        return {"success": True, "message": summary}
 
     def _assign_logos(self, params):
         try:
@@ -5359,18 +5837,18 @@ class Plugin:
         for ch in dispatch_channels:
             # Strip any station-number prefix Sort may have already added — otherwise
             # a channel named "036 Alt Nation" fails to match "Alt Nation" here.
-            match_name = re.sub(r'^\d+\s+', '', ch.name)
+            match_name = re.sub(r'^\d+\s+', '', _effective(ch, "name"))
             xm = _match_channel(match_name, channels_data, aliases)
             if not xm:
-                skipped.append(f"{ch.name} (no SiriusXM match)")
+                skipped.append(f"{_effective(ch, "name")} (no SiriusXM match)")
                 continue
             ok, created = self._do_logos(ch, xm)
             if ok:
-                assigned.append(f"{ch.name}" + (" (new)" if created else ""))
+                assigned.append(f"{_effective(ch, "name")}" + (" (new)" if created else ""))
             elif not xm.get("logo_url"):
-                skipped.append(f"{ch.name} (no logo in channel data)")
+                skipped.append(f"{_effective(ch, "name")} (no logo in channel data)")
             else:
-                failed.append(ch.name)
+                failed.append(_effective(ch, "name"))
         parts = []
         if assigned: parts.append(f"Assigned logos: {len(assigned)} channel(s)")
         if skipped:  parts.append("Skipped:\n" + "\n".join(f"  - {s}" for s in skipped))
@@ -5506,18 +5984,18 @@ class Plugin:
             for ch in dispatch_channels:
                 # Strip any station-number prefix Sort may have already added —
                 # otherwise a channel named "036 Alt Nation" fails to match here.
-                match_name = re.sub(r'^\d+\s+', '', ch.name)
+                match_name = re.sub(r'^\d+\s+', '', _effective(ch, "name"))
                 key = _normalize(match_name)
                 xm = _match_channel(match_name, channels_data, aliases)
                 # Try alias-resolved name first, then direct
                 best = (epg_lookup.get(_normalize(xm["name"])) if xm else None) or epg_lookup.get(key)
                 if best:
-                    if ch.epg_data_id != best.id:
-                        ch.epg_data = best
-                        ch.save(update_fields=['epg_data'])
+                    current_epg = _effective(ch, "epg_data")
+                    if not current_epg or current_epg.id != best.id:
+                        _set_channel_fields(ch, {"epg_data": best})
                     matched += 1
                 else:
-                    unmatched.append(ch.name)
+                    unmatched.append(_effective(ch, "name"))
 
         n_ch = len(channel_map)
         del channel_map, epg_lookup
