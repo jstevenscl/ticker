@@ -1,19 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:44:15Z",
+  "generated_at": "2026-12-29T22:15:14Z",
   "events": [
-    {
-      "slug": "soccer",
-      "title": "Brighton @ Tottenham",
-      "description": "SOCCER · Brighton @ Tottenham",
-      "start_utc": "2026-12-29T19:30:00Z",
-      "end_utc": "2026-12-29T21:30:00Z",
-      "channels": [
-        "Tottenham",
-        "Brighton",
-        "Satellite Radio Channel 247",
-        "SiriusXM FC"
-      ]
-    },
     {
       "slug": "soccer",
       "title": "Manchester City @ Everton",
@@ -315,6 +302,18 @@
     },
     {
       "slug": "soccer",
+      "title": "Liverpool @ Aston Villa",
+      "description": "SOCCER · Liverpool @ Aston Villa",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "end_utc": "2026-12-30T22:15:00Z",
+      "channels": [
+        "Aston Villa",
+        "Liverpool",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
       "title": "Chelsea @ Ipswich",
       "description": "SOCCER · Chelsea @ Ipswich",
       "start_utc": "2026-12-30T20:15:00Z",
@@ -323,18 +322,6 @@
         "Ipswich",
         "Chelsea",
         "Satellite Radio Channel 250",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Liverpool @ Aston Villa",
-      "description": "SOCCER · Liverpool @ Aston Villa",
-      "start_utc": "2026-12-30T20:15:00Z",
-      "end_utc": "2026-12-30T22:15:00Z",
-      "channels": [
-        "Aston Villa",
-        "Liverpool",
         "SiriusXM FC"
       ]
     },
@@ -882,6 +869,18 @@
     },
     {
       "slug": "soccer",
+      "title": "Ipswich @ Arsenal",
+      "description": "SOCCER · Ipswich @ Arsenal",
+      "start_utc": "2027-01-02T15:00:00Z",
+      "end_utc": "2027-01-02T17:00:00Z",
+      "channels": [
+        "Arsenal",
+        "Ipswich",
+        "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "soccer",
       "title": "Coventry City @ Liverpool",
       "description": "SOCCER · Coventry City @ Liverpool",
       "start_utc": "2027-01-02T15:00:00Z",
@@ -890,18 +889,6 @@
         "Liverpool",
         "Coventry City",
         "Satellite Radio Channel 247",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Ipswich @ Arsenal",
-      "description": "SOCCER · Ipswich @ Arsenal",
-      "start_utc": "2027-01-02T15:00:00Z",
-      "end_utc": "2027-01-02T17:00:00Z",
-      "channels": [
-        "Arsenal",
-        "Ipswich",
         "SiriusXM FC"
       ]
     },
