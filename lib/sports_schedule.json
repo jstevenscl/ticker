@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-30T16:15:44Z",
+  "generated_at": "2026-12-30T22:14:14Z",
   "events": [
     {
       "slug": "soccer",
-      "title": "Sunderland @ Manchester United",
-      "description": "SOCCER · Sunderland @ Manchester United",
-      "start_utc": "2026-12-30T19:30:00Z",
-      "end_utc": "2026-12-30T21:30:00Z",
+      "title": "Chelsea @ Ipswich",
+      "description": "SOCCER · Chelsea @ Ipswich",
+      "start_utc": "2026-12-30T20:15:00Z",
+      "end_utc": "2026-12-30T22:15:00Z",
       "channels": [
-        "Manchester United",
-        "Sunderland",
-        "Satellite Radio Channel 248",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Arsenal @ Fulham",
-      "description": "SOCCER · Arsenal @ Fulham",
-      "start_utc": "2026-12-30T19:30:00Z",
-      "end_utc": "2026-12-30T21:30:00Z",
-      "channels": [
-        "Fulham",
-        "Arsenal",
-        "Satellite Radio Channel 249",
+        "Ipswich",
+        "Chelsea",
+        "Satellite Radio Channel 250",
         "SiriusXM FC"
       ]
     },
@@ -36,19 +23,6 @@
       "channels": [
         "Aston Villa",
         "Liverpool",
-        "SiriusXM FC"
-      ]
-    },
-    {
-      "slug": "soccer",
-      "title": "Chelsea @ Ipswich",
-      "description": "SOCCER · Chelsea @ Ipswich",
-      "start_utc": "2026-12-30T20:15:00Z",
-      "end_utc": "2026-12-30T22:15:00Z",
-      "channels": [
-        "Ipswich",
-        "Chelsea",
-        "Satellite Radio Channel 250",
         "SiriusXM FC"
       ]
     },
