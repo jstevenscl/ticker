@@ -1,134 +1,6 @@
 {
-  "generated_at": "2026-12-31T16:29:33Z",
+  "generated_at": "2027-01-01T01:26:59Z",
   "events": [
-    {
-      "slug": "nba",
-      "title": "San Antonio Spurs @ Charlotte Hornets",
-      "description": "NBA · San Antonio Spurs @ Charlotte Hornets",
-      "start_utc": "2026-12-31T18:00:00Z",
-      "end_utc": "2026-12-31T21:00:00Z",
-      "channels": [
-        "Charlotte Hornets",
-        "San Antonio Spurs",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Washington Capitals @ Columbus Blue Jackets",
-      "description": "NHL · Washington Capitals @ Columbus Blue Jackets",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc": "2026-12-31T22:00:00Z",
-      "channels": [
-        "Columbus Blue Jackets",
-        "Washington Capitals",
-        "NFL Play-by-Play 225",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Carolina Hurricanes @ Detroit Red Wings",
-      "description": "NHL · Carolina Hurricanes @ Detroit Red Wings",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc": "2026-12-31T22:00:00Z",
-      "channels": [
-        "Detroit Red Wings",
-        "Carolina Hurricanes",
-        "NHL/NBA Play-by-Play 224",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Montreal Canadiens @ Tampa Bay Lightning",
-      "description": "NHL · Montreal Canadiens @ Tampa Bay Lightning",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc": "2026-12-31T22:00:00Z",
-      "channels": [
-        "Tampa Bay Lightning",
-        "Montreal Canadiens",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Pittsburgh Penguins @ Ottawa Senators",
-      "description": "NHL · Pittsburgh Penguins @ Ottawa Senators",
-      "start_utc": "2026-12-31T19:00:00Z",
-      "end_utc": "2026-12-31T22:00:00Z",
-      "channels": [
-        "Ottawa Senators",
-        "Pittsburgh Penguins",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Orlando Magic @ Indiana Pacers",
-      "description": "NBA · Orlando Magic @ Indiana Pacers",
-      "start_utc": "2026-12-31T20:00:00Z",
-      "end_utc": "2026-12-31T23:00:00Z",
-      "channels": [
-        "Indiana Pacers",
-        "Orlando Magic",
-        "NHL/NBA Play-by-Play 219",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Milwaukee Bucks @ Atlanta Hawks",
-      "description": "NBA · Milwaukee Bucks @ Atlanta Hawks",
-      "start_utc": "2026-12-31T20:00:00Z",
-      "end_utc": "2026-12-31T23:00:00Z",
-      "channels": [
-        "Atlanta Hawks",
-        "Milwaukee Bucks",
-        "Satellite Radio Channel 217",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Los Angeles Clippers @ Cleveland Cavaliers",
-      "description": "NBA · Los Angeles Clippers @ Cleveland Cavaliers",
-      "start_utc": "2026-12-31T20:00:00Z",
-      "end_utc": "2026-12-31T23:00:00Z",
-      "channels": [
-        "Cleveland Cavaliers",
-        "Los Angeles Clippers",
-        "Satellite Radio Channel 218",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "St. Louis Blues @ Vegas Golden Knights",
-      "description": "NHL · St. Louis Blues @ Vegas Golden Knights",
-      "start_utc": "2026-12-31T20:00:00Z",
-      "end_utc": "2026-12-31T23:00:00Z",
-      "channels": [
-        "Vegas Golden Knights",
-        "St. Louis Blues",
-        "NFL Play-by-Play 226",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Denver Nuggets @ Minnesota Timberwolves",
-      "description": "NBA · Denver Nuggets @ Minnesota Timberwolves",
-      "start_utc": "2026-12-31T21:00:00Z",
-      "end_utc": "2027-01-01T00:00:00Z",
-      "channels": [
-        "Minnesota Timberwolves",
-        "Denver Nuggets",
-        "SiriusXM NBA Radio"
-      ]
-    },
     {
       "slug": "nba",
       "title": "Brooklyn Nets @ Sacramento Kings",
@@ -159,6 +31,19 @@
     },
     {
       "slug": "nba",
+      "title": "Miami Heat @ Oklahoma City Thunder",
+      "description": "NBA · Miami Heat @ Oklahoma City Thunder",
+      "start_utc": "2027-01-01T01:00:00Z",
+      "end_utc": "2027-01-01T04:00:00Z",
+      "channels": [
+        "Oklahoma City Thunder",
+        "Miami Heat",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
       "title": "Los Angeles Lakers @ New Orleans Pelicans",
       "description": "NBA · Los Angeles Lakers @ New Orleans Pelicans",
       "start_utc": "2027-01-01T01:00:00Z",
@@ -168,19 +53,6 @@
         "Los Angeles Lakers",
         "Satellite Radio Channel 218",
         "KSPN Los Angeles",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
-      "title": "Miami Heat @ Oklahoma City Thunder",
-      "description": "NBA · Miami Heat @ Oklahoma City Thunder",
-      "start_utc": "2027-01-01T01:00:00Z",
-      "end_utc": "2027-01-01T04:00:00Z",
-      "channels": [
-        "Oklahoma City Thunder",
-        "Miami Heat",
-        "NHL/NBA Play-by-Play 219",
         "SiriusXM NBA Radio"
       ]
     },
@@ -327,18 +199,6 @@
     },
     {
       "slug": "nba",
-      "title": "Orlando Magic @ Detroit Pistons",
-      "description": "NBA · Orlando Magic @ Detroit Pistons",
-      "start_utc": "2027-01-02T00:30:00Z",
-      "end_utc": "2027-01-02T03:30:00Z",
-      "channels": [
-        "Detroit Pistons",
-        "Orlando Magic",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Los Angeles Clippers @ Toronto Raptors",
       "description": "NBA · Los Angeles Clippers @ Toronto Raptors",
       "start_utc": "2027-01-02T00:30:00Z",
@@ -347,6 +207,18 @@
         "Toronto Raptors",
         "Los Angeles Clippers",
         "Canada Talks",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Orlando Magic @ Detroit Pistons",
+      "description": "NBA · Orlando Magic @ Detroit Pistons",
+      "start_utc": "2027-01-02T00:30:00Z",
+      "end_utc": "2027-01-02T03:30:00Z",
+      "channels": [
+        "Detroit Pistons",
+        "Orlando Magic",
         "SiriusXM NBA Radio"
       ]
     },
@@ -429,13 +301,13 @@
     },
     {
       "slug": "soccer",
-      "title": "Liverpool @ Hull City",
-      "description": "SOCCER · Liverpool @ Hull City",
+      "title": "Aston Villa @ Bournemouth",
+      "description": "SOCCER · Aston Villa @ Bournemouth",
       "start_utc": "2027-01-02T17:30:00Z",
       "end_utc": "2027-01-02T19:30:00Z",
       "channels": [
-        "Hull City",
-        "Liverpool",
+        "Bournemouth",
+        "Aston Villa",
         "SiriusXM FC"
       ]
     },
@@ -531,6 +403,71 @@
     },
     {
       "slug": "nhl",
+      "title": "Ottawa Senators @ Washington Capitals",
+      "description": "NHL · Ottawa Senators @ Washington Capitals",
+      "start_utc": "2027-01-03T00:00:00Z",
+      "end_utc": "2027-01-03T03:00:00Z",
+      "channels": [
+        "Washington Capitals",
+        "Ottawa Senators",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Buffalo Sabres @ Tampa Bay Lightning",
+      "description": "NHL · Buffalo Sabres @ Tampa Bay Lightning",
+      "start_utc": "2027-01-03T00:00:00Z",
+      "end_utc": "2027-01-03T03:00:00Z",
+      "channels": [
+        "Tampa Bay Lightning",
+        "Buffalo Sabres",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Toronto Maple Leafs @ San Jose Sharks",
+      "description": "NHL · Toronto Maple Leafs @ San Jose Sharks",
+      "start_utc": "2027-01-03T00:00:00Z",
+      "end_utc": "2027-01-03T03:00:00Z",
+      "channels": [
+        "San Jose Sharks",
+        "Toronto Maple Leafs",
+        "Satellite Radio Channel 250",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Calgary Flames @ Winnipeg Jets",
+      "description": "NHL · Calgary Flames @ Winnipeg Jets",
+      "start_utc": "2027-01-03T00:00:00Z",
+      "end_utc": "2027-01-03T03:00:00Z",
+      "channels": [
+        "Winnipeg Jets",
+        "Calgary Flames",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Nashville Predators @ Carolina Hurricanes",
+      "description": "NHL · Nashville Predators @ Carolina Hurricanes",
+      "start_utc": "2027-01-03T00:00:00Z",
+      "end_utc": "2027-01-03T03:00:00Z",
+      "channels": [
+        "Carolina Hurricanes",
+        "Nashville Predators",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
       "title": "Boston Bruins @ Columbus Blue Jackets",
       "description": "NHL · Boston Bruins @ Columbus Blue Jackets",
       "start_utc": "2027-01-03T00:00:00Z",
@@ -552,71 +489,6 @@
         "Minnesota Wild",
         "St. Louis Blues",
         "NFL Play-by-Play 227",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Toronto Maple Leafs @ San Jose Sharks",
-      "description": "NHL · Toronto Maple Leafs @ San Jose Sharks",
-      "start_utc": "2027-01-03T00:00:00Z",
-      "end_utc": "2027-01-03T03:00:00Z",
-      "channels": [
-        "San Jose Sharks",
-        "Toronto Maple Leafs",
-        "Satellite Radio Channel 250",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Nashville Predators @ Carolina Hurricanes",
-      "description": "NHL · Nashville Predators @ Carolina Hurricanes",
-      "start_utc": "2027-01-03T00:00:00Z",
-      "end_utc": "2027-01-03T03:00:00Z",
-      "channels": [
-        "Carolina Hurricanes",
-        "Nashville Predators",
-        "NFL Play-by-Play 225",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Buffalo Sabres @ Tampa Bay Lightning",
-      "description": "NHL · Buffalo Sabres @ Tampa Bay Lightning",
-      "start_utc": "2027-01-03T00:00:00Z",
-      "end_utc": "2027-01-03T03:00:00Z",
-      "channels": [
-        "Tampa Bay Lightning",
-        "Buffalo Sabres",
-        "NHL/NBA Play-by-Play 223",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Calgary Flames @ Winnipeg Jets",
-      "description": "NHL · Calgary Flames @ Winnipeg Jets",
-      "start_utc": "2027-01-03T00:00:00Z",
-      "end_utc": "2027-01-03T03:00:00Z",
-      "channels": [
-        "Winnipeg Jets",
-        "Calgary Flames",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
-      "title": "Ottawa Senators @ Washington Capitals",
-      "description": "NHL · Ottawa Senators @ Washington Capitals",
-      "start_utc": "2027-01-03T00:00:00Z",
-      "end_utc": "2027-01-03T03:00:00Z",
-      "channels": [
-        "Washington Capitals",
-        "Ottawa Senators",
-        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -697,7 +569,6 @@
         "Golden State Warriors",
         "Brooklyn Nets",
         "NHL/NBA Play-by-Play 221",
-        "WFAN New York",
         "SiriusXM NBA Radio"
       ]
     },
@@ -741,14 +612,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Colorado Avalanche @ Vegas Golden Knights",
-      "description": "NHL · Colorado Avalanche @ Vegas Golden Knights",
+      "title": "New York Islanders @ Seattle Kraken",
+      "description": "NHL · New York Islanders @ Seattle Kraken",
       "start_utc": "2027-01-03T03:00:00Z",
       "end_utc": "2027-01-03T06:00:00Z",
       "channels": [
-        "Vegas Golden Knights",
-        "Colorado Avalanche",
-        "NHL Network Radio",
+        "Seattle Kraken",
+        "New York Islanders",
+        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -767,14 +638,14 @@
     },
     {
       "slug": "nhl",
-      "title": "New York Islanders @ Seattle Kraken",
-      "description": "NHL · New York Islanders @ Seattle Kraken",
+      "title": "Colorado Avalanche @ Vegas Golden Knights",
+      "description": "NHL · Colorado Avalanche @ Vegas Golden Knights",
       "start_utc": "2027-01-03T03:00:00Z",
       "end_utc": "2027-01-03T06:00:00Z",
       "channels": [
-        "Seattle Kraken",
-        "New York Islanders",
-        "NHL/NBA Play-by-Play 224",
+        "Vegas Golden Knights",
+        "Colorado Avalanche",
+        "NHL Network Radio",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -915,6 +786,16 @@
       ]
     },
     {
+      "slug": "pga",
+      "title": "TGL",
+      "description": "SiriusXM PGA Tour Radio · TGL",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc": "2027-01-04T00:00:00Z",
+      "channels": [
+        "SiriusXM PGA Tour Radio"
+      ]
+    },
+    {
       "slug": "nhl",
       "title": "Edmonton Oilers @ Pittsburgh Penguins",
       "description": "NHL · Edmonton Oilers @ Pittsburgh Penguins",
@@ -978,8 +859,7 @@
       "channels": [
         "Denver Nuggets",
         "Detroit Pistons",
-        "SiriusXM NBA Radio",
-        "WXYT Detroit"
+        "SiriusXM NBA Radio"
       ]
     },
     {
@@ -1023,20 +903,6 @@
     },
     {
       "slug": "nba",
-      "title": "Los Angeles Lakers @ Toronto Raptors",
-      "description": "NBA · Los Angeles Lakers @ Toronto Raptors",
-      "start_utc": "2027-01-04T00:00:00Z",
-      "end_utc": "2027-01-04T03:00:00Z",
-      "channels": [
-        "Toronto Raptors",
-        "Los Angeles Lakers",
-        "Canada Talks",
-        "KSPN Los Angeles",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "San Antonio Spurs @ Minnesota Timberwolves",
       "description": "NBA · San Antonio Spurs @ Minnesota Timberwolves",
       "start_utc": "2027-01-04T00:00:00Z",
@@ -1045,6 +911,19 @@
         "Minnesota Timberwolves",
         "San Antonio Spurs",
         "NHL/NBA Play-by-Play 220",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Cleveland Cavaliers @ Houston Rockets",
+      "description": "NBA · Cleveland Cavaliers @ Houston Rockets",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc": "2027-01-04T03:00:00Z",
+      "channels": [
+        "Houston Rockets",
+        "Cleveland Cavaliers",
+        "NHL/NBA Play-by-Play 219",
         "SiriusXM NBA Radio"
       ]
     },
@@ -1063,14 +942,15 @@
     },
     {
       "slug": "nba",
-      "title": "Cleveland Cavaliers @ Houston Rockets",
-      "description": "NBA · Cleveland Cavaliers @ Houston Rockets",
+      "title": "Los Angeles Lakers @ Toronto Raptors",
+      "description": "NBA · Los Angeles Lakers @ Toronto Raptors",
       "start_utc": "2027-01-04T00:00:00Z",
       "end_utc": "2027-01-04T03:00:00Z",
       "channels": [
-        "Houston Rockets",
-        "Cleveland Cavaliers",
-        "NHL/NBA Play-by-Play 219",
+        "Toronto Raptors",
+        "Los Angeles Lakers",
+        "Canada Talks",
+        "KSPN Los Angeles",
         "SiriusXM NBA Radio"
       ]
     },
@@ -1167,14 +1047,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Toronto Maple Leafs @ Washington Capitals",
-      "description": "NHL · Toronto Maple Leafs @ Washington Capitals",
+      "title": "Winnipeg Jets @ Buffalo Sabres",
+      "description": "NHL · Winnipeg Jets @ Buffalo Sabres",
       "start_utc": "2027-01-05T00:30:00Z",
       "end_utc": "2027-01-05T03:30:00Z",
       "channels": [
-        "Washington Capitals",
-        "Toronto Maple Leafs",
-        "NHL/NBA Play-by-Play 224",
+        "Buffalo Sabres",
+        "Winnipeg Jets",
+        "NHL/NBA Play-by-Play 223",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -1193,14 +1073,14 @@
     },
     {
       "slug": "nhl",
-      "title": "Winnipeg Jets @ Buffalo Sabres",
-      "description": "NHL · Winnipeg Jets @ Buffalo Sabres",
+      "title": "Toronto Maple Leafs @ Washington Capitals",
+      "description": "NHL · Toronto Maple Leafs @ Washington Capitals",
       "start_utc": "2027-01-05T00:30:00Z",
       "end_utc": "2027-01-05T03:30:00Z",
       "channels": [
-        "Buffalo Sabres",
-        "Winnipeg Jets",
-        "NHL/NBA Play-by-Play 223",
+        "Washington Capitals",
+        "Toronto Maple Leafs",
+        "NHL/NBA Play-by-Play 224",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -1248,19 +1128,6 @@
     },
     {
       "slug": "nba",
-      "title": "Boston Celtics @ Phoenix Suns",
-      "description": "NBA · Boston Celtics @ Phoenix Suns",
-      "start_utc": "2027-01-05T02:00:00Z",
-      "end_utc": "2027-01-05T05:00:00Z",
-      "channels": [
-        "Phoenix Suns",
-        "Boston Celtics",
-        "NHL/NBA Play-by-Play 219",
-        "SiriusXM NBA Radio"
-      ]
-    },
-    {
-      "slug": "nba",
       "title": "Brooklyn Nets @ Utah Jazz",
       "description": "NBA · Brooklyn Nets @ Utah Jazz",
       "start_utc": "2027-01-05T02:00:00Z",
@@ -1269,7 +1136,19 @@
         "Utah Jazz",
         "Brooklyn Nets",
         "NHL/NBA Play-by-Play 220",
-        "WFAN New York",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Boston Celtics @ Phoenix Suns",
+      "description": "NBA · Boston Celtics @ Phoenix Suns",
+      "start_utc": "2027-01-05T02:00:00Z",
+      "end_utc": "2027-01-05T05:00:00Z",
+      "channels": [
+        "Phoenix Suns",
+        "Boston Celtics",
+        "NHL/NBA Play-by-Play 219",
         "SiriusXM NBA Radio"
       ]
     },
@@ -1300,19 +1179,6 @@
     },
     {
       "slug": "nhl",
-      "title": "Philadelphia Flyers @ Los Angeles Kings",
-      "description": "NHL · Philadelphia Flyers @ Los Angeles Kings",
-      "start_utc": "2027-01-05T03:00:00Z",
-      "end_utc": "2027-01-05T06:00:00Z",
-      "channels": [
-        "Los Angeles Kings",
-        "Philadelphia Flyers",
-        "NHL Network Radio",
-        "SiriusXM NHL Network Radio"
-      ]
-    },
-    {
-      "slug": "nhl",
       "title": "New Jersey Devils @ San Jose Sharks",
       "description": "NHL · New Jersey Devils @ San Jose Sharks",
       "start_utc": "2027-01-05T03:00:00Z",
@@ -1321,6 +1187,19 @@
         "San Jose Sharks",
         "New Jersey Devils",
         "NFL Play-by-Play 227",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Philadelphia Flyers @ Los Angeles Kings",
+      "description": "NHL · Philadelphia Flyers @ Los Angeles Kings",
+      "start_utc": "2027-01-05T03:00:00Z",
+      "end_utc": "2027-01-05T06:00:00Z",
+      "channels": [
+        "Los Angeles Kings",
+        "Philadelphia Flyers",
+        "NHL Network Radio",
         "SiriusXM NHL Network Radio"
       ]
     },
@@ -1347,6 +1226,250 @@
         "Sunderland",
         "Liverpool",
         "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Atlanta Hawks @ Charlotte Hornets",
+      "description": "NBA · Atlanta Hawks @ Charlotte Hornets",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Charlotte Hornets",
+        "Atlanta Hawks",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Los Angeles Clippers @ Orlando Magic",
+      "description": "NBA · Los Angeles Clippers @ Orlando Magic",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Orlando Magic",
+        "Los Angeles Clippers",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Los Angeles Lakers @ Washington Wizards",
+      "description": "NBA · Los Angeles Lakers @ Washington Wizards",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Washington Wizards",
+        "Los Angeles Lakers",
+        "SiriusXM NBA Radio",
+        "KSPN Los Angeles"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Toronto Raptors @ Cleveland Cavaliers",
+      "description": "NBA · Toronto Raptors @ Cleveland Cavaliers",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Cleveland Cavaliers",
+        "Toronto Raptors",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Rangers @ Columbus Blue Jackets",
+      "description": "NHL · New York Rangers @ Columbus Blue Jackets",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "New York Rangers",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "St. Louis Blues @ Carolina Hurricanes",
+      "description": "NHL · St. Louis Blues @ Carolina Hurricanes",
+      "start_utc": "2027-01-06T00:00:00Z",
+      "end_utc": "2027-01-06T03:00:00Z",
+      "channels": [
+        "Carolina Hurricanes",
+        "St. Louis Blues",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Memphis Grizzlies @ Miami Heat",
+      "description": "NBA · Memphis Grizzlies @ Miami Heat",
+      "start_utc": "2027-01-06T00:30:00Z",
+      "end_utc": "2027-01-06T03:30:00Z",
+      "channels": [
+        "Miami Heat",
+        "Memphis Grizzlies",
+        "NHL/NBA Play-by-Play 220",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Edmonton Oilers @ Nashville Predators",
+      "description": "NHL · Edmonton Oilers @ Nashville Predators",
+      "start_utc": "2027-01-06T00:30:00Z",
+      "end_utc": "2027-01-06T03:30:00Z",
+      "channels": [
+        "Nashville Predators",
+        "Edmonton Oilers",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Buffalo Sabres @ Boston Bruins",
+      "description": "NHL · Buffalo Sabres @ Boston Bruins",
+      "start_utc": "2027-01-06T00:30:00Z",
+      "end_utc": "2027-01-06T03:30:00Z",
+      "channels": [
+        "Boston Bruins",
+        "Buffalo Sabres",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Minnesota Timberwolves @ Houston Rockets",
+      "description": "NBA · Minnesota Timberwolves @ Houston Rockets",
+      "start_utc": "2027-01-06T01:00:00Z",
+      "end_utc": "2027-01-06T04:00:00Z",
+      "channels": [
+        "Houston Rockets",
+        "Minnesota Timberwolves",
+        "NHL/NBA Play-by-Play 222",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Milwaukee Bucks @ Chicago Bulls",
+      "description": "NBA · Milwaukee Bucks @ Chicago Bulls",
+      "start_utc": "2027-01-06T01:00:00Z",
+      "end_utc": "2027-01-06T04:00:00Z",
+      "channels": [
+        "Chicago Bulls",
+        "Milwaukee Bucks",
+        "NHL/NBA Play-by-Play 221",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Florida Panthers @ Calgary Flames",
+      "description": "NHL · Florida Panthers @ Calgary Flames",
+      "start_utc": "2027-01-06T01:00:00Z",
+      "end_utc": "2027-01-06T04:00:00Z",
+      "channels": [
+        "Calgary Flames",
+        "Florida Panthers",
+        "NFL Play-by-Play 226",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Ottawa Senators @ Utah Mammoth",
+      "description": "NHL · Ottawa Senators @ Utah Mammoth",
+      "start_utc": "2027-01-06T02:00:00Z",
+      "end_utc": "2027-01-06T05:00:00Z",
+      "channels": [
+        "Utah Mammoth",
+        "Ottawa Senators",
+        "NFL Play-by-Play 227",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Islanders @ Vancouver Canucks",
+      "description": "NHL · New York Islanders @ Vancouver Canucks",
+      "start_utc": "2027-01-06T02:00:00Z",
+      "end_utc": "2027-01-06T05:00:00Z",
+      "channels": [
+        "Vancouver Canucks",
+        "New York Islanders",
+        "Satellite Radio Channel 247",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "pga",
+      "title": "TGL",
+      "description": "SiriusXM PGA Tour Radio · TGL",
+      "start_utc": "2027-01-06T02:00:00Z",
+      "end_utc": "2027-01-06T08:00:00Z",
+      "channels": [
+        "SiriusXM PGA Tour Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Tampa Bay Lightning @ Seattle Kraken",
+      "description": "NHL · Tampa Bay Lightning @ Seattle Kraken",
+      "start_utc": "2027-01-06T02:40:00Z",
+      "end_utc": "2027-01-06T05:40:00Z",
+      "channels": [
+        "Seattle Kraken",
+        "Tampa Bay Lightning",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Phoenix Suns @ Denver Nuggets",
+      "description": "NBA · Phoenix Suns @ Denver Nuggets",
+      "start_utc": "2027-01-06T03:00:00Z",
+      "end_utc": "2027-01-06T06:00:00Z",
+      "channels": [
+        "Denver Nuggets",
+        "Phoenix Suns",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Detroit Pistons @ Sacramento Kings",
+      "description": "NBA · Detroit Pistons @ Sacramento Kings",
+      "start_utc": "2027-01-06T03:00:00Z",
+      "end_utc": "2027-01-06T06:00:00Z",
+      "channels": [
+        "Sacramento Kings",
+        "Detroit Pistons",
+        "Satellite Radio Channel 217",
+        "WXYT Detroit",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Minnesota Wild @ Anaheim Ducks",
+      "description": "NHL · Minnesota Wild @ Anaheim Ducks",
+      "start_utc": "2027-01-06T03:00:00Z",
+      "end_utc": "2027-01-06T06:00:00Z",
+      "channels": [
+        "Anaheim Ducks",
+        "Minnesota Wild",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
       ]
     },
     {
@@ -1388,15 +1511,1110 @@
       ]
     },
     {
+      "slug": "nba",
+      "title": "Oklahoma City Thunder @ Philadelphia 76ers",
+      "description": "NBA · Oklahoma City Thunder @ Philadelphia 76ers",
+      "start_utc": "2027-01-07T00:30:00Z",
+      "end_utc": "2027-01-07T03:30:00Z",
+      "channels": [
+        "Philadelphia 76ers",
+        "Oklahoma City Thunder",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Utah Jazz @ Brooklyn Nets",
+      "description": "NBA · Utah Jazz @ Brooklyn Nets",
+      "start_utc": "2027-01-07T00:30:00Z",
+      "end_utc": "2027-01-07T03:30:00Z",
+      "channels": [
+        "Brooklyn Nets",
+        "Utah Jazz",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Boston Bruins @ Montreal Canadiens",
+      "description": "NHL · Boston Bruins @ Montreal Canadiens",
+      "start_utc": "2027-01-07T00:30:00Z",
+      "end_utc": "2027-01-07T03:30:00Z",
+      "channels": [
+        "Montreal Canadiens",
+        "Boston Bruins",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Indiana Pacers @ San Antonio Spurs",
+      "description": "NBA · Indiana Pacers @ San Antonio Spurs",
+      "start_utc": "2027-01-07T01:00:00Z",
+      "end_utc": "2027-01-07T04:00:00Z",
+      "channels": [
+        "San Antonio Spurs",
+        "Indiana Pacers",
+        "NHL/NBA Play-by-Play 220",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Portland Trail Blazers @ New Orleans Pelicans",
+      "description": "NBA · Portland Trail Blazers @ New Orleans Pelicans",
+      "start_utc": "2027-01-07T01:00:00Z",
+      "end_utc": "2027-01-07T04:00:00Z",
+      "channels": [
+        "New Orleans Pelicans",
+        "Portland Trail Blazers",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Ottawa Senators @ Colorado Avalanche",
+      "description": "NHL · Ottawa Senators @ Colorado Avalanche",
+      "start_utc": "2027-01-07T02:30:00Z",
+      "end_utc": "2027-01-07T05:30:00Z",
+      "channels": [
+        "Colorado Avalanche",
+        "Ottawa Senators",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "New York Knicks @ Golden State Warriors",
+      "description": "NBA · New York Knicks @ Golden State Warriors",
+      "start_utc": "2027-01-07T03:00:00Z",
+      "end_utc": "2027-01-07T06:00:00Z",
+      "channels": [
+        "Golden State Warriors",
+        "New York Knicks",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Washington Capitals @ Los Angeles Kings",
+      "description": "NHL · Washington Capitals @ Los Angeles Kings",
+      "start_utc": "2027-01-07T03:00:00Z",
+      "end_utc": "2027-01-07T06:00:00Z",
+      "channels": [
+        "Los Angeles Kings",
+        "Washington Capitals",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Dallas Stars @ San Jose Sharks",
+      "description": "NHL · Dallas Stars @ San Jose Sharks",
+      "start_utc": "2027-01-07T03:00:00Z",
+      "end_utc": "2027-01-07T06:00:00Z",
+      "channels": [
+        "San Jose Sharks",
+        "Dallas Stars",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
       "slug": "soccer",
       "title": "Newcastle @ Manchester United",
       "description": "SOCCER · Newcastle @ Manchester United",
-      "start_utc": "2027-01-07T20:15:00Z",
-      "end_utc": "2027-01-07T22:15:00Z",
+      "start_utc": "2027-01-07T20:00:00Z",
+      "end_utc": "2027-01-07T22:00:00Z",
       "channels": [
         "Manchester United",
         "Newcastle",
         "SiriusXM FC"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Cleveland Cavaliers @ Orlando Magic",
+      "description": "NBA · Cleveland Cavaliers @ Orlando Magic",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Orlando Magic",
+        "Cleveland Cavaliers",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Denver Nuggets @ Charlotte Hornets",
+      "description": "NBA · Denver Nuggets @ Charlotte Hornets",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Charlotte Hornets",
+        "Denver Nuggets",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Indiana Pacers @ Atlanta Hawks",
+      "description": "NBA · Indiana Pacers @ Atlanta Hawks",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Atlanta Hawks",
+        "Indiana Pacers",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Oklahoma City Thunder @ Washington Wizards",
+      "description": "NBA · Oklahoma City Thunder @ Washington Wizards",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Washington Wizards",
+        "Oklahoma City Thunder",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Toronto Maple Leafs @ Philadelphia Flyers",
+      "description": "NHL · Toronto Maple Leafs @ Philadelphia Flyers",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Philadelphia Flyers",
+        "Toronto Maple Leafs",
+        "NFL Play-by-Play 226",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Nashville Predators @ Winnipeg Jets",
+      "description": "NHL · Nashville Predators @ Winnipeg Jets",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Winnipeg Jets",
+        "Nashville Predators",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Pittsburgh Penguins @ Carolina Hurricanes",
+      "description": "NHL · Pittsburgh Penguins @ Carolina Hurricanes",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Carolina Hurricanes",
+        "Pittsburgh Penguins",
+        "NFL Play-by-Play 227",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Utah Mammoth @ Detroit Red Wings",
+      "description": "NHL · Utah Mammoth @ Detroit Red Wings",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "Detroit Red Wings",
+        "Utah Mammoth",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Columbus Blue Jackets @ New Jersey Devils",
+      "description": "NHL · Columbus Blue Jackets @ New Jersey Devils",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "New Jersey Devils",
+        "Columbus Blue Jackets",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Chicago Blackhawks @ New York Rangers",
+      "description": "NHL · Chicago Blackhawks @ New York Rangers",
+      "start_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-08T03:00:00Z",
+      "channels": [
+        "New York Rangers",
+        "Chicago Blackhawks",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Minnesota Timberwolves @ Toronto Raptors",
+      "description": "NBA · Minnesota Timberwolves @ Toronto Raptors",
+      "start_utc": "2027-01-08T00:30:00Z",
+      "end_utc": "2027-01-08T03:30:00Z",
+      "channels": [
+        "Toronto Raptors",
+        "Minnesota Timberwolves",
+        "Canada Talks",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Miami Heat @ Brooklyn Nets",
+      "description": "NBA · Miami Heat @ Brooklyn Nets",
+      "start_utc": "2027-01-08T00:30:00Z",
+      "end_utc": "2027-01-08T03:30:00Z",
+      "channels": [
+        "Brooklyn Nets",
+        "Miami Heat",
+        "SLAM Radio",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Portland Trail Blazers @ Dallas Mavericks",
+      "description": "NBA · Portland Trail Blazers @ Dallas Mavericks",
+      "start_utc": "2027-01-08T01:00:00Z",
+      "end_utc": "2027-01-08T04:00:00Z",
+      "channels": [
+        "Dallas Mavericks",
+        "Portland Trail Blazers",
+        "NHL/NBA Play-by-Play 220",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Los Angeles Clippers @ Milwaukee Bucks",
+      "description": "NBA · Los Angeles Clippers @ Milwaukee Bucks",
+      "start_utc": "2027-01-08T01:00:00Z",
+      "end_utc": "2027-01-08T04:00:00Z",
+      "channels": [
+        "Milwaukee Bucks",
+        "Los Angeles Clippers",
+        "NHL/NBA Play-by-Play 221",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Islanders @ Calgary Flames",
+      "description": "NHL · New York Islanders @ Calgary Flames",
+      "start_utc": "2027-01-08T01:00:00Z",
+      "end_utc": "2027-01-08T04:00:00Z",
+      "channels": [
+        "Calgary Flames",
+        "New York Islanders",
+        "Satellite Radio Channel 247",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Florida Panthers @ Edmonton Oilers",
+      "description": "NHL · Florida Panthers @ Edmonton Oilers",
+      "start_utc": "2027-01-08T01:00:00Z",
+      "end_utc": "2027-01-08T04:00:00Z",
+      "channels": [
+        "Edmonton Oilers",
+        "Florida Panthers",
+        "Satellite Radio Channel 248",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Memphis Grizzlies @ Houston Rockets",
+      "description": "NBA · Memphis Grizzlies @ Houston Rockets",
+      "start_utc": "2027-01-08T01:30:00Z",
+      "end_utc": "2027-01-08T04:30:00Z",
+      "channels": [
+        "Houston Rockets",
+        "Memphis Grizzlies",
+        "NHL/NBA Play-by-Play 222",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Tampa Bay Lightning @ Vancouver Canucks",
+      "description": "NHL · Tampa Bay Lightning @ Vancouver Canucks",
+      "start_utc": "2027-01-08T02:00:00Z",
+      "end_utc": "2027-01-08T05:00:00Z",
+      "channels": [
+        "Vancouver Canucks",
+        "Tampa Bay Lightning",
+        "Satellite Radio Channel 249",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Minnesota Wild @ Vegas Golden Knights",
+      "description": "NHL · Minnesota Wild @ Vegas Golden Knights",
+      "start_utc": "2027-01-08T02:30:00Z",
+      "end_utc": "2027-01-08T05:30:00Z",
+      "channels": [
+        "Vegas Golden Knights",
+        "Minnesota Wild",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Detroit Pistons @ Golden State Warriors",
+      "description": "NBA · Detroit Pistons @ Golden State Warriors",
+      "start_utc": "2027-01-08T03:00:00Z",
+      "end_utc": "2027-01-08T06:00:00Z",
+      "channels": [
+        "Golden State Warriors",
+        "Detroit Pistons",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Chicago Bulls @ Sacramento Kings",
+      "description": "NBA · Chicago Bulls @ Sacramento Kings",
+      "start_utc": "2027-01-08T03:00:00Z",
+      "end_utc": "2027-01-08T06:00:00Z",
+      "channels": [
+        "Sacramento Kings",
+        "Chicago Bulls",
+        "Satellite Radio Channel 218",
+        "WSCR Chicago",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Boston Celtics @ Los Angeles Lakers",
+      "description": "NBA · Boston Celtics @ Los Angeles Lakers",
+      "start_utc": "2027-01-08T03:00:00Z",
+      "end_utc": "2027-01-08T06:00:00Z",
+      "channels": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "SiriusXM NBA Radio",
+        "ESPN Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Minnesota Timberwolves @ Washington Wizards",
+      "description": "NBA · Minnesota Timberwolves @ Washington Wizards",
+      "start_utc": "2027-01-09T00:00:00Z",
+      "end_utc": "2027-01-09T03:00:00Z",
+      "channels": [
+        "Washington Wizards",
+        "Minnesota Timberwolves",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Miami Heat @ Philadelphia 76ers",
+      "description": "NBA · Miami Heat @ Philadelphia 76ers",
+      "start_utc": "2027-01-09T00:00:00Z",
+      "end_utc": "2027-01-09T03:00:00Z",
+      "channels": [
+        "Philadelphia 76ers",
+        "Miami Heat",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Buffalo Sabres @ Columbus Blue Jackets",
+      "description": "NHL · Buffalo Sabres @ Columbus Blue Jackets",
+      "start_utc": "2027-01-09T00:00:00Z",
+      "end_utc": "2027-01-09T03:00:00Z",
+      "channels": [
+        "Columbus Blue Jackets",
+        "Buffalo Sabres",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Utah Jazz @ Toronto Raptors",
+      "description": "NBA · Utah Jazz @ Toronto Raptors",
+      "start_utc": "2027-01-09T00:30:00Z",
+      "end_utc": "2027-01-09T03:30:00Z",
+      "channels": [
+        "Toronto Raptors",
+        "Utah Jazz",
+        "Canada Talks",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Orlando Magic @ New Orleans Pelicans",
+      "description": "NBA · Orlando Magic @ New Orleans Pelicans",
+      "start_utc": "2027-01-09T01:00:00Z",
+      "end_utc": "2027-01-09T04:00:00Z",
+      "channels": [
+        "New Orleans Pelicans",
+        "Orlando Magic",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Memphis Grizzlies @ San Antonio Spurs",
+      "description": "NBA · Memphis Grizzlies @ San Antonio Spurs",
+      "start_utc": "2027-01-09T01:00:00Z",
+      "end_utc": "2027-01-09T04:00:00Z",
+      "channels": [
+        "San Antonio Spurs",
+        "Memphis Grizzlies",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Ottawa Senators @ St. Louis Blues",
+      "description": "NHL · Ottawa Senators @ St. Louis Blues",
+      "start_utc": "2027-01-09T01:00:00Z",
+      "end_utc": "2027-01-09T04:00:00Z",
+      "channels": [
+        "St. Louis Blues",
+        "Ottawa Senators",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Seattle Kraken @ Colorado Avalanche",
+      "description": "NHL · Seattle Kraken @ Colorado Avalanche",
+      "start_utc": "2027-01-09T02:00:00Z",
+      "end_utc": "2027-01-09T05:00:00Z",
+      "channels": [
+        "Colorado Avalanche",
+        "Seattle Kraken",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Phoenix Suns @ Dallas Mavericks",
+      "description": "NBA · Phoenix Suns @ Dallas Mavericks",
+      "start_utc": "2027-01-09T02:30:00Z",
+      "end_utc": "2027-01-09T05:30:00Z",
+      "channels": [
+        "Dallas Mavericks",
+        "Phoenix Suns",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Detroit Pistons @ Los Angeles Lakers",
+      "description": "NBA · Detroit Pistons @ Los Angeles Lakers",
+      "start_utc": "2027-01-09T03:00:00Z",
+      "end_utc": "2027-01-09T06:00:00Z",
+      "channels": [
+        "Los Angeles Lakers",
+        "Detroit Pistons",
+        "NHL/NBA Play-by-Play 220",
+        "WXYT Detroit",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "New York Knicks @ Sacramento Kings",
+      "description": "NBA · New York Knicks @ Sacramento Kings",
+      "start_utc": "2027-01-09T03:00:00Z",
+      "end_utc": "2027-01-09T06:00:00Z",
+      "channels": [
+        "Sacramento Kings",
+        "New York Knicks",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Washington Capitals @ San Jose Sharks",
+      "description": "NHL · Washington Capitals @ San Jose Sharks",
+      "start_utc": "2027-01-09T03:00:00Z",
+      "end_utc": "2027-01-09T06:00:00Z",
+      "channels": [
+        "San Jose Sharks",
+        "Washington Capitals",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Dallas Stars @ Anaheim Ducks",
+      "description": "NHL · Dallas Stars @ Anaheim Ducks",
+      "start_utc": "2027-01-09T03:00:00Z",
+      "end_utc": "2027-01-09T06:00:00Z",
+      "channels": [
+        "Anaheim Ducks",
+        "Dallas Stars",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Chicago Blackhawks @ New Jersey Devils",
+      "description": "NHL · Chicago Blackhawks @ New Jersey Devils",
+      "start_utc": "2027-01-09T17:00:00Z",
+      "end_utc": "2027-01-09T20:00:00Z",
+      "channels": [
+        "New Jersey Devils",
+        "Chicago Blackhawks",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "pga",
+      "title": "TGL",
+      "description": "SiriusXM PGA Tour Radio · TGL",
+      "start_utc": "2027-01-09T17:00:00Z",
+      "end_utc": "2027-01-09T23:00:00Z",
+      "channels": [
+        "SiriusXM PGA Tour Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Islanders @ Edmonton Oilers",
+      "description": "NHL · New York Islanders @ Edmonton Oilers",
+      "start_utc": "2027-01-09T20:30:00Z",
+      "end_utc": "2027-01-09T23:30:00Z",
+      "channels": [
+        "Edmonton Oilers",
+        "New York Islanders",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Tampa Bay Lightning @ Calgary Flames",
+      "description": "NHL · Tampa Bay Lightning @ Calgary Flames",
+      "start_utc": "2027-01-09T20:30:00Z",
+      "end_utc": "2027-01-09T23:30:00Z",
+      "channels": [
+        "Calgary Flames",
+        "Tampa Bay Lightning",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Denver Nuggets @ Cleveland Cavaliers",
+      "description": "NBA · Denver Nuggets @ Cleveland Cavaliers",
+      "start_utc": "2027-01-09T22:00:00Z",
+      "end_utc": "2027-01-10T01:00:00Z",
+      "channels": [
+        "Cleveland Cavaliers",
+        "Denver Nuggets",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Houston Rockets @ Brooklyn Nets",
+      "description": "NBA · Houston Rockets @ Brooklyn Nets",
+      "start_utc": "2027-01-09T23:00:00Z",
+      "end_utc": "2027-01-10T02:00:00Z",
+      "channels": [
+        "Brooklyn Nets",
+        "Houston Rockets",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Milwaukee Bucks @ Indiana Pacers",
+      "description": "NBA · Milwaukee Bucks @ Indiana Pacers",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Indiana Pacers",
+        "Milwaukee Bucks",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Boston Bruins @ Detroit Red Wings",
+      "description": "NHL · Boston Bruins @ Detroit Red Wings",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Detroit Red Wings",
+        "Boston Bruins",
+        "NFL Play-by-Play 225",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Carolina Hurricanes @ Buffalo Sabres",
+      "description": "NHL · Carolina Hurricanes @ Buffalo Sabres",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Buffalo Sabres",
+        "Carolina Hurricanes",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Pittsburgh Penguins @ Montreal Canadiens",
+      "description": "NHL · Pittsburgh Penguins @ Montreal Canadiens",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Montreal Canadiens",
+        "Pittsburgh Penguins",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Utah Mammoth @ Winnipeg Jets",
+      "description": "NHL · Utah Mammoth @ Winnipeg Jets",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Winnipeg Jets",
+        "Utah Mammoth",
+        "NFL Play-by-Play 226",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Philadelphia Flyers @ Toronto Maple Leafs",
+      "description": "NHL · Philadelphia Flyers @ Toronto Maple Leafs",
+      "start_utc": "2027-01-10T00:00:00Z",
+      "end_utc": "2027-01-10T03:00:00Z",
+      "channels": [
+        "Toronto Maple Leafs",
+        "Philadelphia Flyers",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Nashville Predators @ Minnesota Wild",
+      "description": "NHL · Nashville Predators @ Minnesota Wild",
+      "start_utc": "2027-01-10T01:00:00Z",
+      "end_utc": "2027-01-10T04:00:00Z",
+      "channels": [
+        "Minnesota Wild",
+        "Nashville Predators",
+        "NFL Play-by-Play 227",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Chicago Bulls @ Golden State Warriors",
+      "description": "NBA · Chicago Bulls @ Golden State Warriors",
+      "start_utc": "2027-01-10T01:30:00Z",
+      "end_utc": "2027-01-10T04:30:00Z",
+      "channels": [
+        "Golden State Warriors",
+        "Chicago Bulls",
+        "SiriusXM NBA Radio",
+        "WSCR Chicago"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Dallas Stars @ Los Angeles Kings",
+      "description": "NHL · Dallas Stars @ Los Angeles Kings",
+      "start_utc": "2027-01-10T02:00:00Z",
+      "end_utc": "2027-01-10T05:00:00Z",
+      "channels": [
+        "Los Angeles Kings",
+        "Dallas Stars",
+        "Satellite Radio Channel 247",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Charlotte Hornets @ Portland Trail Blazers",
+      "description": "NBA · Charlotte Hornets @ Portland Trail Blazers",
+      "start_utc": "2027-01-10T03:00:00Z",
+      "end_utc": "2027-01-10T06:00:00Z",
+      "channels": [
+        "Portland Trail Blazers",
+        "Charlotte Hornets",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Seattle Kraken @ Vegas Golden Knights",
+      "description": "NHL · Seattle Kraken @ Vegas Golden Knights",
+      "start_utc": "2027-01-10T03:00:00Z",
+      "end_utc": "2027-01-10T06:00:00Z",
+      "channels": [
+        "Vegas Golden Knights",
+        "Seattle Kraken",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Rangers @ San Jose Sharks",
+      "description": "NHL · New York Rangers @ San Jose Sharks",
+      "start_utc": "2027-01-10T03:00:00Z",
+      "end_utc": "2027-01-10T06:00:00Z",
+      "channels": [
+        "San Jose Sharks",
+        "New York Rangers",
+        "NHL/NBA Play-by-Play 224",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Florida Panthers @ Vancouver Canucks",
+      "description": "NHL · Florida Panthers @ Vancouver Canucks",
+      "start_utc": "2027-01-10T03:00:00Z",
+      "end_utc": "2027-01-10T06:00:00Z",
+      "channels": [
+        "Vancouver Canucks",
+        "Florida Panthers",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Boston Celtics @ Los Angeles Clippers",
+      "description": "NBA · Boston Celtics @ Los Angeles Clippers",
+      "start_utc": "2027-01-10T03:30:00Z",
+      "end_utc": "2027-01-10T06:30:00Z",
+      "channels": [
+        "Los Angeles Clippers",
+        "Boston Celtics",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "San Antonio Spurs @ Atlanta Hawks",
+      "description": "NBA · San Antonio Spurs @ Atlanta Hawks",
+      "start_utc": "2027-01-10T20:00:00Z",
+      "end_utc": "2027-01-10T23:00:00Z",
+      "channels": [
+        "Atlanta Hawks",
+        "San Antonio Spurs",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Washington Capitals @ Anaheim Ducks",
+      "description": "NHL · Washington Capitals @ Anaheim Ducks",
+      "start_utc": "2027-01-10T20:30:00Z",
+      "end_utc": "2027-01-10T23:30:00Z",
+      "channels": [
+        "Anaheim Ducks",
+        "Washington Capitals",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "pga",
+      "title": "TGL",
+      "description": "SiriusXM PGA Tour Radio · TGL",
+      "start_utc": "2027-01-10T21:00:00Z",
+      "end_utc": "2027-01-11T03:00:00Z",
+      "channels": [
+        "SiriusXM PGA Tour Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Dallas Mavericks @ Memphis Grizzlies",
+      "description": "NBA · Dallas Mavericks @ Memphis Grizzlies",
+      "start_utc": "2027-01-10T23:00:00Z",
+      "end_utc": "2027-01-11T02:00:00Z",
+      "channels": [
+        "Memphis Grizzlies",
+        "Dallas Mavericks",
+        "Satellite Radio Channel 218",
+        "KRLD Dallas",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Philadelphia 76ers @ Toronto Raptors",
+      "description": "NBA · Philadelphia 76ers @ Toronto Raptors",
+      "start_utc": "2027-01-10T23:00:00Z",
+      "end_utc": "2027-01-11T02:00:00Z",
+      "channels": [
+        "Toronto Raptors",
+        "Philadelphia 76ers",
+        "Canada Talks",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "New Orleans Pelicans @ Miami Heat",
+      "description": "NBA · New Orleans Pelicans @ Miami Heat",
+      "start_utc": "2027-01-10T23:00:00Z",
+      "end_utc": "2027-01-11T02:00:00Z",
+      "channels": [
+        "Miami Heat",
+        "New Orleans Pelicans",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Utah Jazz @ Detroit Pistons",
+      "description": "NBA · Utah Jazz @ Detroit Pistons",
+      "start_utc": "2027-01-10T23:00:00Z",
+      "end_utc": "2027-01-11T02:00:00Z",
+      "channels": [
+        "Detroit Pistons",
+        "Utah Jazz",
+        "Satellite Radio Channel 217",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Oklahoma City Thunder @ Orlando Magic",
+      "description": "NBA · Oklahoma City Thunder @ Orlando Magic",
+      "start_utc": "2027-01-10T23:00:00Z",
+      "end_utc": "2027-01-11T02:00:00Z",
+      "channels": [
+        "Orlando Magic",
+        "Oklahoma City Thunder",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Chicago Bulls @ Phoenix Suns",
+      "description": "NBA · Chicago Bulls @ Phoenix Suns",
+      "start_utc": "2027-01-11T00:00:00Z",
+      "end_utc": "2027-01-11T03:00:00Z",
+      "channels": [
+        "Phoenix Suns",
+        "Chicago Bulls",
+        "NHL/NBA Play-by-Play 220",
+        "WSCR Chicago",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Chicago Blackhawks @ Philadelphia Flyers",
+      "description": "NHL · Chicago Blackhawks @ Philadelphia Flyers",
+      "start_utc": "2027-01-11T00:30:00Z",
+      "end_utc": "2027-01-11T03:30:00Z",
+      "channels": [
+        "Philadelphia Flyers",
+        "Chicago Blackhawks",
+        "NHL/NBA Play-by-Play 223",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Nashville Predators @ Colorado Avalanche",
+      "description": "NHL · Nashville Predators @ Colorado Avalanche",
+      "start_utc": "2027-01-11T01:00:00Z",
+      "end_utc": "2027-01-11T04:00:00Z",
+      "channels": [
+        "Colorado Avalanche",
+        "Nashville Predators",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Charlotte Hornets @ Sacramento Kings",
+      "description": "NBA · Charlotte Hornets @ Sacramento Kings",
+      "start_utc": "2027-01-11T02:00:00Z",
+      "end_utc": "2027-01-11T05:00:00Z",
+      "channels": [
+        "Sacramento Kings",
+        "Charlotte Hornets",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Brooklyn Nets @ Indiana Pacers",
+      "description": "NBA · Brooklyn Nets @ Indiana Pacers",
+      "start_utc": "2027-01-12T00:00:00Z",
+      "end_utc": "2027-01-12T03:00:00Z",
+      "channels": [
+        "Indiana Pacers",
+        "Brooklyn Nets",
+        "Satellite Radio Channel 217",
+        "WFAN New York",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Atlanta Hawks @ Washington Wizards",
+      "description": "NBA · Atlanta Hawks @ Washington Wizards",
+      "start_utc": "2027-01-12T00:00:00Z",
+      "end_utc": "2027-01-12T03:00:00Z",
+      "channels": [
+        "Washington Wizards",
+        "Atlanta Hawks",
+        "Satellite Radio Channel 218",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Denver Nuggets @ New York Knicks",
+      "description": "NBA · Denver Nuggets @ New York Knicks",
+      "start_utc": "2027-01-12T00:00:00Z",
+      "end_utc": "2027-01-12T03:00:00Z",
+      "channels": [
+        "New York Knicks",
+        "Denver Nuggets",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Houston Rockets @ Boston Celtics",
+      "description": "NBA · Houston Rockets @ Boston Celtics",
+      "start_utc": "2027-01-12T00:30:00Z",
+      "end_utc": "2027-01-12T03:30:00Z",
+      "channels": [
+        "Boston Celtics",
+        "Houston Rockets",
+        "NHL/NBA Play-by-Play 219",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Winnipeg Jets @ Toronto Maple Leafs",
+      "description": "NHL · Winnipeg Jets @ Toronto Maple Leafs",
+      "start_utc": "2027-01-12T00:30:00Z",
+      "end_utc": "2027-01-12T03:30:00Z",
+      "channels": [
+        "Toronto Maple Leafs",
+        "Winnipeg Jets",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "Tampa Bay Lightning @ Edmonton Oilers",
+      "description": "NHL · Tampa Bay Lightning @ Edmonton Oilers",
+      "start_utc": "2027-01-12T01:30:00Z",
+      "end_utc": "2027-01-12T04:30:00Z",
+      "channels": [
+        "Edmonton Oilers",
+        "Tampa Bay Lightning",
+        "Canada Talks",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Cleveland Cavaliers @ Minnesota Timberwolves",
+      "description": "NBA · Cleveland Cavaliers @ Minnesota Timberwolves",
+      "start_utc": "2027-01-12T02:30:00Z",
+      "end_utc": "2027-01-12T05:30:00Z",
+      "channels": [
+        "Minnesota Timberwolves",
+        "Cleveland Cavaliers",
+        "NHL/NBA Play-by-Play 220",
+        "SiriusXM NBA Radio"
+      ]
+    },
+    {
+      "slug": "nhl",
+      "title": "New York Rangers @ Los Angeles Kings",
+      "description": "NHL · New York Rangers @ Los Angeles Kings",
+      "start_utc": "2027-01-12T03:00:00Z",
+      "end_utc": "2027-01-12T06:00:00Z",
+      "channels": [
+        "Los Angeles Kings",
+        "New York Rangers",
+        "NHL Network Radio",
+        "SiriusXM NHL Network Radio"
+      ]
+    },
+    {
+      "slug": "nba",
+      "title": "Los Angeles Lakers @ Los Angeles Clippers",
+      "description": "NBA · Los Angeles Lakers @ Los Angeles Clippers",
+      "start_utc": "2027-01-12T03:30:00Z",
+      "end_utc": "2027-01-12T06:30:00Z",
+      "channels": [
+        "Los Angeles Clippers",
+        "Los Angeles Lakers",
+        "SiriusXM NBA Radio",
+        "KSPN Los Angeles"
       ]
     }
   ]
