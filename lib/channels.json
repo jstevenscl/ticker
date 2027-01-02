@@ -3343,14 +3343,14 @@
     "sxm_entity_id": "9606",
     "lookaround_channel_id": "fb4adb28-6794-d1a5-931f-294955b91a83"
   },
-  "ici première": {
-    "name": "ICI Première",
+  "ici premi��re": {
+    "name": "ICI Premi��re",
     "description": "Radio-Canada news and information distributing national news, information and programming to all regions of the country. As Canada's national public broadcaster, CBC Radio-Canada provides a wide range of topics and programs to entertain and enlighten and celebrate the exchange of cultural expression in a full simulcast of Radio-Canada Première.",
     "genre": "Canadian Talk",
     "sxm_number": 162,
     "seasonal": null,
     "logo_url": "https://stellartunerlog.com/logos/premiereplus.png",
-    "sxm_logo_src": "aem/d8/d81facb4906186ed9cc3a6892e07639d_1699376166.jpeg",
+    "sxm_logo_src": "",
     "sxm_entity_id": "premiereplus",
     "lookaround_channel_id": "32c45f24-14ee-6f33-e79d-d859ff1627a4"
   },
